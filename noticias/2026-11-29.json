@@ -1,0 +1,58 @@
+[
+  {
+    "title": "IA em 2026: quase todas as empresas usam, mas poucas conseguem medir o retorno",
+    "summary": "Análise publicada pela Exame em 28 de novembro mostra uma distância grande entre a adoção da inteligência artificial nas empresas e o retorno financeiro que ela gera. Segundo dados da McKinsey citados no texto, 89% das empresas já aplicam IA em pelo menos uma função de negócio, mas só 6% conseguem atribuir à tecnologia 5% ou mais do EBIT. No Brasil, a Bain aponta que 95% das companhias usam IA, enquanto um levantamento com 150 CIOs indica que 45% não atendem a nenhum dos sete critérios de maturidade e só 11% têm governança de IA estruturada. O KPMG Global Tech Report 2026 vai na mesma direção: 74% dizem que a IA gera valor, mas apenas 24% demonstram retorno consistente em vários casos de uso. Para líderes de transformação digital, a mensagem é que a fase de pilotos acabou e a cobrança agora é por métricas, governança e integração da IA aos processos críticos.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/insight/ia-em-2026-todo-mundo-usa-quase-ninguem-mede/p",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Usuário entrega contas e compras ao Muse, agente de IA da Meta, e economiza mais de 2.700 euros em duas semanas",
+    "summary": "O Olhar Digital relatou o caso de um usuário que deixou o Muse, agente pessoal de IA da Meta, negociar contas e fazer compras por ele durante duas semanas, com uma economia de mais de 2.700 euros. O Muse foi lançado nos EUA em setembro de 2026 e roda no app próprio e dentro do WhatsApp. Ele pode enviar e-mails, preencher formulários, reservar viagens e negociar descontos, mas pede aprovação antes de fechar cada passo sensível. Os pagamentos passam por cartões de uso único, e a Meta prepara um modelo de comissão por transação concluída. O caso mostra o potencial dos agentes que agem em nome do consumidor e também o atrito que eles criam: grandes varejistas, como a Amazon, já bloqueiam agentes que navegam e compram sem se identificar.",
+    "source_name": "Olhar Digital",
+    "source_url": "https://olhardigital.com.br/curiosidades/2026/11/28/homem-entrega-as-contas-e-as-compras-a-inteligencia-artificial-da-meta-e-economiza-mais-de-2-700-euros-em-duas-semanas-com-a-maquina-negociando-no-lugar-dele/",
+    "tag": "IA"
+  },
+  {
+    "title": "Gartner eleva para US$ 2,7 trilhões a projeção de gastos globais com IA em 2026",
+    "summary": "O Gartner atualizou sua previsão e agora estima que os gastos mundiais com inteligência artificial chegarão a cerca de US$ 2,7 trilhões em 2026, alta de 49,5% sobre o ano anterior. Em janeiro, a consultoria projetava US$ 2,5 trilhões, e a revisão para cima reflete a corrida por infraestrutura, data centers e software com IA embarcada. O número inclui toda a cadeia de compras, de hardware e nuvem a serviços e aplicações. Em paralelo, a IDC elevou para US$ 521 bilhões a previsão de gastos só com infraestrutura de hardware para IA em 2026. Para CIOs, os números confirmam que a IA virou a maior linha de investimento em TI, e a pressão para provar retorno deve crescer na mesma proporção.",
+    "source_name": "CIO",
+    "source_url": "https://www.cio.com/article/4225785/ai-spend-will-jump-49-5-in-2026-says-gartner.html",
+    "tag": "IA"
+  },
+  {
+    "title": "IA está sobrecarregando sistemas de registros públicos, alerta MIT Technology Review",
+    "summary": "A edição de 25 de novembro do boletim The Download, da MIT Technology Review, destaca como ferramentas de IA estão inundando órgãos públicos com pedidos automatizados de acesso a registros e documentos. O volume cresce junto com o interesse de investidores em dados públicos, que usam agentes para gerar e processar solicitações em grande escala. Os órgãos, que já operam com equipes enxutas, enfrentam atrasos e dificuldade para separar pedidos legítimos de demandas automatizadas em massa. O mesmo boletim também repercute relatos de que hackers usaram ferramentas de IA em invasões contra agências de inteligência dos EUA. O tema mostra um efeito colateral pouco discutido da automação: serviços públicos pensados para pessoas agora precisam lidar com o tráfego de máquinas.",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+    "tag": "IA"
+  },
+  {
+    "title": "Google identifica ferramenta de hacking com IA em invasão contra o setor aeroespacial dos EUA",
+    "summary": "O braço de inteligência de ameaças do Google informou que hackers usaram o Cairn, um framework de testes de invasão com IA ligado à comunidade chinesa de segurança de código aberto, em uma intrusão contra empresas do setor aeroespacial americano. O caso se soma a um alerta do FBI de 13 de novembro sobre o ARTEX, plataforma agêntica baseada em modelos de linguagem que automatiza várias etapas de ataques e já obteve acesso privilegiado a redes em menos de três horas. Pesquisas da CrowdStrike também apontam atacantes usando assistentes de código com IA contra governos e hospitais com pouca intervenção humana. A tendência reduz o custo e o tempo de ataques sofisticados. Para as empresas, isso significa revisar a detecção e a resposta a incidentes considerando adversários que operam na velocidade de máquinas.",
+    "source_name": "Nextgov/FCW",
+    "source_url": "https://nextgov.com/cybersecurity/2026/11/ai-hacking-tool-used-us-aerospace-sector-intrusion-google-says/417218",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Fim da Norma 4 pode encarecer a banda larga em até 10%, e Anatel vai rediscutir o prazo",
+    "summary": "A Abrint, associação dos provedores regionais de internet, estima que o fim da Norma 4, previsto para janeiro de 2027, pode deixar a banda larga até 10% mais cara para o consumidor. A norma separa o Serviço de Valor Adicionado (SVA) das telecomunicações, e os provedores temem que os fiscos estaduais passem a cobrar ICMS sobre toda a receita dos pacotes. A entidade apresentou o estudo ao Ministério das Comunicações em 26 de novembro e pede a prorrogação da vigência. Segundo a reportagem, atualizada em 28 de novembro, o conselheiro relator vai levar o adiamento ao Conselho Diretor da Anatel em caráter de urgência. O desfecho é decisivo para os milhares de ISPs que respondem por grande parte dos acessos de fibra no país.",
+    "source_name": "Engenharia É",
+    "source_url": "https://engenhariae.com.br/tecnologia/telecom/fim-da-norma-4-banda-larga-mais-cara",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Anatel abre consulta pública sobre autenticação e bloqueio de chamadas e mensagens",
+    "summary": "A Anatel colocou em consulta pública (CP nº 52/2026) uma proposta de regras para autenticar e bloquear chamadas e mensagens, como parte do combate a golpes e ao telemarketing abusivo. As contribuições começaram em 23 de novembro e vão até 4 de dezembro, um prazo curto que mostra a urgência que a agência dá ao tema. A proposta prevê o bloqueio de ligações não autenticadas, com implementação das novas regras prevista para 31 de outubro de 2027. As operadoras terão de adaptar redes e sistemas de sinalização para verificar a origem das chamadas, o que afeta diretamente plataformas OSS/BSS e de interconexão. Para o consumidor, a mudança pode reduzir as chamadas fraudulentas que usam números falsificados.",
+    "source_name": "Agência Brasil",
+    "source_url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-11/anatel-abre-consulta-publica-sobre-medidas-de-seguranca-em-ligacoes",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Leilões de baterias de dezembro têm mais de 6 mil projetos cadastrados, em meio a disputa judicial",
+    "summary": "Os dois leilões de armazenamento de energia marcados para 2 e 4 de dezembro somam 6.091 projetos cadastrados e cerca de 296,8 GW de potência, segundo a EPE. São os primeiros certames do tipo no Brasil e devem reforçar a confiabilidade do sistema elétrico diante do avanço das fontes intermitentes, como a solar, que já passa de 77 GW instalados. O processo, porém, foi judicializado: a ABEEólica pediu a suspensão dos leilões na Justiça Federal e entrou com uma ação no STF contra o custeio da contratação apenas pelos geradores. A EPE ressalta que o volume cadastrado não equivale aos projetos aptos, e o MME ainda não definiu a quantidade a ser contratada. O resultado vai mostrar o apetite do mercado por baterias e pode abrir um novo ciclo de investimentos ligados à geração solar.",
+    "source_name": "eixos",
+    "source_url": "https://eixos.com.br/politica/leiloes-de-baterias-tem-mais-de-6-mil-projetos-cadastrados/",
+    "tag": "Energia"
+  }
+]
