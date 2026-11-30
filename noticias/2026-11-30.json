@@ -1,0 +1,58 @@
+[
+  {
+    "title": "OpenAI desliga hoje o Agent Builder e empurra desenvolvedores para o Agents SDK",
+    "summary": "A OpenAI encerra nesta segunda-feira (30/11) o Agent Builder, o construtor visual de agentes lançado com o AgentKit, junto com a plataforma de Evals, que já estava em modo somente leitura desde 31 de outubro. A empresa anunciou a descontinuação em junho e indica dois caminhos de migração: o Agents SDK, para quem quer manter os fluxos em código, e os Workspace Agents do ChatGPT, voltados à criação de agentes por linguagem natural e ao compartilhamento em equipes. Os fluxos existentes podem ser exportados como código do Agents SDK, mas a documentação não deixa claro se fluxos já publicados continuarão rodando, e por isso especialistas recomendam tratar a data como desligamento total. O ChatKit, componente de interface, não faz parte do encerramento. O caso mostra como plataformas de agentes ainda mudam rápido e reforça, para empresas, a importância de evitar dependência excessiva de ferramentas no-code de um único fornecedor.",
+    "source_name": "OpenAI Developer Community",
+    "source_url": "https://community.openai.com/t/deprecation-notice-agent-builder/1382650",
+    "tag": "IA"
+  },
+  {
+    "title": "Governo detalha R$ 150 milhões para IA e data centers, e Brasil chega a 1 GW de energia contratada para o setor",
+    "summary": "O governo federal detalhou um pacote de R$ 150 milhões para projetos de inteligência artificial e infraestrutura digital, com execução estimada em 36 meses. No mesmo anúncio, foi informado que o país alcançou 1 gigawatt de energia elétrica contratada para data centers, um marco que mostra a aceleração da demanda por capacidade computacional no Brasil. Os recursos se somam ao Plano Brasileiro de Inteligência Artificial, que prevê R$ 23 bilhões em investimentos entre 2024 e 2028. A notícia chega em um momento em que o país tenta se posicionar como destino de data centers de IA, apoiado em sua matriz elétrica majoritariamente renovável. Para o mercado, o volume de energia contratada é um indicador concreto de que a disputa por infraestrutura de IA já chegou ao Brasil, com impactos em transmissão, preços de energia e políticas industriais.",
+    "source_name": "Sindpd",
+    "source_url": "https://sindpd.org.br/2026/11/27/governo-150-mi-projetos-de-ia/",
+    "tag": "IA"
+  },
+  {
+    "title": "Jensen Huang deve depor no Congresso dos EUA nesta semana em meio a escândalo que o tirou do comando da Nvidia",
+    "summary": "Jensen Huang, que deixou o cargo de CEO da Nvidia neste mês, e o diretor jurídico da empresa, Tim Teter, devem prestar depoimento ao Congresso americano no início de dezembro, com sessões previstas para esta semana. Os parlamentares querem esclarecer os protocolos de segurança da Nvidia contra espionagem de adversários estrangeiros e as interações de Huang com Alice Huang, executiva da Megaspeed International, cliente da empresa, apontada como suspeita de ligação com a espionagem chinesa. Há divergência entre os relatos sobre se a sessão será pública ou um briefing fechado. O caso ocorre em meio ao endurecimento dos controles de exportação de chips de IA dos EUA para a China. Para o setor, o episódio adiciona incerteza à liderança da empresa mais valiosa da cadeia de IA e pode influenciar novas regras sobre venda de chips avançados.",
+    "source_name": "Axios",
+    "source_url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Black Friday 2026 movimenta R$ 5,45 bilhões no e-commerce brasileiro, mas tíquete médio cai 5,5%",
+    "summary": "Segundo balanço da Neotrust (Confi), o comércio eletrônico brasileiro faturou R$ 5,45 bilhões na sexta-feira de Black Friday (27/11), alta de 3% em relação a 2025, com 10,49 milhões de pedidos, avanço de 10,5%. Somando a quinta-feira, o faturamento chegou a R$ 8,39 bilhões, crescimento de 7,2%, com 19 milhões de pedidos. O tíquete médio, porém, recuou de R$ 549,83 para R$ 519,79, sinal de consumidor mais cauteloso e de compras de menor valor. Eletrodomésticos lideraram em receita, enquanto Beleza e Perfumaria teve o maior avanço, de 21,2%; no sábado (28/11), as vendas caíram 1,1% ante o ano anterior. O resultado ficou abaixo das projeções mais otimistas e mostra que o varejo digital cresce mais em volume do que em valor, pressionando margens e logística.",
+    "source_name": "Times Brasil",
+    "source_url": "https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "CGU alerta que governo federal adota IA sem prever gastos com nuvem e tokens",
+    "summary": "Uma auditoria da Controladoria-Geral da União apontou falhas no planejamento e no acompanhamento dos projetos de inteligência artificial do governo federal, incluindo a falta de previsão de custos recorrentes com computação em nuvem e consumo de tokens de modelos de IA. O alerta ocorre enquanto a administração pública amplia rapidamente o uso da tecnologia: o Plano Brasileiro de IA reserva R$ 1,76 bilhão especificamente para o setor público, e levantamentos mostram que a maioria dos órgãos já adotou ou iniciou projetos de IA. Sem estimativas de custo operacional, projetos podem se tornar insustentáveis após a fase piloto ou gerar despesas inesperadas. O diagnóstico vale também para empresas privadas: o custo total de soluções de IA generativa vai muito além do desenvolvimento e exige governança financeira (FinOps) desde o início.",
+    "source_name": "TudoCelular",
+    "source_url": "https://www.tudocelular.com/mercado/noticias/n267986/governo-federal-ia-gastos-nuvem-tokens-cgu.html",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Senado acelera projeto que acaba com quarentena política para diretores da Anatel e outras agências",
+    "summary": "O Plenário do Senado aprovou regime de urgência para o PL 2.896/2022, que flexibiliza os critérios de indicação de dirigentes de agências reguladoras como Anatel, Aneel e Anvisa, e a votação do mérito está prevista para terça-feira (1º/12). O substitutivo elimina a quarentena mínima de 36 meses exigida de pessoas que atuaram em partidos ou campanhas eleitorais, bastando que deixem a atividade política ao tomar posse. O relator retirou do texto as mudanças relativas a estatais e sociedades de economia mista, mantendo a Telebras fora da flexibilização. Entidades de diversos setores da economia pressionam os senadores contra o projeto, argumentando que ele abre caminho para indicações políticas e enfraquece a independência técnica dos reguladores. Se aprovado, o texto volta à Câmara e pode alterar o perfil da diretoria da Anatel em um momento de decisões relevantes sobre espectro e regulação do setor.",
+    "source_name": "Telesíntese",
+    "source_url": "https://telesintese.com.br/senado-acelera-projeto-que-acaba-com-quarentena-politica-para-diretores-da-anatel/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Aneel abre consulta sobre experimento que permite a distribuidoras cortar até 100% da geração de usinas solares",
+    "summary": "A Aneel abriu consulta pública (CP 044/2026) sobre um experimento de cerca de 24 meses em que cinco distribuidoras (Cemig, Copel, CPFL, Elektro e Energisa) poderão reduzir temporariamente, em até 100%, a geração de usinas solares de geração distribuída conectadas às suas redes. O foco inicial são sistemas acima de 75 kW, e os sistemas residenciais ficaram de fora desta etapa. O ponto mais polêmico é que os proprietários não receberiam compensação financeira específica pela energia que deixarem de gerar durante as restrições. A agência justifica o teste com a necessidade de gerenciar sobrecarga e instabilidade em redes com alta penetração solar, e as contribuições podem ser enviadas até 31 de janeiro de 2027. A medida preocupa investidores de GD, pois introduz risco de curtailment em um segmento que até agora tinha geração praticamente garantida.",
+    "source_name": "Click Petróleo e Gás",
+    "source_url": "https://clickpetroleoegas.com.br/aneel-cortes-geracao-solar-teste-cinco-distribuidoras-fcmo87/",
+    "tag": "Energia"
+  },
+  {
+    "title": "Aneel coloca energia solar por assinatura sob revisão e propõe endurecer regras da geração compartilhada",
+    "summary": "A Aneel abriu a Consulta Pública 043/2026 para revisar as regras da geração compartilhada, modalidade que sustenta o mercado de energia solar por assinatura no Brasil. A área técnica da agência identificou indícios de que o modelo vem sendo usado com natureza mercantil, funcionando na prática como uma venda de créditos de energia, o que não estaria previsto no marco legal da geração distribuída. Dados de 13 distribuidoras citados na nota técnica mostram altas taxas de entrada e saída de consumidores nesses projetos, reforçando a leitura de comercialização. A consulta, aprovada pela diretoria em 17 de novembro, pode limitar a venda de créditos no formato de assinatura e recebe contribuições até o fim de janeiro de 2027. A mudança pode afetar um segmento que soma dezenas de GW e atraiu grandes investidores, exigindo revisão de modelos de negócio de empresas de assinatura solar.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/aneel-consulta-publica-energia-solar-por-assinatura/",
+    "tag": "Energia"
+  }
+]
