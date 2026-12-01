@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIKDATA DROPS — Edição #115 - Dezembro 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f0e8;
+    --accent: #c8401a;
+    --accent2: #1a3c5e;
+    --muted: #7a7060;
+    --rule: #d4cfc4;
+    --tag-bg: #1a3c5e;
+    --tag-color: #f5f0e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e3d8;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 680px;
+    margin: 40px auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 4px 4px 0 #c4bfb4, 8px 8px 0 #b4afa4;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    border-bottom: 3px double var(--ink);
+    padding: 0;
+    position: relative;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px 10px;
+    border-bottom: 1px solid var(--rule);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .masthead {
+    padding: 28px 32px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--ink);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 16px;
+  }
+
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--ink);
+  }
+
+  .masthead h1 span {
+    color: var(--accent);
+  }
+
+  .tagline {
+    margin-top: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .edition-bar {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 10px 32px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── INTRO ── */
+  .intro {
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .intro-dropcap {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 0.85;
+    color: var(--accent);
+    float: left;
+    margin-right: 4px;
+    margin-top: 6px;
+  }
+
+  .intro p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #2a2520;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 32px 0;
+    margin-bottom: 4px;
+  }
+
+  .section-flag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background: var(--tag-bg);
+    color: var(--tag-color);
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  .section-flag.red { background: var(--accent); }
+
+  .section-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  /* ── STORY CARD ── */
+  .story {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .story:last-of-type { border-bottom: none; }
+
+  .story-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .story-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 7px;
+  }
+
+  .story-source {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+  }
+
+  .story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+
+  .story h2 em {
+    font-style: italic;
+    color: var(--accent2);
+  }
+
+  .story p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: #2a2520;
+  }
+
+  .story .number-callout {
+    float: right;
+    margin: 0 0 8px 18px;
+    text-align: center;
+    border: 2px solid var(--ink);
+    padding: 12px 16px;
+    min-width: 88px;
+  }
+
+  .story .number-callout .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+  }
+
+  .story .number-callout .num-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 4px;
+  }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    border: none;
+    border-top: 3px double var(--ink);
+    margin: 8px 32px 0;
+  }
+
+  /* ── DESTAQUE BRASIL ── */
+  .brasil-strip {
+    background: var(--accent2);
+    color: var(--paper);
+    padding: 6px 32px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brasil-strip::before {
+    content: '▶';
+    font-size: 8px;
+  }
+
+  /* ── STAT ROW ── */
+  .stat-row {
+    display: flex;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .stat-item {
+    flex: 1;
+    padding: 20px 24px;
+    border-right: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent2);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* ── PULLQUOTE ── */
+  .pullquote {
+    margin: 0;
+    padding: 24px 40px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: #ede8de;
+  }
+
+  .pullquote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--ink);
+    text-align: center;
+  }
+
+  .pullquote cite {
+    display: block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    font-style: normal;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px 32px;
+    border-top: 3px double var(--accent);
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+
+  .footer-brand span { color: var(--accent); }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+  }
+
+  .footer-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: #888;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .footer-bottom {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: #555;
+    letter-spacing: 0.06em;
+    line-height: 1.6;
+  }
+
+  .routine-badge {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--accent);
+    color: white;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+  }
+
+
+  .story-source a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--muted);
+    transition: color 0.15s;
+  }
+  .story-source a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent2);
+    padding-bottom: 1px;
+  }
+  .read-more:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .wrapper { margin: 0; box-shadow: none; }
+    .masthead h1 { font-size: 38px; }
+    .stat-row { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--rule); }
+    .header-top { flex-direction: column; gap: 4px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>Edição #115</span>
+      <span>1 de dezembro de 2026</span>
+      <span>Diária · IA &amp; Transformação</span>
+    </div>
+    <div class="masthead">
+      <h1>CLIKDATA<span style="color:var(--accent)">·</span>DROPS</h1>
+      <p class="tagline">IA · Tecnologia · Transformação Digital · Edições Terças, Quintas</p>
+    </div>
+    <div class="edition-bar">
+      <span>🌍 Mundo</span>
+      <span>🇧🇷 Brasil</span>
+      <span>📊 Números</span>
+      <span>💡 Perspectiva</span>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <p>
+      <span class="intro-dropcap">D</span>
+      ezembro começa com a indústria de IA pisando no freio e acertando contas. A Anthropic adiou em pelo menos seis semanas o pré-treinamento do seu próximo modelo e pediu leis que obriguem todo o setor a fazer o mesmo quando a segurança não acompanhar a capacidade. A Apple fechou acordos com 21 veículos de imprensa para alimentar a Siri com notícias, e a OpenAI desligou o Agent Builder, seu construtor visual de agentes. Na Índia, a Rocket, rival de Lovable e Replit, anunciou que vai fechar as portas. No Brasil, a CGU concluiu que o governo federal adota IA sem regras vinculantes e sem prever o custo de nuvem e tokens, no mesmo dia em que a Câmara pode votar o PL das big techs.
+    </p>
+  </section>
+
+  <!-- ═══ MUNDO ═══ -->
+  <div class="section-header">
+    <span class="section-flag red">🌍 Mundo</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Segurança &amp; Regulação de IA</span>
+      <span class="story-source"><a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" target="_blank">CNBC · TechCrunch</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">6+ sem.</span>
+      <span class="num-label">de adiamento no<br>próximo modelo</span>
+    </div>
+    <h2>Anthropic adia seu próximo modelo e Amodei pede <em>leis para ditar o ritmo</em> da fronteira</h2>
+    <p>Dario Amodei, CEO da Anthropic, publicou na segunda-feira (30) a segunda parte do ensaio "We Must Pace the Frontier" e revelou que a empresa adiou de novembro para janeiro, em pelo menos seis semanas, o pré-treinamento do seu próximo modelo. O tempo extra será usado para reforçar a proteção dos pesos do modelo e a qualidade do trabalho de alinhamento. A empresa também segurou lançamentos amplos de novos modelos de fronteira porque suas salvaguardas contra uso indevido ainda não estão à altura de sistemas mais fortes. Amodei rejeita uma pausa total, que considera irrealista, mas defende uma lei federal nos EUA que impeça treinar ou implantar modelos acima de certos limites de capacidade sem salvaguardas equivalentes, com avaliações de risco e testes obrigatórios feitos por agências de governo ou terceiros. É raro ver um laboratório de ponta abrir mão de tempo de mercado e pedir regras que valham também para os concorrentes.</p>
+    <a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Mídia &amp; Assistentes de IA</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank">TechCrunch · The Next Web</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">21</span>
+      <span class="num-label">veículos parceiros<br>da Siri</span>
+    </div>
+    <h2>Apple fecha acordos com a imprensa para a Siri <em>responder sobre notícias</em> com fonte</h2>
+    <p>A Apple anunciou na segunda-feira (30) parcerias com veículos de imprensa para que a nova Siri com IA responda a perguntas sobre atualidades usando reportagens licenciadas e com link para a matéria original. A primeira leva tem 21 nomes, entre eles Associated Press, BBC, CNN, The Washington Post, The Guardian, Axios, The Atlantic, Condé Nast e The Telegraph. The New York Times ficou de fora. A Apple não divulgou os termos, mas, segundo o The Information, os editores serão pagos a partir de um fundo, de acordo com a frequência de uso do seu conteúdo. O modelo de remuneração por uso é um dos primeiros testes em grande escala de como assistentes de IA podem pagar quem produz informação, debate que também está em discussão no Brasil.</p>
+    <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Plataformas de Agentes</span>
+      <span class="story-source"><a href="https://community.openai.com/t/deprecation-notice-agent-builder/1382650" target="_blank">OpenAI Developer Community</a></span>
+    </div>
+    <h2>OpenAI desliga o Agent Builder e <em>empurra desenvolvedores</em> para o Agents SDK</h2>
+    <p>A OpenAI encerrou na segunda-feira (30) o Agent Builder, construtor visual de agentes lançado com o AgentKit, junto com a plataforma de Evals, que estava em modo somente leitura desde 31 de outubro. A descontinuação havia sido anunciada em junho. Os caminhos de migração indicados são o Agents SDK, para quem quer manter os fluxos em código, e os Workspace Agents do ChatGPT, voltados à criação de agentes em linguagem natural e ao uso em equipe. Os fluxos podem ser exportados como código, mas a documentação não deixa claro se os já publicados continuam rodando, e por isso especialistas recomendam tratar a data como desligamento total. O ChatKit, componente de interface, segue disponível. O caso mostra como as plataformas de agentes ainda mudam rápido e o risco de depender de ferramentas no-code de um único fornecedor.</p>
+    <a href="https://community.openai.com/t/deprecation-notice-agent-builder/1382650" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Mercado &amp; Startups</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank">TechCrunch · Moneycontrol</a></span>
+    </div>
+    <h2>Rocket, rival indiana de Lovable e Replit, <em>vai fechar</em> após rodada de investimento cancelada</h2>
+    <p>A Rocket, startup indiana de "vibe coding" (criação de aplicativos a partir de instruções em linguagem natural), avisou os usuários em 28 de novembro que encerra a plataforma em 31 de dezembro. Novos cadastros e renovações foram suspensos, a criação de apps é desligada em 5 de dezembro e exportação, sincronização com o GitHub e hospedagem ficam disponíveis até o fim do mês, com reembolso para quem pagou além dessa data. A empresa, antiga DhiWise e apoiada por Accel e Salesforce Ventures, diz que os investidores cancelaram uma rodada planejada depois de um problema grave de saúde do CEO, Vishal Virani. O site Moneycontrol relatou que a due diligence teria encontrado receita recorrente bem abaixo da apresentada, o que a Rocket contesta. Para quem constrói sistemas em plataformas desse tipo, fica o alerta: exportar o código e garantir portabilidade não é detalhe.</p>
+    <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- ═══ BRASIL ═══ -->
+  <hr class="section-divider">
+  <div class="brasil-strip">CGU aponta governança frágil e custos invisíveis no uso de IA pelo governo federal</div>
+
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">🇧🇷 Brasil</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">1 GW</span>
+      <span class="stat-label">de energia contratada<br>para data centers</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">R$150 mi</span>
+      <span class="stat-label">do governo para IA<br>e infraestrutura digital</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">4</span>
+      <span class="stat-label">recomendações da CGU<br>sobre governança de IA</span>
+    </div>
+  </div>
+
+  <article class="story" style="border-bottom:none;">
+    <div class="story-meta">
+      <span class="story-tag">Governo Digital &amp; Governança de IA</span>
+      <span class="story-source"><a href="https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/cgu-recomenda-medidas-para-ampliar-a-seguranca-e-a-transparencia-no-uso-de-inteligencia-artificial-no-governo-federal" target="_blank">CGU · Telesíntese · TudoCelular</a></span>
+    </div>
+    <h2>CGU conclui que governo federal usa IA <em>sem regras vinculantes</em> e sem prever o custo de tokens</h2>
+    <p>Uma auditoria da Controladoria-Geral da União (CGU) concluiu que a governança de inteligência artificial no governo federal ainda é incipiente, apoiada em orientações sem força obrigatória. O relatório também aponta a dificuldade de estimar gastos variáveis, como o consumo de tokens em serviços de nuvem e o custo de infraestrutura computacional, o que deixa a adoção de IA sem previsão orçamentária adequada. A CGU fez quatro recomendações à Secretaria de Governo Digital, entre elas formalizar a estrutura de governança e dar mais transparência aos processos do Núcleo de Inteligência Artificial. A secretaria afirma que uma política federal de IA está em fase avançada de elaboração. O diagnóstico chega enquanto o governo detalha R$ 150 milhões para projetos de IA e o país alcança 1 GW de energia contratada para data centers. Também está prevista para esta terça-feira (1º) a votação, na Câmara, do PL 4.675/2025, o PL das big techs, que cria uma superintendência de mercados digitais no Cade.</p>
+    <a href="https://telesintese.com.br/cgu-aponta-falhas-na-governanca-de-ia-do-governo-federal/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- PULLQUOTE -->
+  <div class="pullquote">
+    <blockquote>
+      "Quando um laboratório de fronteira abre mão de tempo de mercado e pede regras que valham para todos, a pergunta deixa de ser se a IA será regulada e passa a ser quem vai escrever as regras."
+    </blockquote>
+    <cite>— Leitura editorial Clikdata Drops sobre o adiamento da Anthropic</cite>
+  </div>
+
+  <!-- PERSPECTIVA -->
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">💡 Perspectiva</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story" style="border-bottom:none; padding-bottom:28px;">
+    <h2>O que esses sinais significam para <em>líderes de transformação</em></h2>
+    <p style="margin-bottom:12px;">Três leituras práticas desta edição:</p>
+    <p style="margin-bottom:10px;"><strong>1. Plataforma de IA tem prazo de validade.</strong> Em uma mesma semana, a OpenAI desligou um construtor de agentes e uma startup de vibe coding anunciou que fecha em 30 dias. Quem montou processos sobre essas ferramentas precisa correr. Antes de adotar qualquer plataforma de agentes ou de geração de código, confira se dá para exportar fluxos e código em formato aberto, mantenha os prompts e regras de negócio versionados no seu próprio repositório e tenha um plano de saída testado.</p>
+    <p style="margin-bottom:10px;"><strong>2. Custo de IA precisa entrar no orçamento antes do piloto.</strong> A CGU mostrou que nem o governo federal consegue prever quanto vai gastar com tokens e nuvem. Nas empresas, o problema é o mesmo. Estime o consumo por caso de uso, defina tetos e alertas e trate a gestão financeira da IA (FinOps de IA) como parte do projeto desde o primeiro dia, e não como ajuste depois da primeira fatura.</p>
+    <p><strong>3. A regulação está chegando por vários caminhos.</strong> Amodei pede testes obrigatórios para modelos de fronteira, a Apple cria um modelo de pagamento por uso de conteúdo e a Câmara pode votar hoje novas regras de concorrência para as big techs. Para quem compra e usa IA, a resposta prática é se antecipar: inventário dos sistemas de IA em uso, documentação de dados e fontes, e contratos com fornecedores que deixem claro de onde vem o conteúdo e quem responde por ele.</p>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">CLIKDATA<span>·</span>DROPS</div>
+
+      </div>
+      <div class="footer-links">
+        <a href="https://clikdata.com.br" target="_blank">clikdata.com.br</a>
+        <a href="#">Arquivos anteriores</a>
+        <a href="#">Descadastrar</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Publicado em 1 de dezembro de 2026 · Edição #115 · clikdata.com.br<br>
+      Este digest é gerado automaticamente com curadoria editorial humana.<br>
+      Fontes: CNBC, TechCrunch, The Next Web, The Information, OpenAI Developer Community, Moneycontrol, Controladoria-Geral da União, Telesíntese, TudoCelular, Sindpd, CNN Brasil.
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
