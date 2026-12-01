@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Anthropic adia em pelo menos seis semanas o treinamento do seu próximo modelo e Amodei pede leis para desacelerar a fronteira da IA",
+    "summary": "A Anthropic anunciou que vai adiar em pelo menos seis semanas o pré-treinamento do seu próximo modelo de fronteira, que passa de novembro para janeiro de 2027. Em ensaio publicado na segunda-feira (30), o CEO Dario Amodei afirmou que a pausa serve para elevar o patamar de alinhamento e de proteção dos pesos do modelo, e que mais de 100 engenheiros foram remanejados para trabalho de segurança. Segundo ele, a decisão não foi motivada por um incidente específico, e o adiamento pode ser estendido se o progresso em segurança não for satisfatório. Amodei também defendeu legislação que bloqueie o treinamento ou a implantação de modelos que atinjam certos limiares de capacidade sem avanços correspondentes em segurança, além de um período de espera antes que modelos de fronteira ajudem a construir sucessores mais capazes. É um raro freio voluntário em uma corrida na qual, como o próprio Amodei admite, seis semanas são uma vantagem considerável.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "tag": "IA"
+  },
+  {
+    "title": "OpenAI ecoa o apelo da Anthropic por ritmo mais lento na IA, mas sem detalhes",
+    "summary": "No mesmo dia em que a Anthropic anunciou o adiamento de seu próximo modelo, lideranças da OpenAI publicaram seu próprio chamado por limites ao desenvolvimento de superinteligência. Segundo o TechCrunch, porém, o texto da OpenAI traz bem menos detalhes concretos e não menciona papel do governo na regulação do ritmo. O movimento se soma a sinais anteriores da empresa: em setembro, o cientista-chefe Jakub Pachocki havia defendido que nenhum laboratório deveria escalar à velocidade máxima. A convergência de discurso entre os dois maiores laboratórios dos EUA aumenta a pressão por regras de segurança baseadas em capacidade. Para empresas que dependem desses modelos, o recado é que os calendários de lançamento podem ficar menos previsíveis.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "tag": "IA"
+  },
+  {
+    "title": "Google recua em política polêmica que usava histórico de buscas para treinar IA",
+    "summary": "O Google voltou atrás em uma política controversa que vinculava o histórico de buscas dos usuários ao uso desses dados para treinar seus modelos de IA. Com a mudança, a empresa vai desacoplar as duas coisas: manter o histórico de pesquisa salvo deixa de implicar, automaticamente, autorização para que os dados alimentem o treinamento de IA. A configuração, lançada ao longo de 2026 com o nome Search Services History, abrangia Busca, Lens, Tradutor, Maps e Shopping e vinha sendo criticada por especialistas em privacidade por capturar até mídias enviadas pelos usuários. O recuo mostra como a pressão regulatória e de opinião pública sobre o uso de dados pessoais em IA está forçando as big techs a rever escolhas padrão. Para empresas, reforça a importância de separar claramente consentimento de uso e consentimento para treinamento.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Apple fecha acordos com mais de 20 veículos de imprensa para alimentar respostas da Siri com IA",
+    "summary": "A Apple anunciou parcerias com mais de 20 organizações jornalísticas, entre elas AP, BBC, CNN e The Guardian, para que a Siri com IA use reportagens licenciadas em suas respostas. As respostas que utilizarem esse conteúdo trarão links de atribuição levando o usuário ao site do veículo para ler a matéria completa. Os termos financeiros não foram divulgados; segundo relatos, os editores seriam remunerados a partir de um pool de receita. O The New York Times não está entre os parceiros iniciais, e a Apple diz que mais publicações globais e regionais entrarão à medida que a Siri com IA chegar a novos países. O acordo é mais um capítulo da disputa sobre como remunerar o jornalismo usado por assistentes de IA, e ainda deixa em aberto se os links vão de fato gerar tráfego para os editores.",
+    "source_name": "eWeek",
+    "source_url": "https://www.eweek.com/news/apple-siri-ai-news-publisher-deals/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Retrospectiva 2026: brasileiros usam mais IA no trabalho do que a média global",
+    "summary": "Balanço publicado pela Exame sobre o impacto da IA no trabalho em 2026 destaca dados da pesquisa Hopes and Fears, da PwC. Segundo o levantamento, 75% dos profissionais brasileiros usaram IA no trabalho nos últimos 12 meses, contra 64% na média global. O uso diário de IA generativa no país chegou a 36%, bem acima dos 22% da média mundial. A reportagem também reúne o que as pesquisas indicam para 2027, em um ano marcado pela chegada dos agentes de IA aos processos corporativos. Os números reforçam que a adoção no Brasil avança pela base, nos próprios profissionais, o que pressiona as empresas a estruturar governança, capacitação e métricas de retorno para esse uso.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/inteligencia-artificial/retrospectiva-2026-o-que-a-ia-mudou-no-trabalho-e-o-que-as-pesquisas-indicam-para-2027/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Claro, TIM e Vivo rejeitam proposta da Anatel de mudar os limites de espectro",
+    "summary": "As grandes operadoras nacionais, Claro, TIM e Vivo, se posicionaram contra a proposta da Anatel de alterar os limites máximos de espectro (spectrum cap) que cada prestadora pode deter no país. A manifestação ocorreu na consulta pública aberta pela agência para revisar as regras, publicada em julho de 2026. A proposta prevê novos tetos por faixa e permite que futuros editais de leilão adotem limites ainda mais restritivos. As teles defendem a manutenção das regras vigentes, enquanto provedores regionais e entidades como a Telcomp historicamente pressionam por limites que facilitem a competição. A definição é central para os próximos leilões, como o da faixa de 6 GHz, e para o equilíbrio competitivo no mercado móvel brasileiro.",
+    "source_name": "Teletime",
+    "source_url": "https://teletime.com.br/30/11/2026/teles-limites-de-espectro",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Anatel coloca em votação a compra do controle da Amazônia 5G pela Unifique",
+    "summary": "O Conselho Diretor da Anatel começou a analisar a aquisição de 56,4% da Amazônia 5G pela Unifique, operação de R$ 15 milhões anunciada em abril. O caso está na pauta do Circuito Deliberativo nº 304/2026, com encerramento previsto para 7 de dezembro, e a última parcela do pagamento depende justamente da aprovação da agência. A Amazônia 5G detém autorizações de 5G na faixa de 3,5 GHz em São Paulo, conquistadas no leilão de 2021. Para a Unifique, operadora catarinense que vem crescendo no móvel, a licença paulista é o atalho para ganhar escala rapidamente no maior mercado do país. A decisão será um teste do apetite regulatório para consolidação entre operadoras regionais frente às três grandes.",
+    "source_name": "Telesíntese",
+    "source_url": "https://telesintese.com.br/anatel-coloca-em-votacao-compra-da-amazonia-5g-pela-unifique",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Conta de luz segue sem cobrança extra em dezembro com bandeira verde",
+    "summary": "A Aneel manteve a bandeira tarifária verde para dezembro, o que significa que não haverá cobrança adicional nas contas de luz pelo terceiro mês consecutivo. A decisão reflete condições favoráveis de geração no sistema elétrico, com menor necessidade de acionar usinas térmicas mais caras. O anúncio ocorre em um momento de forte expansão da fonte solar, que já soma mais de 77 GW de potência instalada no país, acima da projeção da Absolar para o fim de 2026. Para consumidores e empresas, a bandeira verde traz alívio no fim de ano, embora o setor alerte para reajustes tarifários que exigem planejamento para 2027. Para quem tem geração própria, o cenário também influencia o cálculo de retorno dos sistemas fotovoltaicos.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/conta-de-luz-bandeira-tarifaria-verde-dezembro/",
+    "tag": "Energia"
+  }
+]
