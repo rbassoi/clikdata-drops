@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Discovery Loop, startup de Jeff Dean, levanta US$ 1,2 bilhão em rodada seed para automatizar a pesquisa científica",
+    "summary": "A Discovery Loop, fundada em agosto pelo ex-cientista-chefe do Google Jeff Dean ao lado de Sanjay Ghemawat, Oriol Vinyals e Quoc Le, anunciou uma rodada seed de US$ 1,2 bilhão, uma das maiores já registradas nesse estágio. A rodada foi liderada por Radical Ventures e Khosla Ventures, com participação de Lightspeed, Kleiner Perkins, Doerr Capital, da própria Alphabet e de mais de 200 investidores individuais. A empresa, estruturada como public benefit corporation, quer acelerar a ciência automatizando os 'loops experimentais' — ciclos de hipótese, experimento e ajuste — começando pela própria pesquisa em IA. Com 43 pessoas, ela diz já ter rodado mais de 5 mil ciclos automatizados de melhoria e firmou parceria de longo prazo de nuvem e computação com a Alphabet. O aporte mostra que investidores seguem dispostos a pagar caro por talentos de elite e reforça a tese de que a próxima fronteira da IA é a descoberta científica autônoma.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "tag": "IA"
+  },
+  {
+    "title": "OpenAI recua e mantém seus modelos no Grok Build (ex-Cursor) após acordo com a SpaceX",
+    "summary": "A OpenAI desistiu de cortar o acesso de seus modelos ao Cursor, ferramenta de programação com IA que hoje pertence à SpaceX e opera como Grok Build. Em agosto, a empresa havia anunciado um corte para 12 de novembro por não confiar que a SpaceX respeitaria seus termos de uso, prazo que depois foi estendido temporariamente. O novo acordo, anunciado em 2 de dezembro, inclui salvaguardas mais rígidas sobre o uso dos modelos e de suas saídas, além de ampliar o acesso à família de modelos Astra; os termos financeiros não foram divulgados. Segundo o CEO do Cursor, os modelos da OpenAI respondiam por cerca de 5% do tráfego da ferramenta. O episódio mostra como a disputa entre laboratórios de IA convive com a necessidade de distribuição em plataformas de desenvolvedores populares, sobretudo para uma OpenAI que busca receita antes de um IPO.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "tag": "IA"
+  },
+  {
+    "title": "Amazon lança Ergo, modelo de IA de pesos abertos focado em programação",
+    "summary": "A Amazon apresentou no AWS re:Invent, em Las Vegas, o Ergo, um modelo de IA voltado a escrever código, corrigir falhas e modernizar sistemas legados, além de automatizar tarefas de várias etapas. Os pesos do modelo foram disponibilizados (inclusive no Hugging Face), permitindo que empresas baixem, adaptem e rodem o Ergo em infraestrutura própria sob a licença da Amazon — o que não equivale a abrir todo o código e os dados de treino. Para quem prefere não gerenciar infraestrutura, o modelo está no Amazon Bedrock por US$ 1 por milhão de tokens de entrada e US$ 3 por milhão de saída. Há ainda um modo Turbo, em prévia limitada, que segundo a empresa chega a 2.200 tokens por segundo nos chips Trainium3SR. O lançamento coloca a AWS na briga direta do mercado de assistentes de código e reforça a tendência de modelos abertos e baratos como alternativa corporativa aos modelos fechados.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/inteligencia-artificial/amazon-lanca-ergo-ia-de-pesos-abertos-para-escrever-codigo/",
+    "tag": "IA"
+  },
+  {
+    "title": "OpenAI, Anthropic, Google e outras big techs pedem pressa na migração para criptografia pós-quântica",
+    "summary": "Oito gigantes de tecnologia — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle — divulgaram um comunicado conjunto apoiando a adoção acelerada dos padrões de criptografia pós-quântica do NIST. O texto respalda uma declaração publicada na véspera pela CISA, pelo Escritório do Diretor Nacional de Cibersegurança e pela NSA, que pede migração imediata em sistemas críticos. A preocupação central é o risco 'harvest now, decrypt later': dados roubados hoje podem ser decifrados no futuro por computadores quânticos. O apelo veio dias depois de a Anthropic publicar pesquisas sobre a matemática desses padrões, com um ataque teórico que, segundo especialistas, segue impraticável nos parâmetros atuais. Para empresas e bancos — inclusive no Brasil, onde sistemas como o Pix dependem de criptografia — o recado é que inventariar e planejar a troca de algoritmos já deve estar no roadmap de segurança.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/inteligencia-artificial/openai-anthropic-e-google-divulgam-apelo-por-criptografia-pos-quantica/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Google amplia Modo IA no Brasil e passa a montar carrinho no Carrefour, buscar carros na Localiza e reservar restaurantes",
+    "summary": "O Google expandiu o Modo IA da Busca no Brasil com integrações a parceiros que transformam a pesquisa em ações práticas. Ao acionar @carrefour e conectar a conta, o usuário pode pedir um cardápio ou lista de ingredientes e a IA monta o carrinho, com revisão e pagamento no site do supermercado. Com @Localiza, a busca cruza destino, datas e tipo de veículo e encaminha o cliente à locadora para fechar a reserva, enquanto a função de Reserva de Mesa usa a disponibilidade em tempo real das plataformas TagMe e GetIn. O movimento é um exemplo concreto de 'comércio agêntico', em que a IA intermedeia a jornada de compra, e acontece no momento em que o Google se prepara para levar anúncios ao Modo IA no país. Para varejistas e empresas de serviços, a mensagem é clara: estar integrado aos agentes de busca pode virar um novo canal de vendas tão relevante quanto o SEO tradicional.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/inteligencia-artificial/google-agora-monta-compras-no-carrefour-com-ia-veja-como-usar/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Claro, Ericsson e Inatel controlam robô quadrúpede via 5G SA com API de Open Gateway",
+    "summary": "Claro, Ericsson e Inatel demonstraram o controle remoto de um robô quadrúpede pela rede pública 5G Standalone da operadora, usando a API Quality on Demand (QoD) do programa Open Gateway. A API permite que uma aplicação solicite à rede, de forma programática, um nível de qualidade garantido — como menor latência ou banda dedicada — para um fluxo específico. No teste, a latência média ficou em torno de 150 ms, suficiente para teleoperação estável do equipamento. A iniciativa ilustra a estratégia das operadoras de monetizar o 5G SA expondo capacidades de rede como serviços para desenvolvedores, em vez de vender apenas conectividade. Para a área de OSS/BSS, casos assim exigem orquestração de slices e políticas em tempo real e novos modelos de cobrança por API, temas centrais na modernização das plataformas das teles.",
+    "source_name": "Telesíntese",
+    "source_url": "https://telesintese.com.br/claro-ericsson-e-inatel-testam-controle-de-robo-via-5g-com-open-gateway/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Primeiro leilão de baterias do Brasil termina com deságio acima de 53% após quase 10 horas de disputa",
+    "summary": "O primeiro leilão de reserva de capacidade exclusivo para sistemas de armazenamento em baterias, realizado em 2 de dezembro, terminou à noite com deságios de 53,04% e 53,39% nos dois produtos em relação ao preço-teto de R$ 1,76 milhão por MW/ano. A disputa, que chegou a ser suspensa pela manhã por falhas de acesso à plataforma da CCEE, superou com folga a expectativa de deságio de até 40%. A fase de cadastro reuniu 6.091 projetos somando 296,8 GW, e mais de 25 GW apresentaram garantias financeiras, segundo o ministro Alexandre Silveira. Os vencedores terão contratos de 15 anos com início de suprimento em 2028, e um segundo leilão, sem exigência de conteúdo nacional, está marcado para 4 de dezembro. O resultado marca a entrada oficial do armazenamento na matriz brasileira, essencial para lidar com a sobra de geração solar no meio do dia e os cortes de geração renovável.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/primeiro-leilao-de-baterias-do-brasil-termina-apos-quase-10-horas-de-disputa-e-desagio-superior-a-53/",
+    "tag": "Energia"
+  },
+  {
+    "title": "ANEEL retira de pauta a Tarifa Hora Certa após mobilização do setor de geração distribuída",
+    "summary": "A ANEEL retirou da pauta da reunião de 1º de dezembro a votação da Tarifa Hora Certa, proposta que mudaria a forma de cobrança para consumidores de baixa tensão com preços diferentes conforme o horário. O adiamento atendeu a pedido do deputado Capitão Alden (PL-BA), que solicitou esclarecimentos técnicos sobre os impactos, especialmente para consumidores e agentes de geração distribuída. Entidades como ABSOLAR, RED e INEL questionam a obrigatoriedade de enquadrar consumidores com GD na nova tarifa e defendem adesão opcional, para não prejudicar a compensação de créditos garantida pela Lei 14.300/2022. A proposta, apresentada em novembro, previa implantação escalonada a partir de 2028. A decisão dá fôlego ao mercado solar, mas mantém a incerteza regulatória sobre o retorno de novos sistemas residenciais e comerciais.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/aneel-retira-de-pauta-votacao-tarifa-hora-certa/",
+    "tag": "Energia"
+  }
+]
