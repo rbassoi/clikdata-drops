@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIKDATA DROPS — Edição #116 - Dezembro 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f0e8;
+    --accent: #c8401a;
+    --accent2: #1a3c5e;
+    --muted: #7a7060;
+    --rule: #d4cfc4;
+    --tag-bg: #1a3c5e;
+    --tag-color: #f5f0e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e3d8;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 680px;
+    margin: 40px auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 4px 4px 0 #c4bfb4, 8px 8px 0 #b4afa4;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    border-bottom: 3px double var(--ink);
+    padding: 0;
+    position: relative;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px 10px;
+    border-bottom: 1px solid var(--rule);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .masthead {
+    padding: 28px 32px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--ink);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 16px;
+  }
+
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--ink);
+  }
+
+  .masthead h1 span {
+    color: var(--accent);
+  }
+
+  .tagline {
+    margin-top: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .edition-bar {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 10px 32px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── INTRO ── */
+  .intro {
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .intro-dropcap {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 0.85;
+    color: var(--accent);
+    float: left;
+    margin-right: 4px;
+    margin-top: 6px;
+  }
+
+  .intro p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #2a2520;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 32px 0;
+    margin-bottom: 4px;
+  }
+
+  .section-flag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background: var(--tag-bg);
+    color: var(--tag-color);
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  .section-flag.red { background: var(--accent); }
+
+  .section-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  /* ── STORY CARD ── */
+  .story {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .story:last-of-type { border-bottom: none; }
+
+  .story-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .story-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 7px;
+  }
+
+  .story-source {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+  }
+
+  .story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+
+  .story h2 em {
+    font-style: italic;
+    color: var(--accent2);
+  }
+
+  .story p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: #2a2520;
+  }
+
+  .story .number-callout {
+    float: right;
+    margin: 0 0 8px 18px;
+    text-align: center;
+    border: 2px solid var(--ink);
+    padding: 12px 16px;
+    min-width: 88px;
+  }
+
+  .story .number-callout .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+  }
+
+  .story .number-callout .num-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 4px;
+  }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    border: none;
+    border-top: 3px double var(--ink);
+    margin: 8px 32px 0;
+  }
+
+  /* ── DESTAQUE BRASIL ── */
+  .brasil-strip {
+    background: var(--accent2);
+    color: var(--paper);
+    padding: 6px 32px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brasil-strip::before {
+    content: '▶';
+    font-size: 8px;
+  }
+
+  /* ── STAT ROW ── */
+  .stat-row {
+    display: flex;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .stat-item {
+    flex: 1;
+    padding: 20px 24px;
+    border-right: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent2);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* ── PULLQUOTE ── */
+  .pullquote {
+    margin: 0;
+    padding: 24px 40px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: #ede8de;
+  }
+
+  .pullquote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--ink);
+    text-align: center;
+  }
+
+  .pullquote cite {
+    display: block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    font-style: normal;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px 32px;
+    border-top: 3px double var(--accent);
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+
+  .footer-brand span { color: var(--accent); }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+  }
+
+  .footer-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: #888;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .footer-bottom {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: #555;
+    letter-spacing: 0.06em;
+    line-height: 1.6;
+  }
+
+  .routine-badge {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--accent);
+    color: white;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+  }
+
+
+  .story-source a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--muted);
+    transition: color 0.15s;
+  }
+  .story-source a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent2);
+    padding-bottom: 1px;
+  }
+  .read-more:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .wrapper { margin: 0; box-shadow: none; }
+    .masthead h1 { font-size: 38px; }
+    .stat-row { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--rule); }
+    .header-top { flex-direction: column; gap: 4px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>Edição #116</span>
+      <span>3 de dezembro de 2026</span>
+      <span>Diária · IA &amp; Transformação</span>
+    </div>
+    <div class="masthead">
+      <h1>CLIKDATA<span style="color:var(--accent)">·</span>DROPS</h1>
+      <p class="tagline">IA · Tecnologia · Transformação Digital · Edições Terças, Quintas</p>
+    </div>
+    <div class="edition-bar">
+      <span>🌍 Mundo</span>
+      <span>🇧🇷 Brasil</span>
+      <span>📊 Números</span>
+      <span>💡 Perspectiva</span>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <p>
+      <span class="intro-dropcap">A</span>
+      semana mostra que agentes de IA já estão dos dois lados do balcão. A Perplexity revelou ter barrado um ataque conduzido por agentes autônomos que tentavam roubar credenciais de acesso a modelos de fronteira. A Amazon lançou sua própria suíte de escritório com agentes trabalhando dentro dos documentos, no mesmo dia em que a Microsoft passou a vender o Copilot sem exigir a assinatura do Microsoft 365. Em Washington, o senador Bernie Sanders declarou a IA uma "emergência nacional" e pediu uma pausa no desenvolvimento avançado. No Brasil, a Tramontina passou a usar IA para revisar 100% dos atendimentos ao cliente.
+    </p>
+  </section>
+
+  <!-- ═══ MUNDO ═══ -->
+  <div class="section-header">
+    <span class="section-flag red">🌍 Mundo</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Cibersegurança &amp; Agentes</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank">TechCrunch · BleepingComputer</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">48 mil</span>
+      <span class="num-label">requisições em<br>13 minutos</span>
+    </div>
+    <h2>Perplexity flagra <em>hacker autônomo de IA</em> tentando roubar acesso a modelos de fronteira</h2>
+    <p>A Perplexity publicou na quarta-feira (2) a análise de um ataque ocorrido no início de novembro e conduzido por agentes de IA autônomos. O invasor usou o Cairn, ferramenta de código aberto que coordena vários agentes para executar tarefas de segurança a partir de um objetivo definido por um operador. A meta era obter credenciais de nuvem ou tokens de serviço capazes de acessar dois modelos de IA de última geração hospedados no Amazon Bedrock. No pico, o tráfego chegou a cerca de 48 mil requisições em 13 minutos, mais de 200 por segundo. Segundo a empresa, controles básicos, como checagem de URLs de saída e autorização restrita, barraram o roubo, e nenhum dado de cliente foi exposto. A Perplexity ainda encontrou o servidor de comando do atacante aberto na internet, com indícios de invasões em outras duas empresas, não identificadas. O caso mostra que credenciais de acesso a modelos de IA viraram alvo valioso e que ataques automatizados já operam em velocidade de máquina.</p>
+    <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Produtividade &amp; Agentes</span>
+      <span class="story-source"><a href="https://exame.com/inteligencia-artificial/amazon-aws-quick-docs-sheets-slides/" target="_blank">Exame</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">150 mil</span>
+      <span class="num-label">funcionários da Amazon<br>já usam o editor</span>
+    </div>
+    <h2>Amazon lança seu próprio "Office" com <em>agentes dentro dos documentos</em></h2>
+    <p>A AWS anunciou no re:Invent 2026, em Las Vegas, três aplicativos de produtividade nativos de IA: Quick Docs, Quick Sheets e Quick Slides, integrados ao AWS Quick, seu ambiente de trabalho com agentes. Nos arquivos, os agentes ganham cursor próprio, fazem edições rastreadas, respondem a comentários e puxam dados ao vivo de fontes como Amazon S3 e Aurora. O Quick Docs entra em prévia para clientes em dezembro, e Sheets e Slides começam a ser testados em janeiro de 2027, com importação e exportação de formatos da Microsoft. Segundo a Amazon, a tecnologia por trás do editor de documentos já é usada internamente por mais de 150 mil funcionários por mês. O movimento coloca a Amazon em disputa direta com Microsoft 365 e Google Workspace e indica que a próxima briga das suítes de escritório será sobre agentes que trabalham dentro dos arquivos, e não apenas ao lado deles.</p>
+    <a href="https://exame.com/inteligencia-artificial/amazon-aws-quick-docs-sheets-slides/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Software Corporativo &amp; Licenciamento</span>
+      <span class="story-source"><a href="https://uctoday.com/unbundled-microsoft-aws-salesforce-software-suite" target="_blank">UC Today · Windows Forum</a></span>
+    </div>
+    <h2>Microsoft passa a vender o Copilot <em>sem a assinatura do Microsoft 365</em></h2>
+    <p>Desde terça-feira (1º), empresas podem comprar o Microsoft 365 Copilot e o Copilot Business sem ter uma assinatura base qualificada do Microsoft 365, mudança anunciada a parceiros em outubro. Os preços ficam iguais aos das ofertas atuais, que passam a levar "(add-on)" no nome, e a novidade vale para todos os canais, incluindo revendas CSP e clientes de educação, governo e terceiro setor. A Microsoft ressalta que muda a forma de comprar, não o produto: o Copilot continua funcionando apenas com os aplicativos e serviços para os quais cada usuário tem licença. Relatos também apontam a cobrança por uso (pay-as-you-go) como padrão em novas compras do Copilot Business, mas os detalhes de preço variam entre as fontes. Junto com o lançamento da Amazon, o movimento sinaliza que o pacote fechado de software está dando lugar a um modelo em que a IA é comprada, medida e cobrada à parte.</p>
+    <a href="https://windowsforum.com/news/microsoft-365-copilot-drops-base-subscription-requirement-december-1-2026-what-buyers-need-to-know.453963/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Regulação &amp; Política de IA</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" target="_blank">TechCrunch · Yahoo Finance</a></span>
+    </div>
+    <h2>Bernie Sanders declara a IA <em>"emergência nacional"</em> e pede pausa no desenvolvimento avançado</h2>
+    <p>Em discurso no plenário do Senado dos EUA na quarta-feira (2), o senador Bernie Sanders classificou a IA como uma "emergência nacional" e pediu que o Congresso aja para "evitar uma catástrofe para a humanidade". Ele disse que vai trabalhar com colegas nas próximas semanas em uma lei que pause o desenvolvimento de IA avançada e proíba a chamada superinteligência artificial. O discurso veio logo depois de o CEO da Nvidia, Jensen Huang, passar cerca de 12 horas respondendo a perguntas de comissões da Câmara sobre desvio de chips de IA para a China. A proposta de Sanders dificilmente avança no curto prazo, mas se soma a um movimento que já inclui o adiamento voluntário de modelos pela Anthropic e o apelo da OpenAI por limites à superinteligência. A segurança da IA deixou de ser tema de nicho e entrou de vez na disputa política americana.</p>
+    <a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- ═══ BRASIL ═══ -->
+  <hr class="section-divider">
+  <div class="brasil-strip">Da amostragem ao universo completo: IA passa a auditar todo o atendimento ao cliente</div>
+
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">🇧🇷 Brasil</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">100%</span>
+      <span class="stat-label">dos atendimentos da<br>Tramontina revisados por IA</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">71,6%</span>
+      <span class="stat-label">dos profissionais dizem ter<br>avançado no uso de IA em 2026</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">2º</span>
+      <span class="stat-label">lugar do Brasil na América<br>Latina em sinergia com IA</span>
+    </div>
+  </div>
+
+  <article class="story" style="border-bottom:none;">
+    <div class="story-meta">
+      <span class="story-tag">Atendimento &amp; IA Corporativa</span>
+      <span class="story-source"><a href="https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/" target="_blank">Exame · Guaíra News · TV Sim Brasil</a></span>
+    </div>
+    <h2>Tramontina usa IA para revisar <em>100% dos atendimentos</em> encerrados</h2>
+    <p>A Tramontina passou a usar inteligência artificial para avaliar a qualidade de todas as interações concluídas em seu atendimento ao cliente, trabalho que antes era feito por amostragem por equipes humanas. A ferramenta analisa as conversas e aponta falhas, padrões de reclamação e oportunidades de melhoria, o que permite aos gestores agir com base no universo completo de dados. A fabricante gaúcha também planeja adotar agentes de IA para resolver demandas operacionais, ainda sem data definida. O caso ilustra um dos usos corporativos de IA com retorno mais rápido no país: auditoria e controle de qualidade em larga escala. O contexto ajuda: pesquisa da escola de negócios Conquer com 500 brasileiros mostra que 71,6% dizem ter avançado no uso de IA em 2026, e o Global Skills Report da Coursera, divulgado em 1º de dezembro, colocou o Brasil em segundo lugar na América Latina e Caribe no índice que mede a combinação entre IA e competências humanas.</p>
+    <a href="https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- PULLQUOTE -->
+  <div class="pullquote">
+    <blockquote>
+      "Quando o atacante também é um agente de IA, a defesa deixa de ser uma questão de quantas pessoas olham os alertas e passa a ser quão bem as permissões foram desenhadas antes do ataque."
+    </blockquote>
+    <cite>— Leitura editorial Clikdata Drops sobre o caso Perplexity</cite>
+  </div>
+
+  <!-- PERSPECTIVA -->
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">💡 Perspectiva</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story" style="border-bottom:none; padding-bottom:28px;">
+    <h2>O que esses sinais significam para <em>líderes de transformação</em></h2>
+    <p style="margin-bottom:12px;">Três leituras práticas desta edição:</p>
+    <p style="margin-bottom:10px;"><strong>1. Chaves de IA são o novo alvo.</strong> O ataque à Perplexity não buscava dados de clientes, e sim credenciais para usar modelos de fronteira. Toda empresa que integra APIs de IA guarda chaves que valem dinheiro e capacidade computacional. Trate essas credenciais como segredos críticos: cofre de senhas, rotação periódica, escopo mínimo, limites de consumo e alertas para picos de uso fora do padrão.</p>
+    <p style="margin-bottom:10px;"><strong>2. A suíte de escritório virou campo de batalha de agentes.</strong> Amazon entra com documentos em que agentes editam junto com as pessoas, e a Microsoft separa o Copilot da licença base. Para quem compra software, é hora de rever contratos: quanto do orçamento de produtividade será licença por usuário e quanto será consumo de IA? Antes de renovar acordos plurianuais, mapeie quem realmente usa o assistente e negocie cláusulas de flexibilidade.</p>
+    <p><strong>3. Comece pela auditoria, não pela automação total.</strong> O caso Tramontina mostra um caminho de baixo risco e retorno claro: usar IA para revisar 100% dos processos que hoje são verificados por amostragem, como atendimento, contratos ou notas fiscais. Isso gera métricas concretas, cria base de dados para treinar agentes no futuro e mantém as pessoas no controle das decisões, um contraponto prático à pressão política crescente por limites à IA.</p>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">CLIKDATA<span>·</span>DROPS</div>
+
+      </div>
+      <div class="footer-links">
+        <a href="https://clikdata.com.br" target="_blank">clikdata.com.br</a>
+        <a href="#">Arquivos anteriores</a>
+        <a href="#">Descadastrar</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Publicado em 3 de dezembro de 2026 · Edição #116 · clikdata.com.br<br>
+      Este digest é gerado automaticamente com curadoria editorial humana.<br>
+      Fontes: TechCrunch, BleepingComputer, Exame, UC Today, Windows Forum, Yahoo Finance, Guaíra News, TV Sim Brasil.
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
