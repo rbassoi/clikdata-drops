@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Receita da OpenAI estaciona em US$ 50 bilhões anualizados e reportagem derruba ações de IA",
+    "summary": "Segundo reportagem do Wall Street Journal repercutida pela Bloomberg, a OpenAI fechou novembro com cerca de US$ 50 bilhões em receita anualizada, aproximadamente 20% abaixo de sua meta interna para o trimestre. O crescimento de vendas teria travado após o terceiro trimestre, em parte pela recepção morna do GPT-6.2 e por gastos menores que o esperado de consumidores e empresas. A notícia provocou uma onda de vendas nos mercados na sexta-feira (4): os futuros do Nasdaq 100 chegaram a cair mais de 2%, com quedas fortes em fabricantes de chips e em neoclouds como CoreWeave e Nebius. O tropeço também complica a captação de até US$ 20 bilhões que a empresa tenta fechar. O episódio reacende o debate sobre se a monetização da IA generativa acompanha o ritmo dos investimentos bilionários em infraestrutura.",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+    "tag": "IA"
+  },
+  {
+    "title": "Senadora Warren acusa Jensen Huang, da Nvidia, de mentir ao Congresso e defende processo",
+    "summary": "Após audiência no Comitê Bancário do Senado dos EUA na quinta-feira (3), a senadora Elizabeth Warren afirmou que o CEO da Nvidia, Jensen Huang, 'mentiu de forma demonstrável' ao Congresso e disse que isso configura crime. A audiência tratou do desvio de chips de IA para a China, e Huang admitiu que chips provavelmente foram contrabandeados para o país. Warren disse que vai discutir com colegas um encaminhamento ao Departamento de Justiça, que não seria obrigado a apresentar denúncia; Huang negou ter mentido. O caso marca o início de uma investigação do Congresso e aumenta a pressão política sobre a empresa mais valiosa do ciclo da IA. Para o mercado, adiciona risco regulatório às exportações de semicondutores avançados.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Bernie Sanders declara IA uma 'emergência nacional' e pede pausa em sistemas avançados",
+    "summary": "Em discurso no plenário do Senado americano, o senador Bernie Sanders classificou a inteligência artificial como uma 'emergência nacional' e pediu que o Congresso aja para 'evitar uma catástrofe para a humanidade'. Ele afirmou que trabalhará em uma legislação para pausar o desenvolvimento de IA avançada e proibir a superinteligência, citando alertas de pioneiros como Yoshua Bengio e Geoffrey Hinton. Sanders também apontou a crescente oposição local a data centers, lembrando que eleitores americanos votaram 47 medidas sobre o tema neste ano. A declaração é política, não tem efeito legal e a proposta ainda não foi apresentada formalmente. Mesmo assim, sinaliza que a regulação da IA deve ganhar peso no debate eleitoral e legislativo dos EUA em 2027.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "tag": "IA"
+  },
+  {
+    "title": "Meta lança no Brasil o Muse, agente pessoal de IA com acesso pelo WhatsApp e versão gratuita",
+    "summary": "A Meta lançou na quinta-feira (3) no Brasil o Muse, seu agente pessoal de inteligência artificial, com atendimento em português e acesso por aplicativos Android e iOS, pelo site e pelo WhatsApp. O agente compara preços entre lojas, acompanha pedidos, consulta voos e compra ingressos, sempre pedindo aprovação do usuário antes de concluir compras ou enviar e-mails. A maioria das funções é gratuita, com planos pagos para uso mais intenso, e a empresa prevê mais de 20 conectores com parceiros liberados gradualmente. O lançamento coloca a Meta em competição direta com ChatGPT e Gemini em um dos maiores mercados de WhatsApp do mundo. Para varejistas e marcas, abre um novo canal em que a jornada de compra começa dentro de um agente de terceiros.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/inteligencia-artificial/agente-pessoal-de-ia-da-meta-muse-chega-ao-brasil/",
+    "tag": "IA"
+  },
+  {
+    "title": "Magalu integra catálogo ao Muse da Meta após vender R$ 180 milhões com a Lu no WhatsApp",
+    "summary": "O Magalu conectou seu catálogo ao Muse, agente de IA da Meta recém-lançado no Brasil, inicialmente para busca e comparação de preços, sem a etapa de compra. A estreia vem depois de o WhatsApp da Lu, assistente virtual da varejista, movimentar mais de R$ 180 milhões em vendas em 12 meses e acumular 18 milhões de conversas desde o lançamento. Segundo a empresa, a Lu já intermediou mais de 700 mil compras pelo aplicativo de mensagens e segue como principal canal conversacional. O Magalu também prepara recursos de compra para ChatGPT e Claude, além de integração com o Gemini. O movimento mostra como o varejo brasileiro se posiciona para o 'comércio agêntico', em que a descoberta de produtos migra para assistentes de IA de terceiros.",
+    "source_name": "Exame",
+    "source_url": "https://exame.com/inteligencia-artificial/magalu-estreia-no-muse-da-meta-apos-vender-r-180-milhoes-com-a-lu-no-whatsapp/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "STJ restabelece transferência de frequências 5G para Amazônia 5G e Unifique",
+    "summary": "O vice-presidente do Superior Tribunal de Justiça, ministro Mauro Campbell Marques, restabeleceu os efeitos dos atos da Anatel que transferiram para as empresas Amazônia 5G e Unifique autorizações de uso de radiofrequências do 5G. A transferência estava suspensa por decisão judicial anterior. Segundo a Anatel, a suspensão colocava em risco a conclusão da cobertura 5G em 73 municípios de São Paulo, prevista para dezembro deste ano. A decisão dá segurança jurídica às prestadoras regionais que entraram no mercado móvel após o leilão do 5G. O caso é relevante para a competição no setor, em que operadoras regionais buscam ganhar escala frente às grandes teles.",
+    "source_name": "Conjur",
+    "source_url": "https://conjur.com.br/2026-dez-03/stj-autoriza-anatel-a-transferir-autorizacao-de-uso-de-frequencia-5g/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Claro, TIM e Vivo contestam proposta da Anatel de endurecer limites de espectro",
+    "summary": "As três maiores operadoras do país se opuseram à proposta da Anatel, em consulta pública, de revisar o 'spectrum cap', o teto de radiofrequências por grupo econômico. A minuta prevê um limite uniforme de 30% por grupo em cada conjunto de faixas, sem as exceções atuais, aplicado a novas autorizações, transferências de espectro e mudanças de controle. TIM e Vivo pedem a manutenção das regras de 2018, que permitem até 35% abaixo de 1 GHz, e argumentam que a mudança alteraria premissas de decisões de investimento. A Claro defende que a análise considere o nível de concorrência, e não apenas o número de prestadores. O desfecho influenciará futuros leilões, fusões e o planejamento de redes 5G e 5G Advanced no Brasil.",
+    "source_name": "TeleSíntese",
+    "source_url": "https://telesintese.com.br/claro-tim-e-vivo-contestam-novos-limites-de-espectro-da-anatel/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "ABSOLAR projeta queda de 34% no mercado solar brasileiro em 2027, enquanto baterias devem crescer 70%",
+    "summary": "A ABSOLAR divulgou na quinta-feira (3) projeção de que o Brasil deve adicionar 6,9 GW de capacidade solar em 2027, queda de cerca de 34% frente aos 10,4 GW estimados para 2026 — o terceiro ano seguido de retração. A geração distribuída deve recuar levemente, de 6,6 GW para 5,8 GW, enquanto as grandes usinas devem despencar de 3,9 GW para 1,1 GW. Os investimentos no setor devem cair de R$ 46,2 bilhões para R$ 30,7 bilhões, pressionados por cortes de geração (curtailment), redução de benefícios tarifários, juros altos e câmbio. Na contramão, o armazenamento por baterias deve crescer cerca de 70% e chegar a aproximadamente 3 GW. O cenário reforça a migração do setor para soluções híbridas com baterias e a pressão por mudanças regulatórias.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/mercado-solar-brasileiro-2027-absolar/",
+    "tag": "Energia"
+  }
+]
