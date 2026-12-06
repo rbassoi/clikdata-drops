@@ -1,0 +1,58 @@
+[
+  {
+    "title": "NSA, CISA e Casa Branca alertam: modelos de IA de fronteira já fazem descobertas que afetam a criptografia em uso",
+    "summary": "Em declaração conjunta, a NSA, a CISA e o Escritório do Diretor Nacional de Cibersegurança dos EUA informaram que empresas americanas de IA comunicaram descobertas que impactam a segurança de parte da criptografia usada hoje. As agências avaliam que os avanços não representam uma ameaça imediata e generalizada, mas a NSA orientou operadores de sistemas de segurança nacional a acelerar 'imediatamente' a migração para criptografia pós-quântica. Para sistemas que ainda não podem ser atualizados, a recomendação provisória é usar chaves maiores, como RSA de 3.072 bits. O alerta veio dias depois de a Anthropic publicar pesquisa sobre um modelo capaz de atacar criptografia baseada em reticulados, embora a empresa afirme que os resultados não têm consequências práticas hoje. O episódio marca a primeira vez que a capacidade matemática da IA entra oficialmente na agenda de risco criptográfico, ao lado da computação quântica — um sinal para que empresas e bancos revisem seus planos de migração.",
+    "source_name": "Cybersecurity Dive",
+    "source_url": "https://cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273",
+    "tag": "IA"
+  },
+  {
+    "title": "Tribunal de apelação dos EUA reabre processo de veículos de mídia contra a OpenAI por uso de conteúdo no treinamento",
+    "summary": "A Corte de Apelações do Segundo Circuito anulou a extinção do processo movido pelos sites Raw Story e AlterNet contra a OpenAI e autorizou os veículos a reapresentar sua acusação com base na lei de direitos autorais digitais (DMCA). Os publishers alegam que a OpenAI removeu intencionalmente informações de gestão de direitos autorais — como nomes de autores, títulos e avisos de copyright — dos textos usados para treinar seus modelos. A primeira instância havia entendido que não havia dano concreto suficiente para justificar a ação, mas o tribunal discordou e reconheceu a legitimidade dos autores. A decisão não trata do mérito nem declara a OpenAI culpada, mas reabre uma frente jurídica importante. Para o setor, o caso reforça a pressão sobre a origem e a transparência dos dados de treinamento de modelos de IA.",
+    "source_name": "Bloomberg Law",
+    "source_url": "https://news.bloomberglaw.com/ip-law/judges-appear-open-to-undoing-openai-escape-from-copyright-suit",
+    "tag": "IA"
+  },
+  {
+    "title": "TCU revoga cautelar e libera parceria entre Serpro e MeetKai para criar IA soberana brasileira",
+    "summary": "O Tribunal de Contas da União decidiu, por unanimidade, revogar a medida cautelar que travava o contrato associativo entre o Serpro e a MeetKai Brasil para o desenvolvimento de uma IA soberana. O projeto prevê modelos de linguagem adaptados ao português, processamento de dados em território nacional e transferência de tecnologia para a estatal, com investimento privado estimado em R$ 100 milhões na fase de implantação. A cautelar havia sido imposta em setembro após contestação da WideLabs, segunda colocada na seleção, que questionou o uso de atestados técnicos da matriz americana da MeetKai. O presidente do TCU ressaltou, porém, que os gastos a partir de agora correm por conta e risco das empresas, já que o contrato ainda pode ser anulado no julgamento de mérito. A decisão destrava uma das principais apostas do governo federal em infraestrutura própria de IA.",
+    "source_name": "Congresso em Foco",
+    "source_url": "https://congressoemfoco.com.br/noticia/132116/tcu-libera-parceria-entre-serpro-e-meetkai-para-criar-ia-soberana",
+    "tag": "IA"
+  },
+  {
+    "title": "F5 compra a startup de segurança para agentes de IA Zenity por cerca de US$ 700 milhões",
+    "summary": "A F5, conhecida por soluções de entrega e proteção de aplicações, anunciou a aquisição da Zenity, especializada em monitorar agentes de IA e controlar as ações que eles podem executar dentro das empresas. O valor base é de US$ 700 milhões, mas pode passar de US$ 900 milhões incluindo ações para retenção de funcionários; a compra será financiada com caixa e um novo empréstimo de até US$ 500 milhões. É a terceira aquisição da F5 em segurança de IA em cerca de 15 meses, após CalypsoAI e SurePath AI. Junto com o anúncio, a empresa elevou a projeção de crescimento de receita do ano fiscal de 2027 para 9% a 10%. O negócio mostra que, à medida que agentes autônomos ganham acesso a sistemas corporativos, governança e segurança desses agentes viram um mercado próprio e disputado.",
+    "source_name": "SecurityWeek",
+    "source_url": "https://securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Meta começa a vender o Muse Charm, dispositivo de bolso de US$ 299 dedicado ao seu agente de IA",
+    "summary": "A Meta abriu nos EUA as vendas do Muse Charm, um gadget de bolso que dá ao agente de IA Muse um hardware próprio, separado do celular e dos óculos inteligentes. Com um botão lateral, o usuário aciona o agente para fazer perguntas ou delegar tarefas como anotar reuniões, criar lembretes, gerenciar a agenda e avisar sobre quedas de preço. O aparelho custa US$ 299, inclui 12 meses de conexão 5G da Verizon e usa sensor de digital com dados armazenados apenas no dispositivo. Analistas lembram que apostas parecidas, como o Humane AI Pin, fracassaram, e que smartphones já executam boa parte dessas funções. Ainda assim, o lançamento mostra a estratégia da Meta de levar o Muse — recém-lançado também no Brasil via WhatsApp — para múltiplas superfícies de uso.",
+    "source_name": "TechSpot",
+    "source_url": "https://techspot.com/news/114788-meta-muse-charm-299-pocket-ai-gadget-own.html",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Anatel prorroga até janeiro consulta pública do edital do leilão de 6 GHz",
+    "summary": "O Conselho Diretor da Anatel aprovou nova prorrogação, de 45 dias, da Consulta Pública nº 37/2026 sobre o edital de licitação da faixa de 6 GHz, que se encerraria em 7 de dezembro. Com a mudança, as contribuições poderão ser enviadas até 21 de janeiro de 2027. A faixa é alvo de disputa entre operadoras móveis, que querem parte dela para o 5G e futuras redes, e provedores regionais e defensores do Wi-Fi, que pedem uso não licenciado. O próprio leilão já havia sido empurrado para 2028 na revisão do planejamento da agência. A extensão dá mais tempo para o setor negociar uma divisão do espectro que terá impacto direto na conectividade fixa e móvel dos próximos anos.",
+    "source_name": "Teletime",
+    "source_url": "https://teletime.com.br/03/12/2026/6-ghz-janeiro-consulta/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "TIM conclui aprovação para incorporar a I-Systems, sua subsidiária de rede neutra de fibra",
+    "summary": "Os acionistas da TIM aprovaram a incorporação da I-Systems, empresa de rede neutra de fibra óptica na qual a operadora consolidou participação, com efeitos a partir de 1º de dezembro. Segundo a companhia, a operação não gera aumento de capital nem altera a participação dos acionistas. A I-Systems foi criada em parceria com a IHS para operar a infraestrutura de fibra da TIM como rede neutra, atendendo também outras empresas. A incorporação simplifica a estrutura societária e dá à TIM controle direto sobre ativos de fibra estratégicos para banda larga fixa e backhaul do 5G. O movimento reflete a tendência das teles de reorganizar ativos de infraestrutura para ganhar eficiência operacional e de custos.",
+    "source_name": "Teletime",
+    "source_url": "https://teletime.com.br/30/11/2026/tim-aval-incorporar-i-systems/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Câmara aprova urgência de projeto que leva subsídios da CDE para o Orçamento da União",
+    "summary": "A Câmara dos Deputados aprovou, em votação simbólica, o regime de urgência para o PL 4.012/2021, que transfere o custeio dos subsídios da Conta de Desenvolvimento Energético (CDE) da tarifa de energia para o Orçamento da União. Na prática, a proposta tira dos consumidores o pagamento direto de diversos encargos e políticas públicas embutidos na conta de luz, entre eles descontos concedidos a fontes renováveis. O deputado Rodrigo de Castro (União-MG) foi designado relator, e a urgência permite que o texto seja votado diretamente no plenário, sem passar pelas comissões. A aprovação da urgência não altera ainda as regras, mas acelera um debate que pode reduzir tarifas e, ao mesmo tempo, pressionar as contas públicas. Para o setor solar, o tema é sensível porque mexe na lógica dos incentivos que sustentaram a expansão da geração renovável.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/deputados-projeto-subzidios-cde-orcamento-uniao",
+    "tag": "Energia"
+  }
+]
