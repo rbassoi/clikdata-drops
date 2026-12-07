@@ -1,0 +1,58 @@
+[
+  {
+    "title": "YouTube deixa músicas 100% geradas por IA de fora dos pagamentos por assinatura",
+    "summary": "O YouTube anunciou em 4 de dezembro que faixas totalmente geradas por inteligência artificial não vão mais receber parte da receita de assinaturas do YouTube Music e do Premium, o fundo que remunera artistas humanos. A plataforma não vai remover esse conteúdo, que ainda pode gerar receita com anúncios, mas vai reduzir a distribuição de músicas de IA de baixa qualidade nas recomendações. A empresa também passa a rotular faixas em que a IA tem papel relevante e oferece uma ferramenta opcional para detectar imitações enganosas da voz de cantores. A decisão contrasta com o Tidal, que anunciou o banimento total de músicas feitas por IA a partir de 9 de dezembro. É um sinal de que as plataformas de streaming começam a separar, na prática, a economia da criação humana da produção automatizada em escala.",
+    "source_name": "Axios",
+    "source_url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "tag": "IA"
+  },
+  {
+    "title": "NSA teria pedido a OpenAI e Anthropic que pausem pesquisas de IA em criptografia",
+    "summary": "Segundo reportagem do New York Times, repercutida por diversos veículos, a Agência de Segurança Nacional dos EUA (NSA) pediu nas últimas semanas que OpenAI e Anthropic interrompam pesquisas de criptografia com seus modelos e concentrem trabalhos futuros em equipes pequenas coordenadas com a agência. O pedido surge depois que modelos de fronteira das duas empresas encontraram fragilidades matemáticas em algoritmos criptográficos, ainda que sem impacto prático imediato nos sistemas em uso. Nem a NSA nem as empresas confirmaram oficialmente a solicitação. Há relatos de que a OpenAI já orientou seus pesquisadores a não aplicar a IA a problemas cuja solução possa quebrar criptografia. O episódio mostra como a capacidade científica dos modelos mais avançados já se tornou tema de segurança nacional, e não apenas de política de produto.",
+    "source_name": "Cybernews",
+    "source_url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+    "tag": "IA"
+  },
+  {
+    "title": "Anthropic recusa entregar ao Parlamento britânico versão sem cortes de relatório da METR",
+    "summary": "A Anthropic se recusou a fornecer ao comitê de Negócios, Inovação, Ciência e Comércio da Câmara dos Comuns do Reino Unido uma versão integral, sem tarjas, de um relatório de segurança produzido pela avaliadora independente METR, citando informações comercialmente sensíveis. O comitê, presidido por Liam Byrne, havia dado prazo até 4 de dezembro para a entrega. O relatório avalia indícios de que a IA pode estar praticamente dobrando a velocidade da pesquisa interna de IA da própria empresa, e a METR afirmou publicamente que partes importantes das evidências foram removidas antes da publicação. Os poderes do comitê dependem de pressão política, não de obrigação legal, o que limita sua capacidade de forçar a divulgação. O caso expõe a tensão entre transparência para reguladores e sigilo competitivo entre os laboratórios de IA.",
+    "source_name": "Dataconomy",
+    "source_url": "https://pt.dataconomy.com/2026/12/07/anthropic-recusa-pedido-do-parlamento-do-reino-unido-por-relatorio-nao-censurado-sobre-seguranca-de-ia/",
+    "tag": "IA"
+  },
+  {
+    "title": "Pfizer diz que a IA já afeta todas as etapas do desenvolvimento de medicamentos",
+    "summary": "Em reportagem da MIT Technology Review publicada em 4 de dezembro, o chefe de P&D da Pfizer, Chris Boshoff, descreve a velocidade com que a farmacêutica está incorporando a IA em suas operações. A tecnologia já é usada para redigir documentos regulatórios e analisar milhares de relatórios de segurança em dezenas de idiomas, além de apoiar a descoberta de moléculas com o modelo generativo próprio FLOWR. A matéria contrasta essa adoção gradual com apostas mais disruptivas, como a Isomorphic Labs, spin-off do Google que captou US$ 5 bilhões em novembro mas ainda não iniciou testes em humanos. A leitura da revista é que a indústria farmacêutica está absorvendo a IA por dentro, como fez com a genômica, em vez de ser substituída por novos entrantes. Para executivos de outros setores, é um caso concreto de transformação digital que gera ganhos operacionais antes dos grandes avanços científicos.",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Pesquisa mostra que mais da metade dos brasileiros já usa IA várias vezes por semana",
+    "summary": "A terceira edição da pesquisa 'IA na Vida Real', da consultoria Talk com apoio do inovabra, do Bradesco, aponta que 53% dos brasileiros já usam ferramentas de inteligência artificial com frequência semanal ou maior. O uso profissional chegou a 56% dos usuários em 2026, alta de 13 pontos percentuais em relação a 2024. O levantamento ouviu 2.400 pessoas entre agosto e outubro, com uma etapa qualitativa de 40 participantes, e mostra a IA presente em compras, trabalho e até em conselhos sobre decisões pessoais. Os dados reforçam que a adoção pelo consumidor avança mais rápido que a de muitas empresas brasileiras. Para as organizações, isso aumenta a pressão por políticas claras de uso, capacitação e produtos que incorporem IA no atendimento.",
+    "source_name": "Forbes Brasil",
+    "source_url": "https://forbes.com.br/forbes-tech/2026/12/mais-da-metade-dos-brasileiros-ja-usa-ia-algumas-vezes-por-semana-aponta-pesquisa/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Baseten capta US$ 3 bilhões e passa a valer US$ 30 bilhões com a corrida por inferência",
+    "summary": "A Baseten, startup que oferece infraestrutura para rodar modelos de IA em produção (inferência), anunciou uma rodada Série G de US$ 3 bilhões com avaliação de até US$ 30 bilhões, liderada por Sands Capital e Altimeter Capital. Segundo a imprensa, o aporte foi dividido em duas tranches, com avaliações de US$ 26 bilhões e US$ 30 bilhões. A empresa afirma que sua receita anualizada triplicou desde a captação anterior, em junho, quando foi avaliada em até US$ 13 bilhões. Em janeiro, a Baseten valia cerca de US$ 5 bilhões, o que mostra a velocidade de valorização do segmento. O movimento confirma que o dinheiro do setor está migrando do treinamento de modelos para a camada de execução, onde as empresas de fato pagam pelo uso da IA.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Venda de celulares desaba em 2026 e puxa queda da indústria de telecom, diz Abinee",
+    "summary": "A Abinee projeta que o Brasil vai fechar 2026 com cerca de 26,5 milhões de celulares vendidos, queda de aproximadamente 15% e o menor volume desde 2012, segundo as estimativas divulgadas em 3 de dezembro. O principal motivo é a crise global de memórias, que provocou cancelamentos de pedidos, renegociação de contratos e aumento de preços dos aparelhos, agravada por juros altos e crédito restrito. Com isso, a entidade estima contração real no faturamento da indústria de telecomunicações em 2026 e nova queda em 2027. O presidente da Abinee, Humberto Barbato, afirmou que 2027 ainda não será o ano da estabilidade, com normalização prevista apenas para 2028 ou 2029. Para operadoras, o cenário pode desacelerar a troca de aparelhos e a migração da base para o 5G.",
+    "source_name": "Teletime",
+    "source_url": "https://teletime.com.br/03/12/2026/venda-de-celular-telecom-2026-abinee/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "ABSOLAR projeta queda de 34% no mercado solar em 2027, enquanto baterias crescem",
+    "summary": "A Associação Brasileira de Energia Solar Fotovoltaica (ABSOLAR) projeta que as novas instalações solares no Brasil caiam cerca de 34% em 2027, para aproximadamente 6,9 GW, ante 10,4 GW estimados para 2026, o terceiro ano seguido de retração. Os investimentos devem recuar de R$ 46,2 bilhões para R$ 30,7 bilhões, e a potência acumulada deve chegar a 86,7 GW no fim de 2027. Entre as causas estão os cortes de geração (curtailment), os juros elevados, dificuldades de conexão à rede e mudanças regulatórias. Na direção oposta, a entidade prevê crescimento de cerca de 68% no armazenamento por baterias. O cenário indica uma mudança no setor, que passa a combinar geração solar com baterias para contornar os limites da rede.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/mercado-solar-brasileiro-2027-absolar/",
+    "tag": "Energia"
+  }
+]
