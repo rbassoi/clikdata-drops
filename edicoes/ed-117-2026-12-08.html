@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIKDATA DROPS — Edição #117 - Dezembro 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f0e8;
+    --accent: #c8401a;
+    --accent2: #1a3c5e;
+    --muted: #7a7060;
+    --rule: #d4cfc4;
+    --tag-bg: #1a3c5e;
+    --tag-color: #f5f0e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e3d8;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 680px;
+    margin: 40px auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 4px 4px 0 #c4bfb4, 8px 8px 0 #b4afa4;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    border-bottom: 3px double var(--ink);
+    padding: 0;
+    position: relative;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px 10px;
+    border-bottom: 1px solid var(--rule);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .masthead {
+    padding: 28px 32px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--ink);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 16px;
+  }
+
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--ink);
+  }
+
+  .masthead h1 span {
+    color: var(--accent);
+  }
+
+  .tagline {
+    margin-top: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .edition-bar {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 10px 32px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── INTRO ── */
+  .intro {
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .intro-dropcap {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 0.85;
+    color: var(--accent);
+    float: left;
+    margin-right: 4px;
+    margin-top: 6px;
+  }
+
+  .intro p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #2a2520;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 32px 0;
+    margin-bottom: 4px;
+  }
+
+  .section-flag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background: var(--tag-bg);
+    color: var(--tag-color);
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  .section-flag.red { background: var(--accent); }
+
+  .section-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  /* ── STORY CARD ── */
+  .story {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .story:last-of-type { border-bottom: none; }
+
+  .story-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .story-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 7px;
+  }
+
+  .story-source {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+  }
+
+  .story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+
+  .story h2 em {
+    font-style: italic;
+    color: var(--accent2);
+  }
+
+  .story p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: #2a2520;
+  }
+
+  .story .number-callout {
+    float: right;
+    margin: 0 0 8px 18px;
+    text-align: center;
+    border: 2px solid var(--ink);
+    padding: 12px 16px;
+    min-width: 88px;
+  }
+
+  .story .number-callout .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+  }
+
+  .story .number-callout .num-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 4px;
+  }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    border: none;
+    border-top: 3px double var(--ink);
+    margin: 8px 32px 0;
+  }
+
+  /* ── DESTAQUE BRASIL ── */
+  .brasil-strip {
+    background: var(--accent2);
+    color: var(--paper);
+    padding: 6px 32px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brasil-strip::before {
+    content: '▶';
+    font-size: 8px;
+  }
+
+  /* ── STAT ROW ── */
+  .stat-row {
+    display: flex;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .stat-item {
+    flex: 1;
+    padding: 20px 24px;
+    border-right: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent2);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* ── PULLQUOTE ── */
+  .pullquote {
+    margin: 0;
+    padding: 24px 40px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: #ede8de;
+  }
+
+  .pullquote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--ink);
+    text-align: center;
+  }
+
+  .pullquote cite {
+    display: block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    font-style: normal;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px 32px;
+    border-top: 3px double var(--accent);
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+
+  .footer-brand span { color: var(--accent); }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+  }
+
+  .footer-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: #888;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .footer-bottom {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: #555;
+    letter-spacing: 0.06em;
+    line-height: 1.6;
+  }
+
+  .routine-badge {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--accent);
+    color: white;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+  }
+
+
+  .story-source a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--muted);
+    transition: color 0.15s;
+  }
+  .story-source a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent2);
+    padding-bottom: 1px;
+  }
+  .read-more:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .wrapper { margin: 0; box-shadow: none; }
+    .masthead h1 { font-size: 38px; }
+    .stat-row { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--rule); }
+    .header-top { flex-direction: column; gap: 4px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>Edição #117</span>
+      <span>8 de dezembro de 2026</span>
+      <span>Diária · IA &amp; Transformação</span>
+    </div>
+    <div class="masthead">
+      <h1>CLIKDATA<span style="color:var(--accent)">·</span>DROPS</h1>
+      <p class="tagline">IA · Tecnologia · Transformação Digital · Edições Terças, Quintas</p>
+    </div>
+    <div class="edition-bar">
+      <span>🌍 Mundo</span>
+      <span>🇧🇷 Brasil</span>
+      <span>📊 Números</span>
+      <span>💡 Perspectiva</span>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <p>
+      <span class="intro-dropcap">A</span>
+      capacidade dos modelos de fronteira virou assunto de segurança nacional. Depois de as agências americanas alertarem que descobertas feitas por IA afetam parte da criptografia em uso, o bitcoin desabou e a NSA teria pedido à OpenAI e à Anthropic que pausem essas pesquisas. Na mesma semana, hackers ligados à China teriam usado uma ferramenta de IA para invadir redes do governo dos EUA, e a Anthropic recusou entregar ao Parlamento britânico a versão integral de um relatório de segurança. Do lado corporativo, a Pfizer mostra como a IA já atravessa toda a cadeia de desenvolvimento de medicamentos. No Brasil, o TCU destravou o projeto de IA soberana do Serpro.
+    </p>
+  </section>
+
+  <!-- ═══ MUNDO ═══ -->
+  <div class="section-header">
+    <span class="section-flag red">🌍 Mundo</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Segurança &amp; Criptografia</span>
+      <span class="story-source"><a href="https://www.axios.com/2026/12/03/bitcoin-crypto-encryption-ai" target="_blank">Axios · Cybernews · Cybersecurity Dive</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">~13%</span>
+      <span class="num-label">queda do bitcoin<br>após o alerta</span>
+    </div>
+    <h2>IA encontra brechas na criptografia, <em>bitcoin desaba</em> e NSA pede freio às pesquisas</h2>
+    <p>Em declaração conjunta, a NSA, a CISA e o Escritório do Diretor Nacional de Cibersegurança dos EUA informaram que empresas americanas de IA comunicaram descobertas que "impactam a segurança de parte da criptografia em uso hoje". As agências dizem que não há ameaça imediata e generalizada, mas orientaram a acelerar a migração para criptografia pós-quântica, movimento apoiado por Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle. O mercado reagiu: o bitcoin caiu cerca de 13%, para menos de US$ 53 mil, o menor nível desde agosto de 2024, já que ele e o Ethereum dependem de criptografia de curva elíptica. Na sequência, o New York Times relatou que a NSA pediu às duas empresas que interrompam pesquisas de criptografia com seus modelos e concentrem trabalhos futuros em equipes pequenas coordenadas com a agência. Nem a NSA nem as empresas confirmaram o pedido. O episódio mostra que o que os modelos de fronteira conseguem descobrir já é tratado como questão de Estado.</p>
+    <a href="https://cybernews.com/ai-news/openai-anthropic-encryption-research/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Cibersegurança &amp; Geopolítica</span>
+      <span class="story-source"><a href="https://www.khaleejtimes.com/americas/china-linked-hackers-used-ai-breach-us-agencies" target="_blank">Khaleej Times · Reuters / NYT</a></span>
+    </div>
+    <h2>Hackers ligados à China teriam usado <em>ferramenta de IA</em> para invadir redes da CIA e do FBI</h2>
+    <p>Segundo investigação do New York Times, repercutida pela Reuters, autoridades americanas suspeitam que um grupo ligado à China usou uma ferramenta de IA chamada Artex para invadir sistemas do governo dos EUA, incluindo redes usadas pela CIA, pelo FBI e pelo Departamento de Agricultura. A ferramenta automatiza etapas do ataque e permite atingir várias organizações em sequência rápida. Os investigadores ainda não sabem se informações sensíveis foram obtidas, e o alerta público do FBI sobre o Artex não atribuiu formalmente as invasões à China. Pequim rejeitou as acusações, e o presidente Donald Trump minimizou o caso. Somado ao ataque autônomo relatado pela Perplexity na semana passada, o episódio confirma que agentes de IA já fazem parte do arsenal ofensivo, e que a velocidade de resposta das defesas precisa acompanhar.</p>
+    <a href="https://www.khaleejtimes.com/americas/china-linked-hackers-used-ai-breach-us-agencies" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Regulação &amp; Transparência</span>
+      <span class="story-source"><a href="https://pt.dataconomy.com/2026/12/07/anthropic-recusa-pedido-do-parlamento-do-reino-unido-por-relatorio-nao-censurado-sobre-seguranca-de-ia/" target="_blank">Dataconomy · Unite.AI</a></span>
+    </div>
+    <h2>Anthropic recusa entregar ao Parlamento britânico <em>relatório de segurança sem cortes</em></h2>
+    <p>A Anthropic se recusou a fornecer ao comitê de Negócios, Inovação, Ciência e Comércio da Câmara dos Comuns do Reino Unido uma versão integral de um relatório da avaliadora independente METR, alegando informações comercialmente sensíveis que poderiam ajudar concorrentes. O documento avalia indícios de que a IA pode estar praticamente dobrando a velocidade da pesquisa interna da própria empresa, e a METR afirmou publicamente que partes importantes das evidências foram removidas antes da publicação. O presidente do comitê, Liam Byrne, respondeu pedindo o material em caráter confidencial até 11 de dezembro e usou o caso como argumento a favor de uma lei específica de segurança de IA. Como os poderes do comitê dependem de pressão política, e não de obrigação legal, o desfecho vai mostrar até onde reguladores conseguem enxergar dentro dos laboratórios de fronteira.</p>
+    <a href="https://pt.dataconomy.com/2026/12/07/anthropic-recusa-pedido-do-parlamento-do-reino-unido-por-relatorio-nao-censurado-sobre-seguranca-de-ia/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Transformação Digital &amp; Saúde</span>
+      <span class="story-source"><a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank">MIT Technology Review</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">US$ 5 bi</span>
+      <span class="num-label">captados pela<br>Isomorphic Labs</span>
+    </div>
+    <h2>Pfizer: a IA já afeta <em>todas as etapas</em> do desenvolvimento de medicamentos</h2>
+    <p>Em reportagem da MIT Technology Review, o chefe de P&amp;D da Pfizer, Chris Boshoff, descreve a velocidade com que a farmacêutica incorpora a IA às operações. A tecnologia já redige documentos regulatórios, analisa milhares de relatórios de segurança em dezenas de idiomas e apoia a descoberta de moléculas com o FLOWR, modelo generativo próprio da empresa. A matéria contrasta essa adoção gradual com apostas mais disruptivas, como a Isomorphic Labs, spin-off do Google que captou US$ 5 bilhões em novembro, mas ainda não iniciou testes em humanos. A leitura da revista é que a indústria farmacêutica está absorvendo a IA por dentro, como fez com a genômica, em vez de ser substituída por novos entrantes. É um caso concreto de transformação digital que gera ganhos operacionais antes mesmo dos grandes avanços científicos.</p>
+    <a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- ═══ BRASIL ═══ -->
+  <hr class="section-divider">
+  <div class="brasil-strip">TCU destrava a IA soberana do Serpro enquanto o brasileiro já usa IA toda semana</div>
+
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">🇧🇷 Brasil</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">R$ 100 mi</span>
+      <span class="stat-label">investimento privado previsto<br>na IA soberana Serpro–MeetKai</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">53%</span>
+      <span class="stat-label">dos brasileiros usam IA<br>ao menos semanalmente</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">+13 p.p.</span>
+      <span class="stat-label">no uso profissional de IA<br>entre 2024 e 2026</span>
+    </div>
+  </div>
+
+  <article class="story" style="border-bottom:none;">
+    <div class="story-meta">
+      <span class="story-tag">IA Soberana &amp; Setor Público</span>
+      <span class="story-source"><a href="https://congressoemfoco.com.br/noticia/132116/tcu-libera-parceria-entre-serpro-e-meetkai-para-criar-ia-soberana" target="_blank">Congresso em Foco · Forbes Brasil</a></span>
+    </div>
+    <h2>TCU revoga cautelar e libera parceria Serpro–MeetKai para a <em>IA soberana</em> brasileira</h2>
+    <p>O plenário do Tribunal de Contas da União revogou, por unanimidade, a medida cautelar que desde setembro suspendia o contrato entre o Serpro e a MeetKai Brasil para desenvolver uma inteligência artificial soberana para o governo. A disputa começou quando a concorrente WideLabs questionou a seleção, alegando que a MeetKai usou a experiência da matriz americana para vencer. O presidente do TCU, ministro Vital do Rêgo, advertiu que os recursos aplicados a partir de agora correm por conta e risco das duas empresas, já que a contratação ainda pode ser anulada no julgamento de mérito. Segundo a MeetKai, a implantação deve envolver cerca de R$ 100 milhões em investimentos privados. A demanda existe: a pesquisa "IA na Vida Real", da consultoria Talk com apoio do inovabra, do Bradesco, mostra que 53% dos brasileiros já usam IA semanalmente e que o uso profissional chegou a 56%, alta de 13 pontos sobre 2024.</p>
+    <a href="https://congressoemfoco.com.br/noticia/132116/tcu-libera-parceria-entre-serpro-e-meetkai-para-criar-ia-soberana" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- PULLQUOTE -->
+  <div class="pullquote">
+    <blockquote>
+      "Quando um modelo de IA consegue abalar a confiança na criptografia, a pergunta deixa de ser se a empresa usa IA e passa a ser quão rápido ela consegue trocar as fundações da própria segurança."
+    </blockquote>
+    <cite>— Leitura editorial Clikdata Drops sobre o alerta da NSA</cite>
+  </div>
+
+  <!-- PERSPECTIVA -->
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">💡 Perspectiva</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story" style="border-bottom:none; padding-bottom:28px;">
+    <h2>O que esses sinais significam para <em>líderes de transformação</em></h2>
+    <p style="margin-bottom:12px;">Três leituras práticas desta edição:</p>
+    <p style="margin-bottom:10px;"><strong>1. Criptografia pós-quântica saiu do roadmap e entrou na agenda.</strong> O alerta das agências americanas antecipa uma migração que muitas empresas tratavam como tema para o fim da década. Comece pelo inventário: onde a organização usa RSA e curvas elípticas (certificados, VPNs, assinaturas, integrações com parceiros e bancos)? Sem esse mapa, não há como priorizar a troca quando fornecedores e reguladores começarem a exigir prazos.</p>
+    <p style="margin-bottom:10px;"><strong>2. Transparência de IA vai virar cláusula de contrato.</strong> Se nem um parlamento consegue ver a versão integral de um relatório de segurança, clientes corporativos dificilmente verão. Ao contratar modelos e agentes, negocie desde já acesso a avaliações independentes, notificação de incidentes e direito de auditoria. É o tipo de exigência que fica muito mais difícil de incluir depois da assinatura.</p>
+    <p><strong>3. Transformação real é incremental e transversal.</strong> O caso Pfizer mostra ganhos vindos de tarefas pouco glamorosas, como documentos regulatórios e triagem de relatórios, distribuídas por toda a cadeia. Para empresas brasileiras, com uma população que já usa IA toda semana e um Estado que avança na IA soberana, o caminho é o mesmo: escolher processos documentais de alto volume, medir o ganho e escalar, em vez de esperar pela grande ruptura.</p>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">CLIKDATA<span>·</span>DROPS</div>
+
+      </div>
+      <div class="footer-links">
+        <a href="https://clikdata.com.br" target="_blank">clikdata.com.br</a>
+        <a href="#">Arquivos anteriores</a>
+        <a href="#">Descadastrar</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Publicado em 8 de dezembro de 2026 · Edição #117 · clikdata.com.br<br>
+      Este digest é gerado automaticamente com curadoria editorial humana.<br>
+      Fontes: Axios, Cybernews, Cybersecurity Dive, Khaleej Times, Reuters, Dataconomy, Unite.AI, MIT Technology Review, Congresso em Foco, Forbes Brasil.
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
