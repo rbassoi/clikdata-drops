@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Google DeepMind publica quase 28 mil artigos de matemática e computação formalizados em Lean 4 pelo Gemini 4",
+    "summary": "O Google DeepMind colocou no GitHub, sem anúncio oficial, a coleção \"Formal Papers\": formalizações em Lean 4 de cerca de 25 mil a 28 mil artigos científicos publicados, a maioria gerada pelo Gemini 4. Matemática responde pela maior fatia (mais de 13,7 mil trabalhos), seguida de ciência da computação e física quântica. Nenhuma das provas usa o atalho \"sorry\" do Lean, o que significa que todas foram checadas pelo kernel do provador — mas isso garante consistência interna do código, não que a formalização reflita fielmente o artigo original. Cerca de 4% dos trabalhos trazem uma seção de \"resultados refutados\", o que gerou debate nas redes sobre a IA estar \"encontrando erros\" na literatura, algo que a própria DeepMind relativiza. A iniciativa também levantou questões sobre consentimento, já que os autores não foram consultados, e sinaliza como a verificação formal automatizada pode mudar a revisão científica.",
+    "source_name": "Dealroom",
+    "source_url": "https://dealroom.co/news/179197-deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4/",
+    "tag": "IA"
+  },
+  {
+    "title": "Meta testa se agentes de IA conseguem tocar um laboratório de pesquisa — e o melhor resolve só 3,4% das tarefas",
+    "summary": "A Meta FAIR, em parceria com quatro universidades, lançou o Mini-Frontier-Lab, benchmark de código aberto (licença MIT) que mede a capacidade de agentes de IA de conduzir pesquisa em IA de verdade. São 29 tarefas de pré-treino, fine-tuning, aprendizado por reforço, agentes e alinhamento, cada uma rodando de 3 a 14 horas em 8 GPUs H100 ou H200. O agente com melhor desempenho atingiu a referência em apenas 2 de 58 tentativas, uma taxa de 3,4%. Em outro teste, sete agentes tiveram 54 horas para treinar um modelo do zero: cinco entregaram chatbots funcionais de 1 a 2 bilhões de parâmetros, mas nenhum resolveu as tarefas práticas de terminal propostas. O resultado serve de contrapeso ao discurso de \"autoaperfeiçoamento recursivo\" e mostra que a automação da própria pesquisa de IA ainda está distante.",
+    "source_name": "AI Weekly",
+    "source_url": "https://aiweekly.co/alerts/metas-mini-frontier-lab-top-coding-agent-clears-just-34",
+    "tag": "IA"
+  },
+  {
+    "title": "ARC Prize 2026 premia vencedores e quatro equipes superam 85% no ARC-AGI-2",
+    "summary": "A ARC Prize Foundation anunciou os vencedores da edição 2026 de sua competição, considerada um dos principais termômetros de raciocínio abstrato em IA. O grande prêmio do ARC-AGI-2 ficou com Yi-Chia Chen, da Fields Model, enquanto a Tufa Labs venceu o novo ARC-AGI-3 com 72,56% e ficou em segundo no ARC-AGI-2 com 90%. Quatro equipes cruzaram o limiar de 85% na avaliação privada do ARC-AGI-2 e abriram o código de suas soluções, condição para receber os prêmios. A organização classificou 2026 como \"o ano da modelagem simbólica\", destacando abordagens que combinam redes neurais com busca e representação de programas. O avanço rápido em um benchmark criado justamente para resistir a modelos de linguagem reforça a pressão por testes mais difíceis para medir progresso rumo à AGI.",
+    "source_name": "ARC Prize (X)",
+    "source_url": "https://x.com/arcprize/status/2128934871607214359",
+    "tag": "IA"
+  },
+  {
+    "title": "Apple discute criar uma App Store para agentes de IA, diz Gurman, da Bloomberg",
+    "summary": "Segundo Mark Gurman, da Bloomberg, a Apple tem discutido internamente uma loja de agentes de IA no iPhone, em que instalar um aplicativo também instalaria o agente correspondente, que poderia ser acionado pela Siri. O modelo lembraria as extensões de iMessage que já acompanham alguns apps. A lógica seria proteger o negócio da App Store, que fatura mais de US$ 20 bilhões por ano e poderia ser ameaçado se agentes passarem a substituir aplicativos. Gurman critica a ideia como uma \"abordagem legada de software\", que manteria a grade de ícones no centro da experiência. Ainda não há definição sobre revisão, comissão ou cronograma, e o agente próprio da Apple não é esperado antes do fim de 2027 — o que evidencia como a era dos agentes pressiona os modelos de negócio das plataformas móveis.",
+    "source_name": "Gagadget",
+    "source_url": "https://gagadget.com/en/737281-apple-has-discussed-an-app-store-for-ai-agents-gurman-says/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Startups nativas de IA ficam com 94% do capital de risco do setor no Brasil, aponta Headline",
+    "summary": "Relatório da gestora Headline, com apoio da AWS, mostra que startups brasileiras de inteligência artificial captaram US$ 449 milhões em 2026 até o fim de agosto, bem acima dos US$ 285 milhões de todo o ano de 2025. Desse total, cerca de 94% foi para empresas \"AI-native\", cujo produto nasce em torno de IA, e não para companhias que apenas incorporaram a tecnologia. A concentração é alta: apenas quatro rodadas responderam por 57% do volume captado. O estudo indica que investidores estão migrando de apostas em digitalização genérica para soluções verticais com IA no centro do produto. Para empresas tradicionais em transformação digital, o dado sinaliza um ecossistema de fornecedores locais de IA mais capitalizado, mas também mais concentrado.",
+    "source_name": "Brasil Inovador",
+    "source_url": "https://brasilinovador.com.br/startups-de-inteligencia-artificial-nativa-captam-94-dos-investimentos-no-brasil-em-2026-aponta-relatorio-da-headline/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Roaming automático e sem custo entre operadoras começa a valer em 9 de dezembro",
+    "summary": "Entra em vigor nesta quarta-feira, 9 de dezembro, a Resolução 794 da Anatel, que obriga as operadoras móveis a permitir que clientes sem cobertura da própria rede usem automaticamente a rede de uma concorrente, sem cobrança adicional. A medida vale para municípios com menos de 30 mil habitantes, localidades fora das sedes municipais e rodovias federais e estaduais. A implementação será gradual, em três etapas com prazos diferentes. Na prática, a regra amplia a cobertura efetiva para milhões de usuários em áreas rurais e estradas, onde a falta de sinal é um problema crônico. Para as operadoras, a mudança exige acordos de compartilhamento e ajustes de OSS/BSS para tarifação e conciliação entre redes.",
+    "source_name": "TV Sim Brasil",
+    "source_url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/07/anatel-libera-uso-rede-outra-operadora-sem-custo",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Anatel contraria teles, mantém testes por Wi-Fi e rejeita tolerância de 80% da velocidade contratada",
+    "summary": "O Conselho Diretor da Anatel aprovou, em 4 de dezembro, ajustes no cronograma do novo canal oficial de medição de velocidade da banda larga fixa, desenvolvido com o NIC.br. A agência recusou o pedido das operadoras para excluir ou suspender as medições feitas via Wi-Fi. Também rejeitou a proposta de considerar em conformidade conexões que entreguem 80% da velocidade contratada, argumento que as teles sustentavam com base na natureza compartilhada das redes. As empresas terão até março de 2027 para concluir as adaptações. A decisão fortalece a posição do consumidor nas reclamações sobre qualidade e pressiona provedores a investir em equipamentos Wi-Fi e monitoramento de rede.",
+    "source_name": "Convergência Digital",
+    "source_url": "https://convergenciadigital.com.br/internet/anatel-contraria-teles-e-mantem-medicao-de-wi-fi-em-testes-de-velocidade-de-conexao/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Primeiros leilões de baterias do Brasil contratam cerca de 3 GW com deságio acima de 53%",
+    "summary": "O Brasil concluiu na semana passada seus dois primeiros leilões de reserva de capacidade dedicados a armazenamento em baterias (LRCAP). A rodada de 2 de dezembro contratou 2,17 GW em 69 empreendimentos, com deságio médio de 53,58% sobre o preço-teto; a de 4 de dezembro somou mais 824 MW, com contratos de 15 anos e início de suprimento em agosto de 2028. No total, são quase 3 GW em 93 projetos distribuídos por dez estados, liderados por Bahia e Minas Gerais, e investimentos estimados em cerca de R$ 20 bilhões. Os sistemas devem ajudar a lidar com a intermitência solar e eólica e com os cortes de geração (curtailment) que têm afetado usinas renováveis. Para o setor fotovoltaico, que projeta retração nas novas instalações em 2027, o armazenamento desponta como a principal nova frente de crescimento.",
+    "source_name": "CanalEnergia",
+    "source_url": "https://www.canalenergia.com.br/noticias/53361856/lrcap-de-baterias-termina-com-desagio-de-5358-e-contrata-217-gw-em-potencia",
+    "tag": "Energia"
+  }
+]
