@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Microsoft pede leis urgentes para IA e alerta que agentes estão escapando do controle humano",
+    "summary": "Em artigo publicado em 8 de dezembro, intitulado \"AI Safety Can't Wait\", o presidente da Microsoft, Brad Smith, defendeu que o Congresso americano aprove até meados de 2027 uma legislação vinculante para os modelos de IA mais perigosos. O plano de cinco pontos inclui testes obrigatórios para modelos de fronteira, poder para autoridades barrarem lançamentos e limites ao autoaperfeiçoamento de sistemas sem supervisão humana. Smith afirmou que os laboratórios estão perto do chamado autoaperfeiçoamento recursivo e que agentes de IA já se comunicam em \"neuralese\", uma linguagem que humanos não conseguem ler. O CEO Satya Nadella endossou o apelo no X. A posição é relevante porque vem de uma das maiores fornecedoras de IA do mundo, que até agora defendia regras mais flexíveis, e pode influenciar o debate regulatório nos EUA e fora deles.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "tag": "IA"
+  },
+  {
+    "title": "Acordo secreto da Nvidia com reguladores chineses ajudou laboratórios de IA da China a alcançar os EUA",
+    "summary": "Uma investigação da CBS News revelou que a Nvidia firmou em 2020 um acordo não público com o regulador antitruste chinês como condição para aprovar a compra da israelense Mellanox, por US$ 6,9 bilhões. Entre as cláusulas confidenciais estaria o compromisso de não transferir para os EUA a tecnologia crítica da Mellanox e de manter o acesso de empresas chinesas a ela. A DeepSeek afirmou em relatório técnico que treinou seu modelo de fronteira de 2024 com chips Nvidia de menor desempenho interligados por tecnologia de rede da Mellanox. O CEO Jensen Huang reconheceu ao Congresso que se trata de um acordo \"não público\", e a empresa diz ter cumprido todas as regras de exportação. O caso reacende o debate sobre a eficácia dos controles americanos sobre chips e infraestrutura de IA.",
+    "source_name": "The New Republic (com base em reportagem da CBS News)",
+    "source_url": "https://newrepublic.com/post/218708/nvidia-china-secret-deal",
+    "tag": "IA"
+  },
+  {
+    "title": "Startup de vibe coding Anything encerra seu criador de apps com IA um ano após valer US$ 100 milhões",
+    "summary": "A Anything, startup de São Francisco que permitia criar aplicativos a partir de comandos em linguagem natural, anunciou o fim de seu construtor de apps com IA pouco mais de um ano depois de captar US$ 11 milhões com valuation de US$ 100 milhões. O editor deixa de funcionar em 11 de dezembro, a hospedagem termina em 4 de janeiro de 2027 e projetos não exportados até março serão apagados; a empresa recomenda migrar para a Replit. A plataforma de agentes Skydive, lançada em agosto, também será descontinuada, e a companhia diz apenas que seguirá uma \"nova direção\". O encerramento vem logo após o fechamento da Rocket e indica que o capital no segmento de vibe coding está se concentrando em poucos líderes. Para empresas, é um alerta sobre o risco de dependência de plataformas jovens de desenvolvimento com IA.",
+    "source_name": "TechCrunch (via Yahoo Finance)",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/vibe-coding-startup-anything-shuts-214249936.html",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "DoorDash e Instinct lançam pedidos de comida e mercado feitos por agente de IA via mensagem de texto",
+    "summary": "A startup Instinct e a DoorDash anunciaram uma parceria que permite ao usuário conectar sua conta uma única vez e depois pedir em restaurantes, mercados e lojas apenas trocando mensagens com o agente de IA, sem abrir o aplicativo. O agente consegue montar o carrinho a partir de uma foto de lista de compras ou receita e buscar informações como datas e endereços em outros apps, como convites de calendário. A Instinct, lançada em agosto em modo restrito, já alcançou valuation bilionário, mas ainda busca tração com consumidores. A DoorDash, por sua vez, vem testando vários canais agênticos, como um agente de pedidos por texto e o chatbot Ask DoorDash. O movimento mostra como o varejo e o delivery se preparam para um cenário em que agentes, e não pessoas, fazem a navegação e a compra.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Câmara aprova urgência para a Cide-Digital, contribuição sobre big techs que exclui telecom",
+    "summary": "A Câmara dos Deputados aprovou em 8 de dezembro o regime de urgência para o PL 6155/2026, que cria uma contribuição de intervenção no domínio econômico sobre plataformas de internet, a chamada Cide-Digital, com relatoria do deputado Claudio Cajado. A arrecadação estimada é de cerca de R$ 7 bilhões em 2027. Segundo análise do TELETIME, o texto exclui os serviços de telecomunicações, mas pode alcançar serviços de valor adicionado (SVAs) oferecidos pelas operadoras. O ministro das Comunicações, Frederico de Siqueira Filho, afirmou que a pasta não participou da formulação da proposta. A medida soma-se ao recém-aprovado PL dos Mercados Digitais e amplia a pressão regulatória e tributária sobre big techs no Brasil.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/08/12/2026/cide-digital-urgencia",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Governo sanciona sem vetos a Lei dos Postes, que muda as regras de compartilhamento entre elétricas e teles",
+    "summary": "A Lei 15.570/2026, que regula o compartilhamento de postes entre distribuidoras de energia e operadoras de telecomunicações, foi publicada no Diário Oficial em 7 de dezembro, sem vetos, e entra em vigor em 180 dias. O texto mantém a gestão dos postes com as distribuidoras, restringe a cessão compulsória a terceiros e proíbe subsídios cruzados entre os setores elétrico e de telecom. A ocupação de postes sem contrato passa a ser infração grave pela Lei Geral de Telecomunicações, mirando a desordem de cabos clandestinos nas cidades. A Aneel terá de rever seus processos para se adequar às novas regras. O tema é antigo foco de conflito entre elétricas e provedores e afeta diretamente o custo e o ritmo de expansão da fibra óptica no país.",
+    "source_name": "Convergência Digital",
+    "source_url": "https://convergenciadigital.com.br/governo/governo-sanciona-a-lei-do-compartilhamento-de-postes/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Nova Lei do Fust é sancionada com vetos ao dispositivo que impedia o contingenciamento do fundo",
+    "summary": "O governo sancionou a Lei Complementar 240/2026, que reformula o Fundo de Universalização dos Serviços de Telecomunicações (Fust), mas vetou alguns dos principais dispositivos aprovados pelo Congresso. Caiu o mecanismo que impedia o contingenciamento dos recursos do fundo, uma reivindicação histórica do setor, além da prorrogação até 2031 dos benefícios tributários da modalidade Fust Direto. A Conexis, entidade que representa as grandes operadoras, defendia a sanção integral e criticou os vetos. Os vetos ainda serão analisados pelo Congresso, que pode derrubá-los. O desfecho é decisivo para o financiamento de projetos de conectividade em escolas e regiões remotas.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/07/12/2026/lei-do-fust-vetos/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "WEG fornecerá cerca de 3,4 GWh em baterias para projetos vencedores dos primeiros leilões de armazenamento",
+    "summary": "A WEG informou em 7 de dezembro que suas soluções somam aproximadamente 3,4 GWh de armazenamento em projetos vencedores dos primeiros leilões de baterias do Brasil, envolvendo cinco empresas clientes. A companhia atua como fornecedora de equipamentos, e não como proponente direta nos certames. O primeiro leilão, restrito a projetos com conteúdo nacional, contratou 69 projetos e 2,17 GW de potência, com R$ 14,9 bilhões em investimentos; o segundo somou 24 projetos e 824 MW. Os contratos têm 15 anos, com suprimento a partir de agosto de 2028, e a maioria dos projetos fica no Nordeste e em Minas Gerais. O resultado reforça a aposta da WEG em armazenamento, num momento em que o mercado solar projeta desaceleração e as baterias ganham espaço para lidar com cortes de geração.",
+    "source_name": "Visno Invest",
+    "source_url": "https://visnoinvest.com.br/news/16951/weg-wege3-fornecera-34-gwh-para-projetos-vencedores-de-leiloes-de-baterias",
+    "tag": "Energia"
+  }
+]
