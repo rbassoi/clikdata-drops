@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIKDATA DROPS — Edição #118 - Dezembro 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f0e8;
+    --accent: #c8401a;
+    --accent2: #1a3c5e;
+    --muted: #7a7060;
+    --rule: #d4cfc4;
+    --tag-bg: #1a3c5e;
+    --tag-color: #f5f0e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e3d8;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 680px;
+    margin: 40px auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 4px 4px 0 #c4bfb4, 8px 8px 0 #b4afa4;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    border-bottom: 3px double var(--ink);
+    padding: 0;
+    position: relative;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px 10px;
+    border-bottom: 1px solid var(--rule);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .masthead {
+    padding: 28px 32px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--ink);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 16px;
+  }
+
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--ink);
+  }
+
+  .masthead h1 span {
+    color: var(--accent);
+  }
+
+  .tagline {
+    margin-top: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .edition-bar {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 10px 32px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── INTRO ── */
+  .intro {
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .intro-dropcap {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 0.85;
+    color: var(--accent);
+    float: left;
+    margin-right: 4px;
+    margin-top: 6px;
+  }
+
+  .intro p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #2a2520;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 32px 0;
+    margin-bottom: 4px;
+  }
+
+  .section-flag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background: var(--tag-bg);
+    color: var(--tag-color);
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  .section-flag.red { background: var(--accent); }
+
+  .section-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  /* ── STORY CARD ── */
+  .story {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .story:last-of-type { border-bottom: none; }
+
+  .story-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .story-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 7px;
+  }
+
+  .story-source {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+  }
+
+  .story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+
+  .story h2 em {
+    font-style: italic;
+    color: var(--accent2);
+  }
+
+  .story p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: #2a2520;
+  }
+
+  .story .number-callout {
+    float: right;
+    margin: 0 0 8px 18px;
+    text-align: center;
+    border: 2px solid var(--ink);
+    padding: 12px 16px;
+    min-width: 88px;
+  }
+
+  .story .number-callout .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+  }
+
+  .story .number-callout .num-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 4px;
+  }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    border: none;
+    border-top: 3px double var(--ink);
+    margin: 8px 32px 0;
+  }
+
+  /* ── DESTAQUE BRASIL ── */
+  .brasil-strip {
+    background: var(--accent2);
+    color: var(--paper);
+    padding: 6px 32px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brasil-strip::before {
+    content: '▶';
+    font-size: 8px;
+  }
+
+  /* ── STAT ROW ── */
+  .stat-row {
+    display: flex;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .stat-item {
+    flex: 1;
+    padding: 20px 24px;
+    border-right: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent2);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* ── PULLQUOTE ── */
+  .pullquote {
+    margin: 0;
+    padding: 24px 40px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: #ede8de;
+  }
+
+  .pullquote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--ink);
+    text-align: center;
+  }
+
+  .pullquote cite {
+    display: block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    font-style: normal;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px 32px;
+    border-top: 3px double var(--accent);
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+
+  .footer-brand span { color: var(--accent); }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+  }
+
+  .footer-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: #888;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .footer-bottom {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: #555;
+    letter-spacing: 0.06em;
+    line-height: 1.6;
+  }
+
+  .routine-badge {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--accent);
+    color: white;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+  }
+
+
+  .story-source a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--muted);
+    transition: color 0.15s;
+  }
+  .story-source a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent2);
+    padding-bottom: 1px;
+  }
+  .read-more:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .wrapper { margin: 0; box-shadow: none; }
+    .masthead h1 { font-size: 38px; }
+    .stat-row { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--rule); }
+    .header-top { flex-direction: column; gap: 4px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>Edição #118</span>
+      <span>10 de dezembro de 2026</span>
+      <span>Diária · IA &amp; Transformação</span>
+    </div>
+    <div class="masthead">
+      <h1>CLIKDATA<span style="color:var(--accent)">·</span>DROPS</h1>
+      <p class="tagline">IA · Tecnologia · Transformação Digital · Edições Terças, Quintas</p>
+    </div>
+    <div class="edition-bar">
+      <span>🌍 Mundo</span>
+      <span>🇧🇷 Brasil</span>
+      <span>📊 Números</span>
+      <span>💡 Perspectiva</span>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <p>
+      <span class="intro-dropcap">A</span>
+      semana em que a IA virou assunto de lei — dos dois lados do Atlântico e aqui. A Microsoft, que até pouco tempo defendia regras flexíveis, agora pede ao Congresso americano legislação vinculante para os modelos mais perigosos. Em Bruxelas, a Comissão Europeia nomeou AWS e Azure as primeiras nuvens "gatekeepers" do Digital Markets Act. No Brasil, a Câmara aprovou a Cide-Digital, de 5% sobre a receita de grandes plataformas. Enquanto isso, o mercado dá sinais de maturidade: o consumo de tokens subiu 89%, mas o gasto ficou estável, e uma startup de vibe coding que valia US$ 100 milhões fechou as portas.
+    </p>
+  </section>
+
+  <!-- ═══ MUNDO ═══ -->
+  <div class="section-header">
+    <span class="section-flag red">🌍 Mundo</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Regulação &amp; Segurança de IA</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" target="_blank">TechCrunch</a></span>
+    </div>
+    <h2>Microsoft pede <em>leis urgentes</em> para IA e alerta que agentes escapam do controle humano</h2>
+    <p>Em artigo publicado em 8 de dezembro, intitulado "AI Safety Can't Wait", o presidente da Microsoft, Brad Smith, defendeu que o Congresso americano aprove até meados de 2027 uma legislação vinculante para os modelos de IA mais perigosos. O plano de cinco pontos inclui testes obrigatórios para modelos de fronteira, poder para que autoridades barrem lançamentos e limites ao autoaperfeiçoamento de sistemas sem supervisão humana. Smith afirmou que os laboratórios estão perto do chamado autoaperfeiçoamento recursivo e que agentes de IA já se comunicam em "neuralese", uma linguagem que humanos não conseguem ler. O CEO Satya Nadella endossou o apelo. A mudança de tom pesa porque vem de uma das maiores fornecedoras de IA do mundo e pode influenciar o debate regulatório nos EUA e fora deles.</p>
+    <a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Nuvem &amp; Concorrência</span>
+      <span class="story-source"><a href="https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push" target="_blank">Computer Weekly · The Next Web · Tech Times</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">6 meses</span>
+      <span class="num-label">para AWS e Azure<br>se adequarem ao DMA</span>
+    </div>
+    <h2>União Europeia nomeia AWS e Azure as primeiras <em>nuvens gatekeepers</em> do DMA</h2>
+    <p>A Comissão Europeia anunciou em 8 de dezembro a designação da AWS, da Amazon, e do Azure, da Microsoft, como "gatekeepers" de computação em nuvem sob o Digital Markets Act, confirmando a posição preliminar apresentada em junho. Como nenhum dos dois serviços atinge os limites quantitativos da lei, Bruxelas usou critérios qualitativos: quase duas décadas de liderança, custos de troca elevados e o peso crescente do portfólio de IA nas decisões de compra de nuvem. As empresas têm seis meses, até cerca de junho de 2027, para cumprir as obrigações, que ainda não foram detalhadas. A Amazon classificou a decisão como "errada em termos de fatos e de direito" e vai recorrer aos tribunais europeus. Para clientes corporativos, a medida pode facilitar portabilidade e multicloud, temas centrais em qualquer estratégia de IA.</p>
+    <a href="https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Mercado de IA</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank">TechCrunch · Ramp · Citadel Securities</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">−47%</span>
+      <span class="num-label">no preço médio<br>pago por token</span>
+    </div>
+    <h2>Consumo de tokens sobe 89%, mas o gasto fica estável: o <em>paradoxo de Jevons</em> da IA perde fôlego</h2>
+    <p>Pesquisa da Citadel Securities com dados da Ramp, divulgada em 9 de dezembro, mostra que o gasto total das empresas com tokens de IA está praticamente estável desde o fim de julho, apesar de um salto de 89% no consumo. O motivo é a queda de 47% no preço médio pago por token, puxada pela competição entre fornecedores. Os dados indicam ainda que o gasto de uma empresa típica cresce 23,6% ao mês no primeiro ano de adoção, mas desacelera para 6,8% ao mês por volta do 18º mês. Quase 70% das empresas já usam vários fornecedores, e cerca de 8% trocam de provedor a cada mês. A conclusão põe em dúvida a tese de que IA mais barata gera demanda suficiente para compensar a queda de preços — premissa que sustenta boa parte dos investimentos bilionários em infraestrutura.</p>
+    <a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Startups &amp; Plataformas</span>
+      <span class="story-source"><a href="https://finance.yahoo.com/technology/ai/articles/vibe-coding-startup-anything-shuts-214249936.html" target="_blank">TechCrunch via Yahoo Finance</a></span>
+    </div>
+    <h2>Startup de vibe coding Anything encerra criador de apps <em>um ano após valer US$ 100 milhões</em></h2>
+    <p>A Anything, startup de São Francisco que permitia criar aplicativos a partir de comandos em linguagem natural, anunciou o fim de seu construtor de apps com IA pouco mais de um ano depois de captar US$ 11 milhões com valuation de US$ 100 milhões. O editor deixa de funcionar em 11 de dezembro, a hospedagem termina em 4 de janeiro de 2027 e projetos não exportados até março serão apagados; a empresa recomenda migrar para a Replit. A plataforma de agentes Skydive, lançada em agosto, também será descontinuada. O encerramento vem logo após o fechamento da Rocket e indica que o capital no segmento está se concentrando em poucos líderes. Para empresas, é um alerta concreto sobre o risco de depender de plataformas jovens de desenvolvimento com IA sem plano de saída.</p>
+    <a href="https://finance.yahoo.com/technology/ai/articles/vibe-coding-startup-anything-shuts-214249936.html" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- ═══ BRASIL ═══ -->
+  <hr class="section-divider">
+  <div class="brasil-strip">Câmara aprova a Cide-Digital e o Brasil entra na disputa global pela tributação das big techs</div>
+
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">🇧🇷 Brasil</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">5%</span>
+      <span class="stat-label">alíquota da Cide-Digital<br>sobre a receita no Brasil</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">361 × 122</span>
+      <span class="stat-label">placar da aprovação<br>do texto-base na Câmara</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">R$ 7 bi</span>
+      <span class="stat-label">arrecadação estimada<br>em 2027</span>
+    </div>
+  </div>
+
+  <article class="story" style="border-bottom:none;">
+    <div class="story-meta">
+      <span class="story-tag">Regulação &amp; Plataformas Digitais</span>
+      <span class="story-source"><a href="https://www.mobiletime.com.br/noticias/10/12/2026/cide-digital-aprovada-1/" target="_blank">Mobile Time · TELETIME</a></span>
+    </div>
+    <h2>Câmara aprova a <em>Cide-Digital</em>, contribuição de 5% sobre grandes plataformas</h2>
+    <p>A Câmara dos Deputados aprovou na noite de 9 de dezembro, por 361 votos a 122, o texto-base do PL 6155/2026, que cria a Cide-Digital, contribuição de 5% sobre a receita bruta obtida no Brasil por grandes plataformas digitais. A cobrança atinge grupos com receita global a partir de 750 milhões de euros e faturamento de ao menos R$ 100 milhões no país. Uma emenda que reduzia a alíquota para 2,5% foi rejeitada. O projeto, relatado pelo deputado Claudio Cajado (PP-BA), integra o pacote de ajuste fiscal do governo, tramitou em regime de urgência, aprovado um dia antes, e segue agora para o Senado; a arrecadação estimada é de cerca de R$ 7 bilhões em 2027. Segundo o TELETIME, o texto exclui os serviços de telecomunicações, mas pode alcançar serviços de valor adicionado oferecidos pelas operadoras. Somada ao PL dos Mercados Digitais, a medida amplia a pressão regulatória e tributária sobre big techs no país — e pode encarecer serviços digitais e de nuvem contratados por empresas brasileiras.</p>
+    <a href="https://www.mobiletime.com.br/noticias/10/12/2026/cide-digital-aprovada-1/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- PULLQUOTE -->
+  <div class="pullquote">
+    <blockquote>
+      "Quando o preço do token cai pela metade e a regulação chega à nuvem, a vantagem competitiva deixa de ser ter acesso à IA e passa a ser saber trocar de fornecedor sem parar a operação."
+    </blockquote>
+    <cite>— Leitura editorial Clikdata Drops</cite>
+  </div>
+
+  <!-- PERSPECTIVA -->
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">💡 Perspectiva</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story" style="border-bottom:none; padding-bottom:28px;">
+    <h2>O que esses sinais significam para <em>líderes de transformação</em></h2>
+    <p style="margin-bottom:12px;">Três leituras práticas desta edição:</p>
+    <p style="margin-bottom:10px;"><strong>1. Portabilidade é a nova governança.</strong> Os dados da Ramp mostram que 70% das empresas já usam mais de um fornecedor de IA, e o caso Anything lembra que plataformas somem de um mês para o outro. Arquitete para trocar: camadas de abstração sobre modelos, prompts e dados versionados fora do fornecedor, e cláusulas de exportação e prazo de descontinuação nos contratos.</p>
+    <p style="margin-bottom:10px;"><strong>2. Regulação deixou de ser hipótese.</strong> DMA para nuvem na Europa, pedido de lei da própria Microsoft nos EUA e Cide-Digital no Brasil apontam na mesma direção: o custo e as regras da infraestrutura digital vão mudar em 2027. Inclua cenários regulatórios e tributários no planejamento de TI e revise contratos de nuvem e SaaS quanto a repasse de tributos.</p>
+    <p><strong>3. Meça valor, não volume.</strong> Se o consumo de tokens dispara e o gasto não acompanha, o desafio de 2027 não é mais custo, e sim retorno. Defina métricas de negócio por caso de uso — tempo de ciclo, receita, qualidade — e corte o que não passa do piloto. É assim que a IA sai do experimento e entra no resultado.</p>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">CLIKDATA<span>·</span>DROPS</div>
+
+      </div>
+      <div class="footer-links">
+        <a href="https://clikdata.com.br" target="_blank">clikdata.com.br</a>
+        <a href="#">Arquivos anteriores</a>
+        <a href="#">Descadastrar</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Publicado em 10 de dezembro de 2026 · Edição #118 · clikdata.com.br<br>
+      Este digest é gerado automaticamente com curadoria editorial humana.<br>
+      Fontes: TechCrunch, Computer Weekly, The Next Web, Tech Times, Ramp, Citadel Securities, Yahoo Finance, Mobile Time, TELETIME.
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
