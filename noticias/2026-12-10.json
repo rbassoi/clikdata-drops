@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Senador Josh Hawley apresenta projeto de moratória para data centers de IA, o primeiro de um republicano",
+    "summary": "O senador republicano Josh Hawley (Missouri) apresentou nesta quarta-feira (9) o Moratorium on AI Data Centers Act, projeto que propõe pausar a construção de novos data centers de IA nos Estados Unidos. Até agora, propostas desse tipo vinham apenas da ala progressista democrata, como o projeto de Bernie Sanders no Senado e o de Alexandria Ocasio-Cortez na Câmara. Hawley vinha defendendo a pausa até que o Congresso garanta aos consumidores que a expansão da infraestrutura de IA não vai encarecer a conta de luz. A iniciativa mostra que a preocupação com consumo de energia e água dos data centers deixou de ser uma pauta de um só partido. Para as big techs, que planejam centenas de bilhões de dólares em novos campi, o sinal é de que o custo político da corrida por capacidade de computação está aumentando.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+    "tag": "IA"
+  },
+  {
+    "title": "Exa, startup de busca para agentes de IA, levanta US$ 500 milhões e passa a valer US$ 7 bilhões",
+    "summary": "A Exa Labs, que desenvolve um mecanismo de busca projetado para ser usado por agentes de IA e não por pessoas, anunciou uma rodada Série D de US$ 500 milhões liderada pela Menlo Ventures. A avaliação de US$ 7 bilhões representa mais que o triplo dos US$ 2,2 bilhões registrados em maio, quando a empresa captou US$ 250 milhões em rodada liderada pela Andreessen Horowitz. A Exa é uma das pioneiras de um segmento que cresce rapidamente: o de infraestrutura que permite a modelos e agentes consultar a web em tempo real com resultados estruturados. O salto de valor em apenas sete meses ilustra o apetite dos investidores por empresas que fornecem as peças de base da economia de agentes. Também indica que a busca, dominada por décadas pelo Google, está sendo redesenhada para um público de máquinas.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "tag": "IA"
+  },
+  {
+    "title": "Google lança os 'minis' do Gemini, subagentes que trabalham junto com o usuário no ambiente corporativo",
+    "summary": "O Google detalhou nesta quarta-feira (9) uma reformulação relevante de suas ofertas corporativas do Gemini, com destaque para os 'minis', uma nova variedade de subagentes com visual simpático, em forma de bolhas animadas. A proposta é que esses assistentes trabalhem em conjunto com o usuário, assumindo partes de tarefas de trabalho em vez de apenas responder perguntas. O lançamento acontece no mesmo dia em que a Meta ampliou seu agente Muse do Instagram para o Messenger e o Facebook, evidenciando a disputa entre as big techs pela interface de agentes. Para as empresas, a novidade reforça a tendência de distribuir o trabalho entre múltiplos agentes especializados coordenados por um assistente principal. O desafio, porém, continua sendo governança: controlar o que cada subagente acessa e executa dentro dos sistemas corporativos.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Brasil fecha 2026 com a inteligência artificial incorporada à rotina de empresas e consumidores",
+    "summary": "Um balanço publicado nesta quarta-feira (9) aponta que 2026 marcou a entrada definitiva da IA no cotidiano de empresas e consumidores brasileiros. Levantamento do Sebrae com a Meta indica que 52% dos empreendedores usaram ferramentas de IA nas duas semanas anteriores à pesquisa, sinal de que a tecnologia chegou também aos pequenos negócios. O ano foi marcado ainda pela chegada de anúncios ao ChatGPT, em agosto, o que mudou a forma como marcas disputam a atenção dos consumidores em assistentes conversacionais. Para as empresas, a pauta deixa de ser experimentação e passa a ser escala, integração a processos e mensuração de retorno. O desafio para 2027 é transformar a adoção difundida em ganhos reais de produtividade, com capacitação de equipes e governança de dados.",
+    "source_name": "Estado de Minas",
+    "source_url": "https://www.em.com.br/mundo-corporativo/2026/12/7551770-brasil-fecha-2026-com-ia-na-rotina-de-empresas-e-clientes.html",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Anatel rejeita pedido da Vivo para suspender obrigação de roaming nas rodovias",
+    "summary": "O presidente interino da Anatel, Alexandre Freire, negou o pedido da Telefônica Vivo para suspender a obrigação de oferecer roaming nas rodovias enquanto o Conselho Diretor analisa o recurso da operadora. Com isso, continua valendo o prazo de 240 dias contado a partir da Resolução nº 794/2026, publicada em 6 de novembro, para que as operadoras compartilhem cobertura nas estradas. A regra faz parte do pacote que tornou automático e sem custo extra o uso da rede de outra operadora em áreas sem cobertura da contratada, com implementação gradual a partir de 9 de dezembro. A Vivo, que tem a maior cobertura rodoviária do país, argumenta que a medida reduz o incentivo a investimentos próprios em infraestrutura. A decisão reforça a disposição da agência de priorizar a conectividade do usuário em trechos hoje sem sinal.",
+    "source_name": "Convergência Digital",
+    "source_url": "https://convergenciadigital.com.br/telecom/anatel-rejeita-recurso-da-vivo-para-suspender-obrigacao-de-roaming-nas-rodovias/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Reforma tributária: CBS de 10,5% a partir de 2027 vai ao Plenário do Senado e telecom teme maior carga do país",
+    "summary": "A Comissão de Assuntos Econômicos do Senado aprovou uma alíquota de referência de 10,5% para a CBS, o novo tributo federal sobre consumo criado pela reforma tributária, e o texto segue agora para o Plenário. O percentual fica abaixo dos 11,3% calculados pelo Tribunal de Contas da União em novembro. O setor de telecomunicações acompanha a definição com apreensão, já que teme ficar com uma das cargas tributárias mais pesadas da economia após a transição. A discussão acontece em paralelo a outros temas sensíveis para as operadoras, como a nova Lei do Fust e a proposta de Cide-Digital sobre big techs. Para o setor, a calibragem final das alíquotas terá impacto direto nos preços dos serviços e na capacidade de investimento em redes.",
+    "source_name": "Teletime",
+    "source_url": "https://teletime.com.br/09/12/2026/cbs-reforma-tributaria-senado/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "São Paulo atualiza normas de segurança contra incêndio que afetam usinas solares",
+    "summary": "O Corpo de Bombeiros do Estado de São Paulo atualizou o conjunto de normas de segurança contra incêndio aplicáveis a usinas solares fotovoltaicas. Na revisão, foi revogado um parecer técnico específico que tratava das usinas, e os requisitos passam a ser regidos pelas instruções técnicas atualizadas. A mudança afeta projetistas, integradores e investidores, que precisam rever projetos e processos de licenciamento de novas plantas no estado. São Paulo é um dos maiores mercados de geração solar do país, tanto em geração distribuída quanto em usinas de maior porte. Regras mais claras de prevenção a incêndios tendem a reduzir a insegurança jurídica e a elevar o padrão de qualidade das instalações.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/sao-paulo-norma-seguranca-incendios-usinas-solares/",
+    "tag": "Energia"
+  },
+  {
+    "title": "Brasil e China formam aliança com 38 instituições para desenvolver soluções para o setor elétrico",
+    "summary": "Brasil e China mantêm uma aliança que reúne 38 instituições dos dois países para desenvolver soluções tecnológicas para o setor elétrico. Entre as frentes prioritárias estão a previsão de geração solar e eólica com inteligência artificial e a manutenção preditiva de ativos. Esses temas ganham peso à medida que a participação de fontes intermitentes cresce na matriz brasileira e desafia a operação do sistema. A cooperação aproxima universidades, centros de pesquisa e empresas, aproveitando a liderança chinesa em equipamentos e digitalização de redes. Para o Brasil, a parceria pode acelerar a modernização da rede e ajudar a reduzir cortes de geração renovável, um dos principais problemas do setor em 2026.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/brasil-china-alianca-instituicoes-setor-eletrico/",
+    "tag": "Energia"
+  }
+]
