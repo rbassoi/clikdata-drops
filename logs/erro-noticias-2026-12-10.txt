@@ -1,0 +1,27 @@
+Rotina de notícias diárias — 2026-12-10
+
+O QUE FALHOU
+O workflow .github/workflows/wordpress-news-sync.yml publica de novo TODAS as notícias
+de noticias/*.json a cada execução, criando posts duplicados no WordPress.
+- Run 48288596133 (09/12): "Resumo: 376 criados, 0 atualizados, 0 sem alteração"
+- Run 48532511676 (10/12): "Resumo: 384 criados, 0 atualizados, 0 sem alteração"
+- Run 48532538671 (10/12, disparado pelo commit de ajuste 358f925): cancelado pela rotina
+  ao notar execuções simultâneas, mas antes disso já tinha criado 104 posts (duplicatas
+  de notícias de setembro/outubro).
+
+MOTIVO
+O manifesto wp-news-state.json nunca é commitado. O passo "Commit do manifesto" usa
+`git diff --quiet -- wp-news-state.json`, que ignora arquivos não rastreados. Como o
+arquivo ainda não existe em main, o diff sempre sai "sem alterações" ("Nada a commitar"),
+o manifesto se perde e a execução seguinte começa sem cache e cria tudo outra vez.
+Também falta um grupo de concorrência (`concurrency`), então dois pushes próximos
+geram execuções em paralelo.
+
+AÇÃO RECOMENDADA
+1. Trocar a verificação por algo que veja arquivos novos, por exemplo:
+   if [ -n "$(git status --porcelain -- wp-news-state.json)" ]; then ... fi
+2. Adicionar ao workflow: concurrency: { group: wordpress-news-sync, cancel-in-progress: false }
+3. Limpar os posts duplicados da categoria "Notícias" no WordPress (as URLs com sufixo
+   -2, -3... ou com datas repetidas) e gerar um wp-news-state.json correto antes do
+   próximo push em noticias/.
+A rotina diária não altera workflows nem scripts, então essa correção precisa ser feita manualmente.
