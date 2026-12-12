@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Time elege Dario Amodei, CEO da Anthropic, a Personalidade do Ano de 2026",
+    "summary": "A revista Time anunciou em 10 de dezembro que Dario Amodei, de 43 anos, cofundador e CEO da Anthropic, é a Personalidade do Ano de 2026. Em 2025, ele já havia aparecido na capa coletiva dos 'Arquitetos da IA'; agora é o único homenageado, e só o oitavo líder empresarial a receber o título sozinho. A revista o descreve como um 'profeta da era da IA', que encarna as contradições de uma corrida tecnológica que define a época. A Time lembra que a escolha reconhece influência, não endosso, e a cobertura cita os embates da Anthropic com o Pentágono e o governo Trump ao longo do ano. A escolha mostra que a IA deixou de ser só um tema de tecnologia e passou a ocupar o centro do debate político, econômico e social global.",
+    "source_name": "The Next Web",
+    "source_url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
+    "tag": "IA"
+  },
+  {
+    "title": "Getty Images perde recurso no Reino Unido: pesos de modelo de IA não são 'cópia infratora'",
+    "summary": "O Tribunal de Apelação do Reino Unido rejeitou por unanimidade, em 10 de dezembro, o recurso da Getty Images contra a Stability AI, criadora do Stable Diffusion. Os juízes entenderam que os pesos do modelo não constituem 'cópia infratora' das fotos da Getty, porque não armazenam as obras, e que as regras de importação e distribuição se aplicam apenas a objetos físicos. O tribunal também manteve uma decisão de marca restrita sobre marcas d'água da Getty que aparecem em algumas imagens geradas. A questão central, se treinar modelos com obras protegidas exige licença, continua sem resposta nos tribunais britânicos, e um processo paralelo segue nos EUA. O precedente é importante para empresas que distribuem modelos de IA na Europa, mas especialistas alertam que não autoriza, de forma geral, o treinamento com conteúdo protegido.",
+    "source_name": "The Next Web",
+    "source_url": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion",
+    "tag": "IA"
+  },
+  {
+    "title": "Google lança Gemini Transcribe 1 e Transcribe Live 1 para transcrição de áudio em até 93 idiomas",
+    "summary": "O Google lançou em 10 de dezembro dois novos modelos de reconhecimento de fala que substituem a linha Gemini 3.5 Transcribe. O Gemini Transcribe Live 1 foi feito para streaming em tempo real em agentes de voz e chamadas telefônicas, inclusive com áudio comprimido de 8 kHz, e suporta 88 idiomas. Já o Gemini Transcribe 1 processa gravações de até oito horas em uma única requisição, em 93 idiomas. Segundo o Google, com base em testes da Artificial Analysis, a taxa de erro por palavra caiu para 2,6% no modelo ao vivo e 2,2% no modelo em lote. Os modelos já estão disponíveis na Gemini API e no AI Studio, e a melhoria deve beneficiar centrais de atendimento, legendagem e assistentes de voz corporativos.",
+    "source_name": "Google Blog",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "IBM e AWS criam grupo conjunto para escalar agentes de IA certificados e preparar empresas para a era pós-quântica",
+    "summary": "IBM e AWS anunciaram o IBM AWS Transformation Group (IATG), uma iniciativa conjunta para levar agentes de IA aos processos centrais das grandes empresas. A IBM Consulting vai desenvolver, treinar e certificar agentes específicos por setor sobre serviços da AWS, como Amazon Bedrock, Bedrock AgentCore e Amazon Connect, com base em cerca de 6.000 agentes pré-construídos. Os agentes certificados serão vendidos pelo AWS Marketplace. O grupo também vai modernizar sistemas legados, como mainframes, SAP e plataformas customizadas, para que os agentes acessem os dados de que precisam. Outra frente fará auditoria de criptografia vulnerável e migração para proteções resistentes à computação quântica, o que mostra que a adoção de IA agêntica passa a depender tanto de dados quanto de segurança de longo prazo.",
+    "source_name": "AWS / Amazon Press Center",
+    "source_url": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Anatel nega pedido da Vivo e mantém medidas de rastreabilidade de SMS corporativos",
+    "summary": "A presidência da Anatel, ocupada interinamente por Alexandre Freire, negou o efeito suspensivo pedido pela Vivo contra o despacho que estabelece medidas de rastreabilidade das mensagens SMS A2P, usadas por empresas para enviar códigos, alertas e cobranças. As regras, publicadas no Diário Oficial em 4 de dezembro, limitam o envio a pessoas jurídicas identificadas em um diretório e obrigam as operadoras a bloquear mensagens de códigos curtos não cadastrados, com prazo de 90 dias prorrogável por mais 30. O objetivo é combater golpes e fraudes por SMS, que cresceram no país. Nesta semana, a agência já havia rejeitado outros pedidos da operadora, sobre roaming em rodovias e transferência de espectro. O caso ainda pode ser analisado pelo Conselho Diretor, mas por enquanto empresas e integradoras de SMS precisam se adequar dentro do prazo.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/11/12/2026/sms-vivo-anatel/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Anatel rejeita pedido da Vivo contra novas proteções para operadoras de IoT",
+    "summary": "A Anatel também negou um pedido da Vivo contra mudanças no regulamento de competição que ampliaram as proteções para operadoras especializadas em comunicação máquina a máquina (M2M) e Internet das Coisas (IoT). As novas regras buscam facilitar o acesso dessas empresas às redes das grandes operadoras, em um mercado que cresce com rastreadores, medidores inteligentes e conectividade industrial. A Vivo contestava as alterações, mas a decisão mantém as regras em vigor enquanto o processo segue para o Conselho Diretor. É mais uma de uma série de derrotas recentes da operadora na agência, o que mostra a postura mais firme da Anatel em temas de competição. Para empresas que dependem de conectividade IoT em seus projetos de digitalização, a decisão tende a ampliar a oferta e a concorrência.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/10/12/2026/vivo-anatel-iot/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "ANEEL aprova Tarifa Hora Certa com flexibilização para consumidores de GD I até 2045",
+    "summary": "A ANEEL aprovou a Tarifa Hora Certa, um modelo de tarifa horária que cobra valores diferentes conforme o horário de consumo e que será aplicado a consumidores de baixa tensão. O enquadramento automático está previsto em etapas entre 2028 e 2031, começando pelos maiores consumidores, até alcançar unidades a partir de 500 kWh por mês, com exclusão da tarifa social. A agência aprovou condições diferenciadas para quem tem micro e minigeração distribuída na modalidade GD I, com flexibilização até 2045. A nota técnica que embasou a proposta estimava alta média de cerca de 4,5% na fatura de unidades com geração solar própria, o que gerou forte reação do setor. A decisão muda o cálculo de retorno de novos sistemas solares e deve favorecer projetos com baterias e consumo deslocado para horários fora da ponta.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/aneel-aprova-tarifa-hora-certa-com-flexibilizacao-para-gd-i-ate-2045/",
+    "tag": "Energia"
+  },
+  {
+    "title": "Estados Unidos ultrapassam 300 GW de capacidade solar instalada",
+    "summary": "Os EUA chegaram a cerca de 310 GW de capacidade solar instalada no terceiro trimestre de 2026, segundo relatório da SEIA com a Wood Mackenzie, e se consolidaram como o segundo maior mercado do mundo, atrás da China. O país instalou cerca de 10,4 GW no trimestre, uma queda de 10% sobre o trimestre anterior e de 13% em relação ao mesmo período de 2025, com cerca de 8,7 GW vindos de projetos de grande porte. Mesmo com a desaceleração, as entidades elevaram em 5,4% a previsão para 2026–2031, impulsionadas por um pipeline de mais de 240 GW de projetos garantidos antes do fim dos incentivos. O Texas ultrapassou a Califórnia como o estado com maior capacidade acumulada. O marco mostra que a solar segue como a principal fonte de nova capacidade nos EUA, uma referência para o mercado brasileiro em plena discussão regulatória.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/estados-unidos-300-gw-energia-solar/",
+    "tag": "Energia"
+  }
+]
