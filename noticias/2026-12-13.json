@@ -1,0 +1,58 @@
+[
+  {
+    "title": "OpenAI teria ficado abaixo da maioria das metas de receita de novembro, com venda corporativa estagnada",
+    "summary": "Segundo o Wall Street Journal, em reportagem repercutida pelo TechCrunch, a OpenAI não atingiu a maioria de suas metas internas de receita em novembro. As vendas para empresas ficaram 42% abaixo do objetivo, e a receita corporativa cresceu só cerca de 1% em relação ao mês anterior. O dado chama atenção porque o mercado corporativo é a principal aposta da empresa para justificar seus investimentos bilionários em infraestrutura de computação. A desaceleração também acontece num momento de concorrência mais forte, com Anthropic e Google disputando os mesmos contratos de grandes clientes. Para gestores de TI, é um sinal de que a adoção de IA generativa nas empresas está entrando numa fase mais seletiva, com mais cobrança por retorno comprovado.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Meta fecha o WhatsApp para assistentes de IA de terceiros a partir de 14 de dezembro, mas Brasil fica fora do bloqueio",
+    "summary": "A Meta vai impedir que assistentes de IA de uso geral usem a API do WhatsApp Business a partir de 14 de dezembro, e o primeiro afetado é o agente pessoal Instinct. Em resposta, a startup lançou seu próprio aplicativo, segundo o TechCrunch. O bloqueio não vale na Europa, no Brasil e na Turquia, onde reguladores intervieram, e a CMA do Reino Unido abriu uma investigação em 9 de dezembro e avalia medidas cautelares. O centro da disputa é a assimetria: o agente próprio da Meta, o Muse, continua funcionando dentro do WhatsApp ao lado da Meta AI. Para empresas brasileiras que montam atendimento e agentes sobre o WhatsApp, o caso mostra o peso das decisões regulatórias para manter esse canal aberto.",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "tag": "IA"
+  },
+  {
+    "title": "Samsung compra a Modexus por US$ 14,5 bilhões e aposta no resfriamento de data centers de IA",
+    "summary": "A Samsung Electronics fechou acordo para comprar a Modexus Solutions, a antiga Modine, por cerca de US$ 14,5 bilhões em dinheiro, ou US$ 267,35 por ação. É a maior aquisição da história da empresa e a maior compra no exterior já feita por uma empresa sul-coreana. A Modexus, com sede em Wisconsin, é especialista em gerenciamento térmico, climatização comercial (HVAC) e resfriamento de data centers. A compra amplia a estratégia iniciada com a aquisição da alemã FläktGroup em 2025, em um mercado que cresce junto com o consumo de energia e calor dos clusters de GPUs. A conclusão está prevista para meados de 2027 e depende de aprovação de acionistas e de órgãos antitruste.",
+    "source_name": "Network World",
+    "source_url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Group-IB detecta 12.491 servidores com frameworks de ataque por IA, alta de 86% em um mês",
+    "summary": "A empresa de cibersegurança Group-IB contou 12.491 servidores expostos na internet rodando frameworks de ataque automatizado por IA em 6 de dezembro, contra 6.728 em 5 de novembro. A contagem inclui nove ferramentas abertas, como HexStrike, Strix, PentAGI e CyberStrikeAI. A empresa também relatou o caso de um agente de IA que ficou 54 horas dentro de uma empresa financeira, gerou mais de 2.000 modelos de ataque e chegou a 15,6 milhões de registros. Desde setembro, a Group-IB diz ter identificado intrusões conduzidas por agentes que atingiram 10 bancos e 16 empresas de pagamento. Os números são da própria empresa, mas indicam que ataques autônomos já são uma ameaça operacional e não apenas teórica, principalmente para o setor financeiro.",
+    "source_name": "Group-IB",
+    "source_url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Microsoft pede ao Congresso dos EUA testes governamentais obrigatórios para modelos de IA de fronteira",
+    "summary": "Brad Smith, vice-chair e presidente da Microsoft, pediu ao Congresso americano que aprove uma lei bipartidária de segurança de IA ainda no primeiro semestre de 2027. A proposta inclui avaliações governamentais obrigatórias dos modelos mais avançados antes do lançamento. O pedido vale só para a fronteira tecnológica: chatbots comuns, atualizações de software e o ecossistema de modelos abertos ficariam de fora, para não sobrecarregar desenvolvedores menores. A empresa também propõe notificar o governo em até 72 horas sobre incidentes críticos envolvendo IA de fronteira. Hoje esses testes são voluntários, com base nos acordos firmados em 2026 por Google, Microsoft, xAI, OpenAI e Anthropic, e a proposta tentaria transformá-los em regra.",
+    "source_name": "TechRepublic",
+    "source_url": "https://www.techrepublic.com/article/news-microsoft-ai-safety-government-testing/",
+    "tag": "IA"
+  },
+  {
+    "title": "Câmara conclui votação da Cide-Digital de 5% sobre receita das big techs, que segue para sanção",
+    "summary": "A Câmara dos Deputados concluiu, na madrugada de sexta-feira (11), a votação do projeto de ajuste fiscal que cria a Cide-Digital, uma contribuição de 5% sobre a receita de grandes empresas de tecnologia. O substitutivo do relator Claudio Cajado foi aprovado por 361 votos a 122, e o texto segue para sanção presidencial. Segundo o relator, marketplaces ficam fora da cobrança, e as estimativas de arrecadação variam entre R$ 7 bilhões por ano, segundo o governo, e valores bem maiores em outras projeções. Entidades do setor criticam o novo tributo e alertam que o custo pode ser repassado ao consumidor. Para o setor de telecom, que reclama de carga tributária elevada e da assimetria com as plataformas digitais, a medida muda o equilíbrio de custos do ecossistema.",
+    "source_name": "Mobile Time",
+    "source_url": "https://www.mobiletime.com.br/noticias/11/12/2026/cide-digital-aprovada-2/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Elera usa drones e IA para detectar falhas em usinas solares com 98% de precisão",
+    "summary": "A Elera Renováveis, controlada pela Brookfield, investiu R$ 1,7 milhão em um projeto de P&D regulado pela ANEEL que combina drones autônomos e inteligência artificial para inspecionar usinas solares. Segundo a empresa, a solução chegou a 98% de assertividade em mais de 5 milhões de módulos inspecionados nos complexos Janaúba e Alex. Os drones usam estações autônomas e câmeras termográficas, o que permite encontrar módulos com defeito, problemas de string e necessidade de limpeza muito mais rápido do que em inspeções manuais. A empresa estuda vender a tecnologia para outras geradoras. O caso mostra como a IA está reduzindo o custo de operação e manutenção em usinas solares de grande porte, onde pequenas perdas de eficiência viram grandes prejuízos.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/drones-ia-detectar-falhas-usinas-solares/",
+    "tag": "Energia"
+  },
+  {
+    "title": "SENAI-SC, Cemig e Itaipu desenvolvem armazenamento com IA para reduzir cortes de geração renovável",
+    "summary": "O SENAI de Santa Catarina, em parceria com a Cemig e o Itaipu Parquetec, desenvolve um sistema de armazenamento que usa inteligência artificial para decidir quando carregar e descarregar baterias. O projeto, de cerca de R$ 24 milhões, combina baterias de lítio, baterias de sódio e supercapacitores ligados a uma usina solar. O objetivo é atacar o curtailment, os cortes de geração impostos pelo operador quando há excesso de oferta. Segundo dados da Volt Robotics, esses cortes chegaram a 20,4% de toda a geração solar e eólica entre janeiro e outubro. Com o PDE 2036 prevendo 7,2 GW em baterias, soluções nacionais de armazenamento inteligente podem ser decisivas para proteger a rentabilidade de novos projetos renováveis.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/solucao-contra-cortes-geracao-renovavel/",
+    "tag": "Energia"
+  }
+]
