@@ -1,0 +1,58 @@
+[
+  {
+    "title": "OpenAI lança o GPT-6.3 Astra com áudio e vídeo nativos e 'modo persistente' de até 24 horas",
+    "summary": "A OpenAI lançou em 11 de dezembro o GPT-6.3 Astra, novo modelo de fronteira que chega ao ChatGPT e ao Codex para assinantes Plus, Pro, Business, Edu e Enterprise, além da API. A principal novidade é a compreensão nativa de áudio e vídeo e um 'modo persistente' capaz de trabalhar em uma única tarefa por até 24 horas. O preço na API foi mantido igual ao do GPT-6.2 Astra, enquanto os limites de uso para Plus, Pro e Business triplicaram e a velocidade de resposta subiu cerca de 25%. A empresa afirma liderar benchmarks de desenvolvimento de software, engenharia e pesquisa jurídica, embora concorrentes como o Claude Fable 5.2 ainda vençam em alguns índices independentes. O lançamento ocorre apenas três semanas após a versão anterior, criticada pelo mercado, e reforça a corrida acelerada por agentes capazes de executar trabalho longo e autônomo nas empresas.",
+    "source_name": "Fortune",
+    "source_url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+    "tag": "IA"
+  },
+  {
+    "title": "Cade abre processo administrativo contra a Meta por barrar assistentes de IA concorrentes no WhatsApp",
+    "summary": "A Superintendência-Geral do Cade instaurou um processo administrativo contra WhatsApp e Facebook para apurar possível abuso de posição dominante no mercado de assistentes de inteligência artificial. A investigação começou no fim de 2025, após denúncia das startups Luzia e Zapia, que operam principalmente via WhatsApp e foram afetadas pela mudança nos termos do WhatsApp Business que proibia provedores cujo produto principal é IA, enquanto a Meta AI seguia funcionando. Segundo o órgão, a política de tarifas criada depois pela Meta reproduziria os mesmos efeitos excludentes que a medida preventiva buscava evitar. Até a decisão final, as restrições seguem suspensas e a Meta tem 30 dias para apresentar defesa. O caso é relevante porque coloca o Brasil, maior mercado do WhatsApp fora da Ásia, na linha de frente da regulação concorrencial da IA conversacional, em paralelo à atuação da Comissão Europeia.",
+    "source_name": "Terra",
+    "source_url": "https://www.terra.com.br/economia/cade-instaura-processo-contra-a-meta-por-restricoes-a-oferta-de-ia-no-whatsapp,9799ed5c0b35ae48365b74b670d88d483muum8fc.html",
+    "tag": "IA"
+  },
+  {
+    "title": "Google e OpenAI suspendem trabalhos com a Mercor, startup de dados para IA avaliada em US$ 20 bilhões",
+    "summary": "O Google suspendeu seus projetos com a Mercor, empresa que fornece especialistas humanos para treinar e avaliar modelos de IA, segundo reportagem da Forbes de 11 de dezembro. Nos dias seguintes, relatos indicaram que a OpenAI também pausou a parceria, o que seria um golpe duro, já que a criadora do ChatGPT responderia por cerca de 70% do negócio da startup. As suspensões acontecem em meio a acusações de que a Mercor teria vendido dados de treinamento a empresas chinesas, o que a companhia nega, afirmando que está encerrando suas operações na China, que representam menos de 1% de sua receita anual de US$ 3 bilhões. Nenhuma das big techs confirmou oficialmente os motivos. O episódio expõe a dependência dos laboratórios de IA de fornecedores de dados humanos e o peso crescente das questões de segurança e geopolítica nessa cadeia.",
+    "source_name": "MLQ.ai (com base em Forbes)",
+    "source_url": "https://mlq.ai/news/google-suspends-work-with-20b-ai-data-labeler-mercor-forbes-reports/",
+    "tag": "IA"
+  },
+  {
+    "title": "Hitachi e Sakana AI firmam aliança para defesa cibernética com IA em infraestrutura crítica e IA soberana",
+    "summary": "A Hitachi e a startup japonesa Sakana AI anunciaram em 11 de dezembro uma aliança estratégica em duas frentes: cibersegurança para infraestrutura física e desenvolvimento de IA soberana. Na primeira, agentes de IA vão procurar vulnerabilidades em sistemas de tecnologia operacional, como ferrovias, energia e fábricas, e propor correções, que só serão aplicadas após aprovação de especialistas humanos. O trabalho combina a plataforma Fugu Cyber, da Sakana, com a experiência da Hitachi em sistemas industriais. A segunda frente prevê um modelo desenvolvido no Japão para empresas que lidam com dados sensíveis, tendo como candidato o Sawara, modelo compacto previsto para a primavera de 2027. O acordo ilustra a tendência de usar IA para proteger infraestrutura crítica e a busca de países por autonomia tecnológica frente aos grandes laboratórios americanos.",
+    "source_name": "Hitachi",
+    "source_url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "GitHub confirma que invasão de maio copiou cerca de 4.300 repositórios internos e expôs dados de clientes corporativos",
+    "summary": "O GitHub atualizou as conclusões sobre o ataque sofrido em maio e passou a notificar, em 10 de dezembro, clientes corporativos afetados. A empresa agora estima que cerca de 4.300 repositórios internos foram copiados, acima dos 3.800 divulgados anteriormente, e uma revisão independente encontrou nomes, contatos comerciais e dados de conta de clientes em parte desse material. Segundo o GitHub, os repositórios, organizações e ambientes enterprise dos próprios clientes não foram comprometidos. Um dos repositórios copiados continha a chave privada usada para assinar atualizações do GitHub Enterprise Server, substituída ainda em maio. O caso, atribuído informalmente ao grupo TeamPCP, contradiz a avaliação inicial de que nenhum dado de cliente fora afetado e reforça os riscos de ataques à cadeia de suprimentos de software.",
+    "source_name": "BleepingComputer",
+    "source_url": "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "IDC FutureScape 2027: 'Grande Reescrita' da TI corporativa e alerta sobre custos ocultos de agentes de IA",
+    "summary": "As previsões FutureScape 2027 da IDC descrevem uma 'Grande Reescrita' da tecnologia empresarial, impulsionada pela adoção em escala de agentes de IA em fluxos de trabalho de produção. Entre os alertas, a consultoria projeta que até o fim de 2027 cerca de 55% das empresas verão a conta de agentes crescer mesmo sem mudança nos preços publicados, contra 20% hoje, por causa do consumo imprevisível de chamadas e tokens. A IDC também prevê que, até 2028, organizações que não tornarem CAIO e CIO responsáveis conjuntamente por indicadores compartilhados vão desperdiçar 40% do investimento em IA. As projeções sugerem que o desafio deixou de ser experimentar e passou a ser governar custos, arquitetura e responsabilidades. Para líderes de transformação digital, o recado é planejar FinOps de IA e governança antes de escalar agentes.",
+    "source_name": "IDC",
+    "source_url": "https://www.idc.com/resource-center/blog/idc-emea-predictions-for-2027/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Anatel fixa valores de referência do roaming nacional para dados, voz e SMS de 2027 a 2031",
+    "summary": "A Anatel publicou o Ato nº 15.176/2026, que estabelece os valores de referência do roaming nacional no atacado para o período de 2027 a 2031, com vigência a partir de 1º de janeiro de cada ano. Os valores orientam as ofertas de referência das operadoras com Poder de Mercado Significativo e cobrem dados, voz e mensagens de texto. O preço do megabyte cai de R$ 0,0018 em 2027 para R$ 0,0017 em 2031, o minuto de voz recua cerca de 9% no período, enquanto o SMS termina cerca de 9,5% acima do valor inicial. Em relação aos valores de 2026, o novo modelo resulta em pequenas elevações iniciais nos três serviços. A medida é central para operadoras regionais e entrantes que dependem do roaming para competir, num setor em que os valores de 2022 chegaram a ser contestados judicialmente por Claro, Vivo e TIM.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/11/12/2026/roaming-nacional-anatel-valores/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Comissão do Senado aprova crédito rural para pequenas usinas solares de cooperativas da agricultura familiar",
+    "summary": "A Comissão de Agricultura do Senado aprovou o projeto de lei, originado na Câmara como PL 1707/24, que permite a cooperativas da agricultura familiar usar crédito rural para financiar pequenas usinas solares de geração compartilhada. O texto autoriza o uso de até R$ 400 milhões do Fundo Garantidor de Operações (FGO) para garantir esses empréstimos, condicionado à disponibilidade financeira do fundo e à avaliação de risco das operações. O benefício valeria inicialmente por 18 meses a partir da entrada em vigor da lei. Durante a tramitação, houve críticas sobre o risco de substituição da produção de alimentos por usinas e sobre a distribuição dos recursos. A proposta chega num momento de retração projetada para o mercado solar em 2027 e pode abrir uma nova frente de expansão da geração distribuída no campo.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/pl-credito-rural-pequenas-usinas-solares/",
+    "tag": "Energia"
+  }
+]
