@@ -1,0 +1,58 @@
+[
+  {
+    "title": "OpenAI lança o Skydive, que permite ao ChatGPT controlar o computador por voz quase em tempo real",
+    "summary": "A OpenAI apresentou em 14 de dezembro o Skydive, novo recurso do app desktop do ChatGPT para macOS que executa tarefas no computador a partir de comandos falados ou digitados. Em vez de trabalhar com capturas de tela, o agente recebe um fluxo de vídeo ao vivo da área de trabalho, que segundo a empresa não é armazenado nem usado para treinamento; basta mexer o mouse para o usuário retomar o controle. Pelos benchmarks internos da OpenAI, o Skydive é 17 vezes mais rápido que o recurso anterior de 'computer use' do ChatGPT no modo padrão e até 26 vezes no modo mais veloz. O lançamento começa pelos assinantes Pro fora da Europa, Reino Unido e Suíça e por clientes Business Premium, com versão para Windows em desenvolvimento. O movimento mostra que a disputa entre as big techs migrou do chatbot para agentes que operam diretamente sistemas e aplicativos, com impacto direto em produtividade e em políticas de segurança corporativa.",
+    "source_name": "9to5Mac",
+    "source_url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+    "tag": "IA"
+  },
+  {
+    "title": "Google lança agente Gemini gratuito para consumidores, com aba própria e integração a Gmail e Agenda",
+    "summary": "O Google liberou em 14 de dezembro um novo agente proativo no app Gemini, acessível por uma aba 'Agent' dedicada, inicialmente nos EUA, Canadá, Austrália e Coreia do Sul, em Android, iOS, web, macOS e Windows. O agente trabalha sobre o Gmail e o Google Agenda, envia briefings matinais e, apenas nos EUA por enquanto, pode fazer compras e ligar para estabelecimentos em nome do usuário. O Gemini Live também foi atualizado: agora é possível iniciar uma tarefa por voz e deixar o assistente continuar trabalhando depois de encerrada a conversa. O serviço é gratuito neste momento, com limites de uso, e a expansão para outros países está prevista para 2027. Segundo a imprensa americana, é a terceira versão de agente para consumidores que o Google lança em sete meses, sinal de como a empresa corre para não perder espaço para OpenAI e Meta.",
+    "source_name": "Google Blog",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "tag": "IA"
+  },
+  {
+    "title": "Entidades do setor produtivo pedem ao Congresso mais tempo para debater o marco legal da IA",
+    "summary": "Associações empresariais, incluindo representantes do setor de telecomunicações, enviaram carta aberta ao Congresso pedindo mais tempo de discussão antes da votação do PL 2.338/2023, que cria o marco regulatório da inteligência artificial no Brasil. O projeto, aprovado pelo Senado e em análise na Câmara, voltou à pauta com expectativa de votação ainda nesta semana, como parte das prioridades do governo no fim do ano legislativo. As entidades argumentam que pontos do texto precisam de maior amadurecimento para não travar investimentos e a adoção da tecnologia pelas empresas. A pressão expõe o embate entre a urgência política de aprovar a regulação e as preocupações do mercado com obrigações e custos de conformidade. O resultado definirá as regras de governança, classificação de risco e responsabilidade que empresas brasileiras terão de seguir ao usar IA.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/14/12/2026/entidades-pedem-mais-tempo-de-discussao-sobre-marco-legal-de-ia/",
+    "tag": "IA"
+  },
+  {
+    "title": "Vivo contrata subsidiária da Telefónica para plataforma de IA em seus contact centers",
+    "summary": "A Vivo fechou contrato com uma subsidiária do grupo Telefónica para fornecer uma plataforma de inteligência artificial voltada a seus centros de atendimento, em negócio avaliado em cerca de 13,7 milhões de euros. A iniciativa se insere no esforço da operadora de automatizar o relacionamento com clientes e reduzir custos operacionais em um dos maiores volumes de atendimento do país. O uso de IA em contact centers é hoje uma das frentes mais maduras de transformação digital em telecom, com agentes virtuais assumindo triagem, autoatendimento e apoio aos atendentes humanos. A contratação dentro do próprio grupo também indica a estratégia da Telefónica de concentrar e escalar capacidades de IA entre suas operações. Para o mercado, o movimento reforça a tendência de operadoras usarem IA para melhorar experiência do cliente e eficiência, temas centrais em OSS/BSS.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/14/12/2026/vivo-subsidiaria-telefonica-ia/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Pesquisa EY: 99% das empresas que usam agentes de IA tiveram incidentes ou quase-falhas no último ano",
+    "summary": "Levantamento da EY em parceria com a Oxford Economics, com 1.754 executivos de 25 países e 17 setores, mostra que praticamente todas as organizações (99%) registraram ao menos um problema ou quase-falha com agentes de IA que exigiu intervenção humana nos últimos 12 meses. O número inclui ações incorretas bloqueadas antes de causar dano e não mede a gravidade, mas evidencia a distância entre a velocidade de adoção e a maturidade de governança. Segundo o estudo, 41% das empresas já permitem que agentes tomem ou aprovem decisões de negócio relevantes, enquanto apenas 6% têm uma 'cadeia de controle agêntica' completa, com monitoramento, detecção e recuperação em todos os agentes. As empresas com controles conectados têm muito mais chance de relatar economia de tempo e custo e são duas vezes mais propensas a confiar transações financeiras aos agentes. A pesquisa ganhou repercussão nesta semana em meio ao debate sobre supervisão de IA nas corporações.",
+    "source_name": "CDO Magazine",
+    "source_url": "https://www.cdomagazine.tech/aiml/ey-survey-99-of-organizations-report-ai-agent-incidents-or-near-misses",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Brisanet, Claro e TIM lideram o quinto leilão reverso de cobertura móvel",
+    "summary": "A Brisanet foi a empresa que arrematou o maior número de localidades no quinto leilão reverso de cobertura móvel, seguida por Claro e TIM entre os vencedores. Nesse modelo, as operadoras disputam o direito de levar sinal a áreas sem cobertura oferecendo o menor valor de recursos públicos ou de obrigações para atendê-las. O mecanismo tem sido usado para ampliar o acesso à telefonia e à banda larga móvel em regiões pouco atrativas comercialmente, como pequenos municípios e trechos rurais. O bom desempenho da Brisanet reforça o avanço das operadoras regionais no mercado móvel, que vinha sendo dominado pelas três grandes. O resultado se soma a outras medidas recentes da Anatel, como as novas regras de roaming em rodovias e pequenas localidades, voltadas a reduzir áreas de sombra no país.",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/14/12/2026/brisanet-claro-vivo-leilao-reverso/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Tarifa Hora Certa: Absolar, MSL e RED avaliam flexibilizações da Aneel para a GD I",
+    "summary": "Associações do setor solar comentaram as regras da Tarifa Hora Certa aprovadas pela Aneel em 11 de dezembro, modelo em que o preço da energia varia conforme o horário de consumo. A principal flexibilização beneficia a geração distribuída enquadrada como GD I, que poderá optar pela Tarifa Plana Temporária e permanecer nela até 31 de dezembro de 2045, prazo alinhado à transição da Lei 14.300/2022. Para os demais consumidores, o período na tarifa plana foi ampliado de dois para três anos, com custo estimado entre 3% e 5% acima da Tarifa Hora Certa. Absolar, MSL e RED reconhecem os avanços, mas afirmam que a definição dos horários e dos preços ainda preocupa o setor, já que afeta diretamente o retorno de quem gera a própria energia. A mudança é uma das mais relevantes para o mercado de GD solar nos próximos anos e deve influenciar decisões de investimento em sistemas e baterias.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/tarifa-hora-certa-associacoes-mudancas-gd1/",
+    "tag": "Energia"
+  },
+  {
+    "title": "Bandeira tarifária deve permanecer verde até outubro de 2027, prevê consultoria",
+    "summary": "A consultoria Ampere projeta que a bandeira tarifária deve continuar verde até outubro de 2027, o que significa conta de luz sem cobranças adicionais por um longo período. A previsão se apoia em um cenário hidrológico favorável, com o El Niño contribuindo para as chuvas e para a recuperação dos reservatórios das hidrelétricas. Com menos necessidade de acionar térmicas caras, o custo de geração tende a ficar mais baixo, aliviando consumidores residenciais e empresas. Para o setor solar, um período prolongado de bandeira verde reduz um dos argumentos de economia imediata usados na venda de sistemas fotovoltaicos, em um momento em que o mercado já projeta desaceleração para 2027. Por outro lado, a perspectiva de energia mais barata favorece o planejamento de custos de indústrias e grandes consumidores.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/bandeira-verde-ate-outubro-2027-previsao/",
+    "tag": "Energia"
+  }
+]
