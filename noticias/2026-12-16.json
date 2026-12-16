@@ -1,0 +1,58 @@
+[
+  {
+    "title": "DeepSeek lança o V4.1-Flash, treinado em chips da Nvidia e da Huawei",
+    "summary": "A chinesa DeepSeek lançou em 14 de dezembro o DeepSeek-V4.1-Flash-1214, uma versão atualizada do seu modelo leve, e afirmou que ele foi treinado em GPUs da Nvidia e em aceleradores Huawei Ascend 950DT. Segundo a empresa, o modelo supera o antecessor em programação e raciocínio científico, melhora o uso de computador por meio de um harness de agentes e passa a suportar chamadas de ferramentas em paralelo, sem alterar os preços da API. Os pesos continuam abertos sob licença MIT. A DeepSeek não informou quais chips da Nvidia usou, como os obteve, nem a divisão do treinamento entre os dois fornecedores. O anúncio importa porque mostra a China avançando no treinamento em hardware nacional em meio às restrições de exportação dos EUA, sem abrir mão dos chips americanos.",
+    "source_name": "The Next Web",
+    "source_url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
+    "tag": "IA"
+  },
+  {
+    "title": "Documentos revelam o 'Project Vellum', plano da Meta para comprar e escanear até 20 milhões de livros para treinar IA",
+    "summary": "Registros internos tornados públicos em um processo de direitos autorais mostram que a Meta estudou comprar e escanear até 20 milhões de livros físicos para treinar seus modelos de IA Muse, segundo reportagem do Politico de 14 de dezembro. Em um dos cenários, a equipe considerou gastar entre US$ 20 milhões e US$ 80 milhões para adquirir 1 milhão de livros em uma a duas semanas, retirando as lombadas e digitalizando as páginas. Os documentos citam executivos como Chris Cox, Nat Friedman e Alexandr Wang. Os registros descrevem um plano: não comprovam quantos livros foram de fato comprados ou escaneados. O caso reacende o debate sobre uso justo e a origem dos dados que alimentam os grandes modelos de linguagem.",
+    "source_name": "The Next Web",
+    "source_url": "https://thenextweb.com/news/meta-project-vellum-book-scanning-politico",
+    "tag": "IA"
+  },
+  {
+    "title": "Onda de ataques com apoio de IA atinge NASA, Departamento de Energia e dezenas de órgãos dos EUA",
+    "summary": "A Reuters revelou que uma onda de invasões assistidas por IA atingiu a NASA, o Departamento de Energia, o escritório de patentes e cerca de 80 órgãos federais, estaduais e locais dos EUA, com base em registros dos próprios hackers. Os ataques exploraram uma falha em servidores web da Microsoft corrigida em caráter emergencial em 8 de dezembro. Empresas de segurança associaram a atividade ao Artex, ferramenta open source que automatiza ataques e permite atingir várias organizações em sequência rápida. A autoria ainda não está confirmada, embora pesquisadores apontem um ator de língua chinesa. O caso é um alerta concreto de como a IA está reduzindo o custo e acelerando a escala de ciberataques contra infraestrutura pública.",
+    "source_name": "Reuters (via Armenpress)",
+    "source_url": "https://armenpress.am/en/article/1268277/amp",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Cloudflare fecha contrato de US$ 8,6 bilhões em sete anos para fornecer computação a empresa de IA",
+    "summary": "A Cloudflare informou à SEC um acordo de sete anos, avaliado em mais de US$ 8,6 bilhões, com uma empresa americana de IA não identificada. O pacote inclui US$ 7,9 bilhões em capacidade de computação baseada em CPUs e mais de US$ 750 milhões em serviços de nuvem, e é o primeiro contrato da companhia a dedicar hardware a um único cliente. Cerca de 45% da capacidade deve ser entregue até o fim do segundo trimestre fiscal de 2027, o que exigirá aproximadamente US$ 2,3 bilhões em investimentos adicionais. A empresa elevou a previsão de receita de 2026, embora o efeito no ano seja mínimo. O negócio mostra que a corrida por infraestrutura de IA está indo além das GPUs e alcançando provedores de rede e edge.",
+    "source_name": "The Next Web",
+    "source_url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Sonae Arauco forma mais de 1.400 trabalhadores em IA e já usa agentes nas áreas financeira e administrativa",
+    "summary": "A fabricante de derivados de madeira Sonae Arauco, do setor de indústria pesada, capacitou 1.444 trabalhadores em literacia digital e inteligência artificial como parte do seu programa de transformação digital. Segundo a empresa, agentes de IA criados internamente já apoiam processos nas áreas financeira e administrativa. A liderança defende que não há transformação digital sem mudar as pessoas e a forma de trabalhar, e por isso a formação vai além das equipes de tecnologia e chega ao chão de fábrica. O caso ilustra uma tendência em setores tradicionais: a adoção de agentes de IA depende tanto da qualificação da força de trabalho quanto da tecnologia.",
+    "source_name": "ECO (Sapo)",
+    "source_url": "https://eco.sapo.pt/2026/12/14/nao-ha-transformacao-digital-sem-haver-transformacao-das-pessoas-e-da-forma-de-trabalhar-empresa-de-industria-pesada-esta-a-formar-trabalhadores-em-ia/",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Anatel quer integrar 90% do mercado de internet ao seu sistema automatizado de bloqueios",
+    "summary": "A Anatel pretende integrar ao seu novo sistema automatizado de bloqueios as prestadoras que somam pelo menos 90% do mercado de acesso à internet no país. A plataforma já está em fase piloto com as 15 maiores operadoras, segundo a superintendente de fiscalização Gesiléa Fonseca Teles. No novo modelo, as próprias prestadoras consultam diretamente a base de dados de determinações, em vez de receberem notificações individuais. O objetivo é reduzir o tempo entre uma ordem de bloqueio, como a de sites de apostas ilegais ou de pirataria, e sua execução nas redes. Para as operadoras, isso significa integrar processos regulatórios aos seus sistemas operacionais e de suporte (OSS).",
+    "source_name": "TELETIME",
+    "source_url": "https://teletime.com.br/15/12/2026/anatel-90-mercado-bloqueios/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "ANEEL muda cálculo de potência de sistemas de GD e dá prazo para regularizar usinas fora do padrão",
+    "summary": "A Resolução Normativa nº 1.191/2026 da ANEEL altera a forma de calcular a potência de sistemas solares de geração distribuída: para pedidos protocolados a partir de 15 de dezembro, ela passa a ser a soma das potências nominais de saída dos inversores. A norma também concede prazo para que consumidores regularizem sistemas instalados fora do padrão aprovado. As distribuidoras ficam autorizadas a vistoriar usinas e a notificar por escrito os consumidores com instalações irregulares. A mudança não retroage para projetos já protocolados. Para integradores e consumidores, a regra traz mais previsibilidade ao dimensionamento, mas exige atenção à conformidade dos sistemas já em operação.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/",
+    "tag": "Energia"
+  },
+  {
+    "title": "Leilões de baterias devem exigir nova onda de qualificação técnica no país, diz TTS Energia",
+    "summary": "A contratação de 93 projetos de armazenamento em baterias nos dois primeiros leilões da modalidade, realizados em 2 e 4 de dezembro e que somam cerca de 3 GW, deve exigir uma nova onda de qualificação técnica no Brasil, segundo a TTS Energia. A empresa aponta que a instalação, operação e manutenção de sistemas de armazenamento em larga escala demandam competências diferentes das usadas na geração solar tradicional. A falta de profissionais preparados pode atrasar cronogramas e elevar custos dos projetos. O alerta importa porque o armazenamento é peça-chave para dar estabilidade a uma matriz cada vez mais dependente de fontes renováveis intermitentes.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/leiloes-de-baterias-nova-onda-capacitacao-tecnica/",
+    "tag": "Energia"
+  }
+]
