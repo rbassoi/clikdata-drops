@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIKDATA DROPS — Edição #120 - Dezembro 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f0e8;
+    --accent: #c8401a;
+    --accent2: #1a3c5e;
+    --muted: #7a7060;
+    --rule: #d4cfc4;
+    --tag-bg: #1a3c5e;
+    --tag-color: #f5f0e8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e3d8;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 680px;
+    margin: 40px auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 4px 4px 0 #c4bfb4, 8px 8px 0 #b4afa4;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    border-bottom: 3px double var(--ink);
+    padding: 0;
+    position: relative;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px 10px;
+    border-bottom: 1px solid var(--rule);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .masthead {
+    padding: 28px 32px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--ink);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 16px;
+  }
+
+  .masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--ink);
+  }
+
+  .masthead h1 span {
+    color: var(--accent);
+  }
+
+  .tagline {
+    margin-top: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .edition-bar {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 10px 32px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* ── INTRO ── */
+  .intro {
+    padding: 28px 32px 24px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .intro-dropcap {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 0.85;
+    color: var(--accent);
+    float: left;
+    margin-right: 4px;
+    margin-top: 6px;
+  }
+
+  .intro p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #2a2520;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 32px 0;
+    margin-bottom: 4px;
+  }
+
+  .section-flag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background: var(--tag-bg);
+    color: var(--tag-color);
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  .section-flag.red { background: var(--accent); }
+
+  .section-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  /* ── STORY CARD ── */
+  .story {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .story:last-of-type { border-bottom: none; }
+
+  .story-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .story-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 7px;
+  }
+
+  .story-source {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+  }
+
+  .story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+
+  .story h2 em {
+    font-style: italic;
+    color: var(--accent2);
+  }
+
+  .story p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: #2a2520;
+  }
+
+  .story .number-callout {
+    float: right;
+    margin: 0 0 8px 18px;
+    text-align: center;
+    border: 2px solid var(--ink);
+    padding: 12px 16px;
+    min-width: 88px;
+  }
+
+  .story .number-callout .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+  }
+
+  .story .number-callout .num-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 4px;
+  }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    border: none;
+    border-top: 3px double var(--ink);
+    margin: 8px 32px 0;
+  }
+
+  /* ── DESTAQUE BRASIL ── */
+  .brasil-strip {
+    background: var(--accent2);
+    color: var(--paper);
+    padding: 6px 32px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brasil-strip::before {
+    content: '▶';
+    font-size: 8px;
+  }
+
+  /* ── STAT ROW ── */
+  .stat-row {
+    display: flex;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .stat-item {
+    flex: 1;
+    padding: 20px 24px;
+    border-right: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  .stat-item:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent2);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* ── PULLQUOTE ── */
+  .pullquote {
+    margin: 0;
+    padding: 24px 40px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: #ede8de;
+  }
+
+  .pullquote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--ink);
+    text-align: center;
+  }
+
+  .pullquote cite {
+    display: block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    font-style: normal;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px 32px;
+    border-top: 3px double var(--accent);
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+
+  .footer-brand span { color: var(--accent); }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+  }
+
+  .footer-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: #888;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .footer-bottom {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: #555;
+    letter-spacing: 0.06em;
+    line-height: 1.6;
+  }
+
+  .routine-badge {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--accent);
+    color: white;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+  }
+
+
+  .story-source a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--muted);
+    transition: color 0.15s;
+  }
+  .story-source a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent2);
+    padding-bottom: 1px;
+  }
+  .read-more:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .wrapper { margin: 0; box-shadow: none; }
+    .masthead h1 { font-size: 38px; }
+    .stat-row { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--rule); }
+    .header-top { flex-direction: column; gap: 4px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>Edição #120</span>
+      <span>17 de dezembro de 2026</span>
+      <span>Diária · IA &amp; Transformação</span>
+    </div>
+    <div class="masthead">
+      <h1>CLIKDATA<span style="color:var(--accent)">·</span>DROPS</h1>
+      <p class="tagline">IA · Tecnologia · Transformação Digital · Edições Terças, Quintas</p>
+    </div>
+    <div class="edition-bar">
+      <span>🌍 Mundo</span>
+      <span>🇧🇷 Brasil</span>
+      <span>📊 Números</span>
+      <span>💡 Perspectiva</span>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <p>
+      <span class="intro-dropcap">A</span>
+      IA começou a assumir o mouse. Em 48 horas, a OpenAI lançou o Skydive, que deixa o ChatGPT operar o Mac por voz em tempo real, e o Google liberou de graça o uso de computador do Gemini em quatro países. Na infraestrutura, a Nvidia suspendeu o envio de chips à China e a Oracle revelou um financiamento de fornecedor de US$ 15,7 bilhões. A Anthropic trouxe números sobre o ganho de produtividade, menores do que o hype sugere. E, no Brasil, a Câmara aprovou a urgência do Marco Legal da IA, que pode ir a voto ainda nesta semana.
+    </p>
+  </section>
+
+  <!-- ═══ MUNDO ═══ -->
+  <div class="section-header">
+    <span class="section-flag red">🌍 Mundo</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Agentes &amp; Uso de Computador</span>
+      <span class="story-source"><a href="https://www.macobserver.com/news/openai-launches-skydive-to-control-your-mac-in-real-time-with-chatgpt/" target="_blank">The Mac Observer · Unite.AI · 9to5Google</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">10×</span>
+      <span class="num-label">mais rápido que o<br>computer use anterior</span>
+    </div>
+    <h2>OpenAI lança o Skydive e o ChatGPT passa a <em>operar o Mac por voz</em>; Google libera agente do Gemini de graça</h2>
+    <p>A OpenAI lançou em 14 de dezembro o Skydive, recurso do app do ChatGPT para Mac que permite controlar aplicativos falando ou digitando: o modelo clica, digita e navega entre programas enquanto o usuário acompanha e pode corrigir as instruções no meio da tarefa. Em vez de capturas de tela sucessivas, o Skydive transmite vídeo ao vivo da área de trabalho e recebe a voz como áudio — segundo a OpenAI, fica mais de 10 vezes mais rápido que o uso de computador anterior do ChatGPT. O recurso chega primeiro aos assinantes Pro fora do Espaço Econômico Europeu, Reino Unido e Suíça, e aos clientes Business Premium no mundo todo; ele pede confirmação antes de ações sensíveis, como enviar mensagens ou apagar arquivos, e a empresa diz não reter nem treinar com o áudio e o vídeo. No dia seguinte, o Google respondeu levando o uso de computador do Gemini para o plano gratuito do app de Mac nos EUA, Índia, Japão e Coreia do Sul. A disputa por agentes que operam o computador saiu do laboratório e chegou à mesa de trabalho.</p>
+    <a href="https://www.macobserver.com/news/openai-launches-skydive-to-control-your-mac-in-real-time-with-chatgpt/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Chips &amp; Geopolítica</span>
+      <span class="story-source"><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank">TechCrunch · Reuters · The Next Web</a></span>
+    </div>
+    <h2>Nvidia suspende envio à China de <em>quatro chips</em> que cumprem as regras de exportação dos EUA</h2>
+    <p>A Nvidia interrompeu os embarques para clientes chineses de quatro chips de IA que atendem às regras de exportação americanas, entre eles o L20, o RTX Pro 5000 e o RTX Pro 6000D, segundo a Reuters, com base em fontes anônimas. Os modelos são usados sobretudo para rodar modelos de IA, embora algumas empresas chinesas também os utilizem para treinar modelos menores. A empresa também cancelou pequenos envios do novo RTX Pro 5500 previstos para dezembro. Nem o motivo nem a duração da pausa foram divulgados, e a Nvidia não comentou. A decisão vem em meio à pressão bipartidária em Washington sobre o desvio de chips avançados para a China — e pesa em um mercado que rendeu à Nvidia US$ 11,05 bilhões no trimestre encerrado em outubro, ante US$ 2,97 bilhões um ano antes. Para quem depende de cadeias globais de hardware, é mais um lembrete de que a oferta de computação para IA segue sujeita à política.</p>
+    <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Infraestrutura &amp; Mercado de IA</span>
+      <span class="story-source"><a href="https://cryptobriefing.com/nvidia-oracle-supplier-loan-data-center" target="_blank">Crypto Briefing · Semafor</a></span>
+    </div>
+    <div class="number-callout">
+      <span class="num">$15,7B</span>
+      <span class="num-label">financiamento de<br>fornecedor da Oracle</span>
+    </div>
+    <h2>Oracle revela crédito de fornecedor de US$ 15,7 bilhões — e <em>a Nvidia seria a credora</em></h2>
+    <p>Na teleconferência de resultados de 15 de dezembro, a diretora financeira da Oracle revelou uma linha de financiamento de fornecedor de US$ 15,7 bilhões, garantida pelos próprios equipamentos financiados, para expandir sua infraestrutura de IA. Segundo o Semafor, a credora seria a Nvidia — informação que não foi confirmada pelas empresas. A linha integra um total de cerca de US$ 25 bilhões em financiamento de fornecedores que a Oracle montou para seus data centers. O modelo, em que o fabricante dos chips também financia o cliente que os compra, é justamente o tipo de arranjo citado por quem alerta para uma possível bolha de investimentos em IA, tema que chegou à cúpula do G20 nesta semana. Para CFOs e conselhos, o caso reforça a necessidade de olhar não só a demanda por IA, mas como ela está sendo financiada.</p>
+    <a href="https://cryptobriefing.com/nvidia-oracle-supplier-loan-data-center" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <article class="story">
+    <div class="story-meta">
+      <span class="story-tag">Produtividade &amp; Trabalho</span>
+      <span class="story-source"><a href="https://letsdatascience.com/news/anthropic-economic-index-finds-faster-productivity-growth-in-86527b24" target="_blank">Let's Data Science · Anthropic Economic Index</a></span>
+    </div>
+    <h2>Anthropic: IA acelera a produtividade nos setores mais expostos, mas o efeito ainda é <em>real e pequeno</em></h2>
+    <p>O novo relatório do Anthropic Economic Index, intitulado "Undercurrents" e publicado em 15 de dezembro, conclui que a produtividade do trabalho cresceu mais rápido nos setores dos EUA mais expostos à IA — como sistemas de computação, processamento de dados, bancos e software —, sobretudo desde 2025. A própria Anthropic, porém, é cautelosa: uma extrapolação ingênua atribuiria à IA 4,4 pontos percentuais de crescimento ao ano, mas a estimativa da empresa fica entre 0,3 e 1 ponto, e os autores admitem que a IA provavelmente não é a única causa. O relatório não encontra efeito visível sobre desemprego ou salários até agora, mas registra queda desproporcional do emprego de profissionais em início de carreira nas ocupações mais expostas. A Anthropic passa ainda a publicar mensalmente os dados do índice. Para as empresas, a mensagem é que o ganho existe, mas depende de onde e como a IA é aplicada.</p>
+    <a href="https://letsdatascience.com/news/anthropic-economic-index-finds-faster-productivity-growth-in-86527b24" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- ═══ BRASIL ═══ -->
+  <hr class="section-divider">
+  <div class="brasil-strip">Câmara aprova urgência e o Marco Legal da IA pode ser votado antes do recesso</div>
+
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">🇧🇷 Brasil</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">298</span>
+      <span class="stat-label">votos a favor<br>da urgência</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">154</span>
+      <span class="stat-label">votos contra<br>(81 do PL)</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">17/12</span>
+      <span class="stat-label">último dia do<br>esforço concentrado</span>
+    </div>
+  </div>
+
+  <article class="story" style="border-bottom:none;">
+    <div class="story-meta">
+      <span class="story-tag">Regulação de IA</span>
+      <span class="story-source"><a href="https://www.mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia/" target="_blank">Mobile Time · Correio Braziliense · Convergência Digital</a></span>
+    </div>
+    <h2>Câmara aprova urgência e <em>Marco Legal da IA</em> pode ir a voto ainda nesta semana</h2>
+    <p>A Câmara dos Deputados aprovou na quarta-feira (16), por 298 votos a 154 e duas abstenções, o regime de urgência para o PL 2338/2023, o Marco Legal da Inteligência Artificial. Com a urgência, o projeto pode ir direto ao plenário, sem passar pela comissão especial — mas a aprovação não valida o conteúdo, que ainda pode mudar. O relator, deputado Aguinaldo Ribeiro (PP-PB), não havia apresentado formalmente o parecer e seguia discutindo detalhes técnicos com o governo; a expectativa era votar o mérito nesta quinta (17), último dia do esforço concentrado antes do recesso. Deputados do PL, do Novo e do Missão criticaram a votação sem o texto conhecido, e a mudança de ritmo contrasta com o pedido feito em 14 de dezembro por 70 entidades, entre elas Brasscom e ABES, de ao menos 15 dias entre a divulgação do relatório e a votação. Aprovado pelo Senado em dezembro de 2024, o projeto trata de transparência, direitos autorais e controle de sistemas de alto risco. Para as empresas, a hora de mapear onde a IA toma decisões sobre clientes e funcionários é agora.</p>
+    <a href="https://www.mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia/" class="read-more" target="_blank">→ Ler matéria completa</a>
+  </article>
+
+  <!-- PULLQUOTE -->
+  <div class="pullquote">
+    <blockquote>
+      "Quando a IA passa a clicar, digitar e decidir no lugar das pessoas, a pergunta deixa de ser o que ela sabe fazer e passa a ser quem responde pelo que ela faz."
+    </blockquote>
+    <cite>— Leitura editorial Clikdata Drops</cite>
+  </div>
+
+  <!-- PERSPECTIVA -->
+  <div class="section-header" style="padding-top:16px;">
+    <span class="section-flag">💡 Perspectiva</span>
+    <div class="section-rule"></div>
+  </div>
+
+  <article class="story" style="border-bottom:none; padding-bottom:28px;">
+    <h2>O que esses sinais significam para <em>líderes de transformação</em></h2>
+    <p style="margin-bottom:12px;">Três leituras práticas desta edição:</p>
+    <p style="margin-bottom:10px;"><strong>1. Agentes no desktop exigem política de uso.</strong> Skydive e Gemini colocam agentes que operam o computador nas mãos de qualquer funcionário — de graça, no caso do Google. Antes que isso aconteça sem controle, defina quais sistemas e dados podem ser acessados por agentes, quais ações exigem confirmação humana e como registrar o que foi feito. É o "shadow IT" da era dos agentes.</p>
+    <p style="margin-bottom:10px;"><strong>2. Meça a produtividade antes de prometê-la.</strong> A Anthropic, interessada direta no tema, estima ganhos de 0,3 a 1 ponto ao ano — reais, mas longe das promessas de transformação instantânea. Ancore os casos de negócio em métricas de linha de base e acompanhe também o efeito sobre a formação de profissionais júniores, que o relatório mostra ser o elo mais exposto.</p>
+    <p><strong>3. Regulação no Brasil pode chegar rápido.</strong> A urgência aprovada na Câmara mostra que o Marco Legal da IA pode sair antes do esperado. Quem já tem inventário de sistemas de IA, classificação de risco e trilha de auditoria vai se adaptar sem sobressalto; quem não tem, deveria começar em janeiro — com ou sem lei sancionada.</p>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">CLIKDATA<span>·</span>DROPS</div>
+
+      </div>
+      <div class="footer-links">
+        <a href="https://clikdata.com.br" target="_blank">clikdata.com.br</a>
+        <a href="#">Arquivos anteriores</a>
+        <a href="#">Descadastrar</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Publicado em 17 de dezembro de 2026 · Edição #120 · clikdata.com.br<br>
+      Este digest é gerado automaticamente com curadoria editorial humana.<br>
+      Fontes: The Mac Observer, Unite.AI, 9to5Google, TechCrunch, Reuters, The Next Web, Crypto Briefing, Semafor, Let's Data Science, Anthropic, Mobile Time, Correio Braziliense, Convergência Digital.
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
