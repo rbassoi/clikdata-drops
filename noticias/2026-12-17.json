@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Nvidia suspende envio à China de quatro chips de IA que seguem as regras de exportação dos EUA",
+    "summary": "Segundo fontes ouvidas pela Reuters em 15 de dezembro, a Nvidia interrompeu os embarques para a China dos modelos L20, RTX Pro 5000, RTX Pro 5500 e RTX Pro 6000D, todos desenhados para cumprir as restrições de exportação americanas. A empresa também cancelou pequenas entregas do RTX Pro 5500 previstas para dezembro. Nem o motivo nem a duração da pausa foram divulgados, mas a medida ocorre em meio a investigações sobre o possível desvio de chips para a China. Em outubro, ByteDance, Alibaba e Tencent haviam encomendado mais de 3 milhões de unidades do RTX Pro 5500. A decisão marca uma ruptura na estratégia da Nvidia de manter presença no mercado chinês e antecede uma audiência no Senado americano sobre controles de exportação.",
+    "source_name": "The Next Web",
+    "source_url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments",
+    "tag": "IA"
+  },
+  {
+    "title": "Anthropic Economic Index: produtividade sobe mais de 20% nos setores mais expostos à IA desde 2022",
+    "summary": "O relatório de dezembro de 2026 do Anthropic Economic Index aponta que a produtividade do trabalho nas indústrias mais expostas à IA cresceu mais de 20% desde o fim de 2022, contra cerca de 3% nos setores menos expostos. Pela tendência de 2020 a 2024, a diferença esperada desde 2025 seria de 5 pontos percentuais, mas o crescimento adicional chegou a 13 pontos. Os autores ressaltam que a IA não explica toda a divergência, já que tecnologia e finanças já cresciam mais rápido antes do ChatGPT. O estudo também não encontrou efeito visível da IA sobre desemprego ou salários até agora. Para gestores, o dado reforça que os ganhos de eficiência começam a aparecer nas estatísticas setoriais, ainda que com cautela na atribuição de causa.",
+    "source_name": "Anthropic",
+    "source_url": "https://anthropic.com/research/economic-index-december-2026-report",
+    "tag": "Transformação Digital"
+  },
+  {
+    "title": "Google começa a exibir anúncios dentro dos resumos de IA da busca no Brasil",
+    "summary": "Desde quarta-feira (16), o Google passou a mostrar anúncios dentro dos resumos gerados por IA (AI Overviews) nas buscas feitas no Brasil. A mudança leva ao país um formato que a empresa já testava em outros mercados, integrando links patrocinados às respostas sintetizadas pela IA. Para anunciantes, abre-se um novo espaço de mídia num momento em que parte das consultas deixa de gerar cliques para sites. Para publishers e varejistas, aumenta a pressão sobre o tráfego orgânico e sobre estratégias de SEO. O movimento mostra como as big techs começam a monetizar diretamente as interfaces de IA generativa.",
+    "source_name": "TV SIM Brasil",
+    "source_url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/17/google-exibe-anuncios-resumos-ia-brasil",
+    "tag": "Tecnologia"
+  },
+  {
+    "title": "Instituto Nacional de Inteligência Artificial começa a funcionar em janeiro, no Recife",
+    "summary": "O Instituto Nacional de Inteligência Artificial (Inia) deve iniciar suas atividades na primeira semana de janeiro de 2027, no Recife (PE), com investimento inicial de R$ 120 milhões. A iniciativa integra o esforço do governo federal para desenvolver capacidade própria em IA, alinhado ao Plano Brasileiro de Inteligência Artificial. A escolha do Recife aproveita o ecossistema de inovação do Porto Digital e das universidades da região. No mesmo contexto, a Biblioteca Nacional assinou protocolo para ceder obras livres de direitos autorais ao treinamento de uma IA brasileira. Os anúncios sinalizam a aposta do país em soberania tecnológica e em modelos treinados com dados em português.",
+    "source_name": "Só Notícia Boa",
+    "source_url": "https://www.sonoticiaboa.com.br/2026/12/16/inteligencia-artificial-brasileira-instituto-nacional-recife",
+    "tag": "IA"
+  },
+  {
+    "title": "TCU dá 15 dias para Anatel abrir processo para anular renovação de frequências da TIM",
+    "summary": "O Tribunal de Contas da União determinou que a Anatel abra, em 15 dias, processo para anular a renovação das faixas de 900 MHz e 1,8 GHz da TIM. O acórdão nº 3.304/2026, aprovado por unanimidade sob relatoria do ministro Antonio Anastasia e publicado em 16 de dezembro, aponta falhas na análise concorrencial e na avaliação do uso do espectro. A renovação da Banda A, em 800 MHz, foi considerada justificável com condicionantes. A decisão pode repercutir sobre mais de 40 licenças de Claro e Vivo licitadas antes de 2019, e Anatel, TIM e entidades do setor preparam reação. O caso gera insegurança regulatória sobre ativos de espectro centrais para as redes 4G e 5G.",
+    "source_name": "TeleSíntese",
+    "source_url": "https://telesintese.com.br/tcu-da-15-dias-para-anatel-anular-renovacao-de-frequencias-da-tim-em-900-mhz-e-18-ghz/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "Brisanet contrata R$ 503,5 milhões do Banco do Nordeste para expandir rede 5G",
+    "summary": "A Brisanet contratou financiamento de R$ 503,5 milhões junto ao Banco do Nordeste (BNB) para ampliar sua rede 5G na região. A operadora, que nasceu como provedora regional de fibra, vem acelerando a operação móvel conquistada no leilão do 5G. Ao fim de novembro, a empresa somava 1.226.898 linhas móveis ativas, alta de 50,8% em relação ao ano anterior. O crédito de fomento regional reduz o custo de capital num momento de juros elevados. O movimento reforça a Brisanet como quarta força competitiva no Nordeste frente a Claro, Vivo e TIM.",
+    "source_name": "TeleSíntese",
+    "source_url": "https://telesintese.com.br/brisanet-contrata-r-5035-milhoes-do-bnb-para-expandir-5g/",
+    "tag": "Telecom"
+  },
+  {
+    "title": "ONS registra terceiro recorde de demanda de energia em 21 dias, com solar perto de 20% da geração",
+    "summary": "O Operador Nacional do Sistema Elétrico (ONS) registrou o terceiro recorde de demanda de energia no Brasil em apenas 21 dias, com pico de 112.186 MW. Os recordes são atribuídos às altas temperaturas e ao uso intensivo de ar-condicionado e refrigeração. A geração solar respondeu por quase 20% da geração média do dia, com papel relevante no atendimento à carga. O episódio evidencia a importância crescente da fonte fotovoltaica na matriz, mas também os desafios de atender picos no fim da tarde, quando a geração solar cai. O cenário reforça o debate sobre armazenamento em baterias e flexibilidade do sistema.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/ons-terceiro-recorde-demanda-de-energia",
+    "tag": "Energia"
+  },
+  {
+    "title": "TCL Solar supera 1 GW em vendas de módulos fotovoltaicos no Brasil",
+    "summary": "A fabricante TCL Solar informou que ultrapassou 1 GW em módulos fotovoltaicos comercializados no Brasil entre 2025 e 2026. A marca também pretende ampliar sua atuação no mercado de armazenamento de energia no país. O marco vem num momento em que a Absolar projeta retração de cerca de 34% nas novas instalações solares em 2027, pressionadas por juros altos, Fio B e dificuldades de conexão. Ao mesmo tempo, a entidade prevê crescimento próximo de 70% no armazenamento por baterias, segmento que fabricantes como a TCL buscam explorar. A estratégia ilustra a migração do setor de módulos para soluções integradas de geração e armazenamento.",
+    "source_name": "Canal Solar",
+    "source_url": "https://canalsolar.com.br/tclsolar-supera-1gw-vendas-modulos-brasil/",
+    "tag": "Energia"
+  }
+]
